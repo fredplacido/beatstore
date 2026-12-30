@@ -1,420 +1,2391 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b1721">
+<meta name="apple-mobile-web-app-title" content="FreddyBoy">
+<title>FreddyBoy | Original Sound Atelier</title>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>FreddyBoy | Original Sound Atelier</title><style>
-:root{--wine:#4b1721;--deep:#2b0c14;--cream:#f2ede5;--ink:#321d21;--muted:#806d70;--line:#d4c3b9}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1370px,90%);margin:auto}header{position:sticky;top:0;z-index:10;background:#f2ede5f4;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand img{width:164px;display:block;mix-blend-mode:multiply}.links{display:flex;align-items:center;gap:24px}.links a{font-size:10px;letter-spacing:1.4px;font-weight:800;white-space:nowrap}.links a:hover{color:#9d4c56}.cartbtn{background:none;border:0;color:var(--wine);display:flex;align-items:center;gap:7px}.cartbtn svg{width:22px;height:22px}.menu{display:none}.eyebrow{color:#9b565e;font-size:10px;letter-spacing:3px;font-weight:800}.hero{padding:75px 0 80px;display:grid;grid-template-columns:1.07fr .93fr;align-items:center;gap:6%}.hero h1{font:normal clamp(58px,7.5vw,116px)/.96 Didot,'Bodoni MT',Georgia,serif;letter-spacing:-4px;margin:25px 0}.hero h1 em{color:var(--wine);font-weight:400}.hero p{max-width:470px;font-size:15px;line-height:1.9;color:var(--muted)}.btn{border:1px solid var(--wine);background:var(--wine);color:#fff6ed;padding:15px 21px;font-size:10px;font-weight:800;letter-spacing:1.3px;transition:.2s}.btn:hover{background:var(--deep);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--wine)}.heroactions{display:flex;gap:10px;margin-top:30px}.heroart{min-height:420px;background:linear-gradient(145deg,#632735,#2b0c14);position:relative;display:grid;place-items:center;box-shadow:22px 22px #e1d5c9;overflow:hidden}.heroart:before{content:'F';font:italic 420px Georgia,serif;color:#cfa6a521;position:absolute}.record{width:240px;height:240px;border:1px solid #e4b5b577;border-radius:50%;box-shadow:0 0 0 24px #e4b5b50b,0 0 0 55px #e4b5b509;display:grid;place-items:center;color:#f2e2d6;font:italic 95px Georgia,serif;z-index:1}.heroart small{position:absolute;bottom:26px;left:30px;color:#e8cec5;letter-spacing:3px;font-size:10px}.strip{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;font-size:10px;letter-spacing:1.3px;color:#826c6e}.strip b{color:var(--wine)}.section{padding-top:75px;scroll-margin-top:110px}.section h2{font:normal clamp(43px,5vw,73px) Didot,'Bodoni MT',Georgia,serif;letter-spacing:-2px;margin:10px 0}.sub{color:var(--muted);font-size:13px;line-height:1.7}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 36px}.filters input,.filters select{background:transparent;border:1px solid #cbb9b1;color:var(--ink);padding:13px;min-width:130px}.filters input{flex:1;min-width:200px}.collectionbar{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding:18px 0;margin:28px 0 20px}.collectionbar h3{font-size:11px;letter-spacing:2px;margin:0}.collectionbar small{display:block;margin-top:8px;color:var(--muted);font:italic 15px Georgia,serif;letter-spacing:0}.controls{display:flex;align-items:center;gap:8px}.arrow{height:46px;width:46px;border:1px solid #b79a98;border-radius:50%;background:transparent;color:var(--wine);font-size:25px;display:grid;place-items:center;transition:.2s}.arrow:hover:not(:disabled){background:var(--wine);color:white}.arrow:disabled{opacity:.27;cursor:default}.counter{font-size:11px;letter-spacing:1px;color:#826b6e;min-width:65px;text-align:center}.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#7e454b #e3d7cd;padding:0 0 20px;overscroll-behavior-x:contain}.rail::-webkit-scrollbar{height:7px}.rail::-webkit-scrollbar-thumb{background:#7e454b;border-radius:20px}.rail::-webkit-scrollbar-track{background:#e3d7cd}.card{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;min-width:0;background:#fbf7f0;border:1px solid #ddcfc5}.cover{aspect-ratio:1.1;position:relative;overflow:hidden;background:var(--wine)}.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.card:hover img{transform:scale(1.04)}.badge{position:absolute;top:15px;left:15px;background:#f2ede5ed;color:var(--wine);padding:9px 12px;font-size:10px;letter-spacing:1.4px;font-weight:800}.play{position:absolute;bottom:15px;right:15px;border:0;border-radius:50%;width:48px;height:48px;background:#f2ede5;color:var(--wine);font-size:18px}.info{padding:21px}.info h4{font:normal 27px Didot,Georgia,serif;margin:0 0 8px}.info p{color:#857174;font-size:12px;line-height:1.7;min-height:40px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.tags span{border:1px solid #e1d5cc;padding:7px 9px;font-size:10px;color:#80666b}.foot{border-top:1px solid #dfd0c8;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font:normal 27px Georgia,serif}.price small{display:block;font:9px Arial,sans-serif;letter-spacing:1px;color:#947e80;margin-bottom:5px}.foot .btn{padding:12px 13px}.empty{padding:40px;border:1px dashed #bda6a1;color:var(--muted);width:100%;text-align:center}.families{margin-top:90px}.family{scroll-margin-top:120px;padding:40px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px}.family h2{font:normal clamp(33px,4vw,55px) Didot,Georgia,serif;letter-spacing:-2px;margin:12px 0}.family p{max-width:600px;color:var(--muted);font-size:13px;line-height:1.7}.soon{border:1px solid #a78287;color:var(--wine);font-size:10px;font-weight:800;letter-spacing:2px;padding:13px;white-space:nowrap}.edition{background:var(--wine);color:#f4e9df;margin:70px 0 0;padding:55px}.edition h2{font:normal 53px Didot,Georgia,serif;margin:12px 0}.edition p{font-size:13px;line-height:1.8;color:#dfc8c0;max-width:750px}.support{padding:65px 0;display:flex;justify-content:space-between;align-items:center;gap:25px}.support h2{font:normal 50px Didot,Georgia,serif;margin:10px 0}.support p{font-size:13px;color:var(--muted)}.support .btn{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:11px;color:var(--muted)}.toplink{display:inline-flex;align-items:center;gap:10px;color:var(--wine);font-weight:800;letter-spacing:1px}.toplink span{border:1px solid var(--wine);width:35px;height:35px;border-radius:50%;display:grid;place-items:center;font-size:19px}.modal{position:fixed;inset:0;background:#230b13ba;z-index:20;display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.dialog{background:#f8f1e9;padding:28px;width:min(560px,100%);max-height:90vh;overflow-y:auto}.dialog h2{font:normal 38px Georgia,serif}.lineitem{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:15px 0}.lineitem strong{font-size:13px}.lineitem small{display:block;color:var(--muted);margin-top:6px}.lineitem button{font-size:10px}.dialog label{font-size:11px;font-weight:700;letter-spacing:1px;display:block;margin:18px 0 8px}.dialog input{padding:13px;border:1px solid var(--line);width:100%;background:#fffaf5}.modalactions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:22px}.player{position:fixed;bottom:0;left:0;right:0;z-index:15;background:var(--deep);color:#f4e9df;padding:12px 5%;display:none;align-items:center;gap:14px}.player.on{display:flex}.player audio{flex:1;min-width:80px}.player button{background:transparent;border:0;color:white;font-size:25px}.player strong{font-size:12px}.note{font-size:11px;color:var(--muted);line-height:1.7}.source{font-size:10px;text-align:center;color:var(--muted);padding:0 0 15px}@media(max-width:1000px){.links{gap:12px}.links a{font-size:9px}.card{flex-basis:calc((100% - 20px)/2)}.heroart{min-height:350px}}@media(max-width:760px){.nav{height:74px;display:grid;grid-template-columns:44px 1fr 44px;gap:8px}.menu{display:grid;place-items:center;grid-column:1;grid-row:1;border:1px solid var(--line);background:transparent;color:var(--wine);width:44px;height:44px;font-size:22px}.brand{grid-column:2;grid-row:1;justify-self:center}.brand img{width:min(170px,100%)}.cartbtn{grid-column:3;grid-row:1;justify-content:center}.links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--cream);padding:14px 5% 25px;box-shadow:0 16px 25px #2b0c1422;flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:17px 8px;border-bottom:1px solid var(--line);font-size:12px}.hero{grid-template-columns:1fr;padding:50px 0;gap:40px}.hero h1{font-size:clamp(57px,12vw,88px)}.heroart{min-height:285px;box-shadow:12px 12px #e1d5c9}.record{width:180px;height:180px;font-size:70px}.section{padding-top:50px}.card{flex-basis:min(78vw,340px)}.collectionbar{align-items:flex-end}.arrow{width:42px;height:42px}.counter{min-width:50px}.support{display:block}.support .btn{display:inline-block;margin-top:15px}.family{display:block}.soon{display:inline-block;margin-top:15px}footer{flex-direction:column;align-items:flex-start}.edition{padding:30px}}@media(max-width:400px){.wrap{width:92%}.hero h1{font-size:53px}.collectionbar h3{font-size:10px}.collectionbar small{font-size:12px}.arrow{width:36px;height:36px;font-size:21px}.controls{gap:4px}.counter{font-size:10px;min-width:42px}.card{flex-basis:84vw}.filters input,.filters select{width:100%}}
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%234b1721'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='31' font-style='italic' text-anchor='middle' fill='%23f2ede5'%3Efb.%3C/text%3E%3C/svg%3E">
 
-/* Compact, mobile-first archive refinement */
-html,body{max-width:100%;overflow-x:clip}
-.wrap{max-width:1370px}
-.rail{gap:12px;scroll-padding-inline:0;min-width:0}
-.card{flex:0 0 calc((100% - 48px)/5)}
-.cover{aspect-ratio:1.18}
-.info{padding:13px}
-.info h4{font-size:22px;margin-bottom:5px}
-.info p{font-size:11px;line-height:1.5;min-height:34px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tags{margin:11px 0;gap:4px}
-.tags span{padding:5px 6px;font-size:9px}
-.foot{flex-wrap:wrap;gap:8px;padding-top:12px}
-.price{font-size:23px}
-.foot .btn{width:100%;padding:11px 8px;font-size:9px}
-.badge{top:9px;left:9px;padding:6px 8px;font-size:8px}
-.play{width:38px;height:38px;right:9px;bottom:9px}
-.collectionbar{margin-top:28px}
-@media(max-width:1200px){.card{flex-basis:calc((100% - 36px)/4)}}
-@media(max-width:900px){.card{flex-basis:calc((100% - 24px)/3)}}
-@media(max-width:760px){
- .wrap{width:calc(100% - 32px)}
- .nav{height:68px;grid-template-columns:42px minmax(0,1fr) 42px;gap:5px}
- .brand{min-width:0;max-width:100%;overflow:hidden}
- .brand img{width:150px;max-width:100%;height:auto;object-fit:contain}
- .links{top:68px}
- .hero{padding:34px 0 42px;gap:30px}
- .hero h1{font-size:clamp(48px,10vw,70px);letter-spacing:-2px;overflow-wrap:normal}
- .hero p{font-size:13px;line-height:1.7}
- .heroart{min-height:230px;box-shadow:9px 9px #e1d5c9}
- .record{width:150px;height:150px;font-size:60px}
- .section{padding-top:44px}
- .section h2{font-size:44px}
- .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:22px 0}
- .filters input,.filters select{min-width:0;width:100%;font-size:12px;padding:11px}
- .filters input{grid-column:1/-1}
- .collectionbar{gap:8px;margin:20px 0 14px}
- .collectionbar h3{font-size:10px;letter-spacing:1px}
- .collectionbar small{font-size:12px}
- .controls{flex-shrink:0;gap:5px}
- .arrow{width:36px;height:36px;font-size:19px}
- .counter{font-size:10px;min-width:42px}
- .card{flex-basis:calc((100% - 12px)/2)}
- .info{padding:11px}
- .info h4{font-size:20px}
- .info p{font-size:10px;min-height:30px}
- .tags span{font-size:8px;padding:5px}
- .price{font-size:21px}
- .foot .btn{font-size:9px}
- .family h2{font-size:38px}
- .edition h2{font-size:42px}
- .support h2{font-size:41px}
- .support .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
- .dialog{padding:20px}
-}
-@media(max-width:390px){
- .wrap{width:calc(100% - 24px)}
- .hero h1{font-size:46px}
- .card{flex-basis:calc((100% - 10px)/2)}
- .rail{gap:10px}
- .info{padding:9px}
- .info h4{font-size:18px}
- .tags span{font-size:8px;padding:4px}
- .badge{font-size:7px}
- .collectionbar h3{font-size:9px}
- .arrow{width:32px;height:32px}
- .counter{min-width:36px;font-size:9px}
+<style>
+:root {
+  --wine:#4b1721;
+  --deep:#2b0c14;
+  --cream:#f2ede5;
+  --paper:#fbf7f0;
+  --ink:#321d21;
+  --muted:#806d70;
+  --line:#d4c3b9;
 }
 
-/* Hard viewport containment: horizontal overflow is allowed ONLY inside beat rails. */
-html{width:100%;max-width:100%;overflow-x:hidden!important}
-body{width:100%;max-width:100%;min-width:0;overflow-x:hidden!important;position:relative}
-header,main,footer{max-width:100%;min-width:0}
-main.wrap{overflow-x:clip;min-width:0}
-.hero,.section,.families,.family,.support,.edition,.collectionbar,.filters{min-width:0;max-width:100%}
-.hero>*{min-width:0;max-width:100%}
-.hero{grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr)}
-.hero h1{overflow-wrap:break-word}
-.heroart{max-width:100%;min-width:0}
-.strip{min-width:0;max-width:100%}
-.collectionbar>div:first-child{min-width:0}
-.collectionbar h3,.collectionbar small{overflow-wrap:anywhere}
-.controls{flex-shrink:0}
-.rail{width:100%;max-width:100%;min-width:0;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;touch-action:auto;isolation:isolate}
-.rail .card{min-width:0;max-width:none}
-.dialog{max-width:calc(100vw - 32px)}
-@media(max-width:760px){
- .nav{grid-template-columns:44px minmax(0,1fr) 44px;min-width:0;max-width:100%}
- .brand{min-width:0;max-width:100%;justify-self:center}
- .brand img{width:min(150px,100%);max-width:100%;height:auto}
- .links{max-width:100vw;min-width:0;overflow-x:hidden}
- .hero{grid-template-columns:minmax(0,1fr)}
- .hero h1{max-width:100%;font-size:clamp(43px,11vw,68px);letter-spacing:-2px}
- .heroactions{max-width:100%;flex-wrap:wrap}
- .heroactions .btn{max-width:100%;white-space:normal}
- .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
- .filters>*{min-width:0;max-width:100%}
- .rail{scroll-padding-left:0;scroll-snap-type:x mandatory}
- .rail .card{scroll-snap-align:start}
- .edition,.support{max-width:100%}
- .support a{display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:100px}
+body {
+  margin:0;
+  padding-top:84px;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+}
+button,input,select {font:inherit}
+button {cursor:pointer}
+a {color:inherit;text-decoration:none}
+img {max-width:100%}
+[hidden] {display:none!important}
+.wrap {width:min(1370px,90%);margin:auto}
+.eyebrow {
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:3px;
+  color:#9b565e;
+}
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:1px solid var(--wine);
+  background:var(--wine);
+  color:#fff6ed;
+  padding:15px 21px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.3px;
+  text-align:center;
+  transition:.2s;
+}
+.btn:hover {background:var(--deep);transform:translateY(-2px)}
+.btn.outline {background:transparent;color:var(--wine)}
+.btn.outline:hover {background:var(--wine);color:white}
+.btn:focus-visible,button:focus-visible,a:focus-visible,
+input:focus-visible,select:focus-visible {
+  outline:3px solid #a05c66;
+  outline-offset:3px;
 }
 
-/* Final responsive identity and editorial footer */
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;align-items:stretch}
-.strip span{min-width:0;display:flex;flex-direction:column;gap:9px;justify-content:center;padding:20px 18px;border-right:1px solid var(--line);font:700 10px/1.45 Arial,sans-serif;letter-spacing:1.4px;color:#654d50;overflow-wrap:normal}
-.strip span:first-child{padding-left:0}
-.strip span:last-child{border-right:0}
-.strip b{display:block;font:italic 21px Georgia,serif;letter-spacing:0;color:var(--wine)}
-footer{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;padding:38px 0 40px}
-.footeridentity{min-width:0}
-.footeridentity strong{font:normal 30px Didot,'Bodoni MT',Georgia,serif;letter-spacing:-1.2px;color:var(--wine)}
-.footerperiod{color:#ad727a}
-.footeridentity p{margin:10px 0 0;color:#816b6e;font:11px/1.55 Arial,sans-serif}
-.toplink{flex-shrink:0;display:flex;gap:17px;align-items:center;padding:8px 0 8px 17px;border-left:1px solid #c9b2b0;transition:transform .2s ease,color .2s ease;text-align:right}
-.toplink:hover{transform:translateY(-3px);color:#9b5059}
-.toplabel{font:700 10px/1.3 Arial,sans-serif;letter-spacing:1.7px}
-.toplabel small{display:block;margin-top:6px;font:italic 12px Georgia,serif;letter-spacing:0;color:#947b7c}
-.topicon{display:grid;place-items:center;width:58px;height:58px;border:1px solid #9d7076;border-radius:50%;font:normal 29px Georgia,serif;transform:rotate(-45deg);transition:background .2s,color .2s,transform .2s}
-.toplink:hover .topicon{background:var(--wine);color:white;transform:rotate(-45deg) translateY(-2px)}
-@media(max-width:760px){
- header .nav{grid-template-columns:44px minmax(0,1fr) 44px;gap:0;position:relative}
- .nav .brand{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;justify-content:center;align-items:center;max-width:calc(100% - 106px);width:190px;margin:0;grid-column:auto;grid-row:auto}
- .nav .brand img{width:100%;max-width:170px;max-height:52px;object-fit:contain;display:block}
- .nav .menu{grid-column:1;grid-row:1;z-index:2}
- .nav .cartbtn{grid-column:3;grid-row:1;z-index:2}
- .strip{grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);padding:0}
- .strip span{padding:16px 13px!important;gap:7px;min-height:83px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.9px}
- .strip span:nth-child(2n){border-right:0}
- .strip span:nth-child(n+3){border-bottom:0}
- .strip b{font-size:19px}
- footer{display:flex;flex-direction:column;align-items:stretch;gap:25px;padding:31px 0 35px}
- .footeridentity strong{font-size:30px}
- .footeridentity p{font-size:11px;line-height:1.7}
- .toplink{border-left:0;border-top:1px solid var(--line);padding:21px 0 0;justify-content:space-between;text-align:left;width:100%}
- .topicon{width:52px;height:52px}
- .support{padding:48px 0}
- .source{padding-bottom:22px;text-align:left}
+/* HEADER */
+header {
+  position:fixed;
+  inset:0 0 auto;
+  z-index:1000;
+  background:#f2ede5f7;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
 }
-@media(max-width:370px){.nav .brand{max-width:calc(100% - 100px);width:155px}.strip span{padding:14px 10px!important;font-size:9px;min-height:77px}.strip b{font-size:17px}.footeridentity p{font-size:10px}}
-
-/* FreddyBoy responsive polish */
-html,body{max-width:100%;overflow-x:clip}main,section,footer,.wrap{min-width:0}img{max-width:100%}
-.strip span{min-width:0;overflow-wrap:normal}
-.toplink,.toplink *{box-sizing:border-box}
-.toplink{width:auto;max-width:100%;min-width:0;display:inline-flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-end!important;gap:16px!important;text-align:left!important;white-space:normal!important;border:0!important;padding:10px 0!important;transform:none!important}
-.toplabel{display:flex!important;flex-direction:column!important;align-items:flex-start!important;min-width:0!important;max-width:190px!important;font:700 12px/1.4 Arial,sans-serif!important;letter-spacing:1.4px!important;white-space:normal!important;overflow:visible!important}
-.toplabel small{display:block!important;margin-top:6px!important;font:italic 12px/1.2 Georgia,serif!important;letter-spacing:0!important;color:#896b6d!important;white-space:normal!important}
-.topicon{position:static!important;flex:0 0 50px!important;display:grid!important;place-items:center!important;width:50px!important;height:50px!important;border:1px solid var(--wine)!important;border-radius:50%!important;background:var(--wine)!important;color:var(--cream)!important;font:normal 25px/1 Arial,sans-serif!important;transform:none!important;transition:background .2s,color .2s!important}
-.toplink:hover .topicon{background:transparent!important;color:var(--wine)!important}
-.rail{touch-action:pan-x pan-y;overscroll-behavior-x:contain;scrollbar-width:thin;cursor:grab;user-select:none}
-.rail.dragging{cursor:grabbing;scroll-snap-type:none!important;scroll-behavior:auto!important}
-.rail.dragging *{pointer-events:none}
-.rail::-webkit-scrollbar{height:7px}.rail::-webkit-scrollbar-track{background:#e3d7cd;border-radius:8px}.rail::-webkit-scrollbar-thumb{background:#8c555b;border-radius:8px}
-@media(max-width:760px){
- .wrap{width:calc(100% - 32px)!important;max-width:100%!important}
- .strip{width:100%!important;max-width:100%!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
- .strip span{font-size:10px!important;line-height:1.45!important;letter-spacing:.6px!important;padding:14px 7px!important;text-align:center!important}
- footer{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:22px!important;padding:28px 16px!important;width:100%!important;max-width:100%!important}
- .footeridentity{min-width:0!important;max-width:100%!important}.footeridentity strong{font-size:clamp(25px,8vw,42px)!important;overflow-wrap:anywhere}
- .footeridentity p{font-size:11px!important;line-height:1.7!important;overflow-wrap:anywhere}
- .toplink{width:100%!important;justify-content:space-between!important;border-top:1px solid var(--line)!important;padding:22px 0 0!important}
- .toplabel{max-width:calc(100% - 75px)!important}
- .support{min-width:0!important;max-width:100%!important}
- .support .btn{max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;text-align:center!important}
- .section h2,.support h2{overflow-wrap:break-word!important}
- .rail{max-width:100%!important}
+.nav {
+  height:84px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
 }
-@media(max-width:360px){.strip span{font-size:9px!important;letter-spacing:.2px!important}.topicon{flex-basis:46px!important;width:46px!important;height:46px!important}}
-
-/* Clean-room footer control, isolated from legacy .toplink styles */
-footer .back-to-top-new{display:inline-flex;align-items:center;justify-content:space-between;gap:18px;flex:0 0 auto;width:210px;min-height:64px;padding:8px 0 8px 18px;border-left:1px solid #c9b2b0;color:#4b1721;text-decoration:none;font:700 11px/1.4 Arial,sans-serif;letter-spacing:1.6px;white-space:nowrap}
-footer .back-to-top-arrow{display:grid;place-items:center;flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:#4b1721;color:#f2ede5;font:normal 25px/1 Arial,sans-serif;transition:transform .2s,background .2s}
-footer .back-to-top-new:hover .back-to-top-arrow{transform:translateY(-4px);background:#763a46}
-header{position:sticky!important;top:0!important;z-index:100!important;background:#f2ede5f7!important;backdrop-filter:blur(14px)}
-.brand-mini{display:inline-flex;align-items:center;justify-content:center;font:italic 700 35px/1 Georgia,serif;color:#4b1721;letter-spacing:-3px;min-width:70px;text-transform:lowercase}.brand-mini span{color:#9b5863}
-.heroart .record{width:min(65%,290px);height:auto;aspect-ratio:1.7;border:0;border-radius:0;box-shadow:none;display:grid;place-items:center;overflow:visible}
-.heroart .record img{display:block;width:100%;height:auto;max-height:100%;object-fit:contain;mix-blend-mode:screen;filter:brightness(0) invert(1)}
-section[id],article[id]{scroll-margin-top:110px}
-@media(max-width:760px){footer .back-to-top-new{width:100%;max-width:100%;border-left:0;border-top:1px solid #d4c3b9;padding:20px 0 0;min-height:76px}.brand-mini{font-size:28px;min-width:52px}.heroart .record{width:70%}}
-
-/* Fixed navigation avoids sticky failure in embedded document viewers. */
-body{padding-top:84px!important}
-body>header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;z-index:9999!important;transform:none!important}
-.strip{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:stretch!important}
-.strip span{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important}
-.counter{display:none!important}
-.heroart .record{background:#f2ede5!important;aspect-ratio:2.25!important;padding:12px!important;width:min(70%,330px)!important;overflow:hidden!important}
-.heroart .record img{width:100%!important;height:100%!important;object-fit:contain!important;mix-blend-mode:multiply!important;filter:none!important}
-.support a[href^="mailto:"]{position:relative;z-index:1;pointer-events:auto!important}
-@media(max-width:760px){body{padding-top:68px!important}.strip{grid-template-columns:repeat(2,minmax(0,1fr))!important}.heroart .record{width:min(78%,290px)!important}}
-
-.searchlabel{margin:26px 0 10px;color:#92545c;font:800 10px/1.4 Arial,sans-serif;letter-spacing:2px}
-.searchsummary{font:12px/1.6 Arial,sans-serif;color:#806d70;margin:9px 0 24px}
-.packfamily{display:block!important;min-width:0!important;padding:32px 0!important}
-.packfamily h2{margin:10px 0 22px!important}
-.packrail{width:100%;min-width:0;display:flex;gap:16px;padding-bottom:18px}
-.packcard{flex:0 0 clamp(175px,26vw,260px);min-width:0;border:1px solid #d4c3b9;background:#f8f3ec;scroll-snap-align:start}
-.packcard[hidden]{display:none!important}
-.packart{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#f3e9dd;background:linear-gradient(145deg,#2c1019,#713b48)}
-.packart2{background:linear-gradient(145deg,#805961,#35131d)}
-.packart span,.packart small{font:700 9px Arial,sans-serif;letter-spacing:1.6px}
-.packart strong{font:italic clamp(23px,3vw,37px)/1.1 Georgia,serif;overflow-wrap:break-word}
-.packinfo{padding:16px;display:grid;gap:8px}.packinfo strong{font:700 13px Arial,sans-serif}.packinfo small{color:#7b6367}.packinfo span{font:700 9px Arial,sans-serif;color:#90565d;letter-spacing:1px}
-.packempty{color:#806d70;font-size:13px}
-@media(max-width:760px){.filters{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.filters input{grid-column:1/-1;width:100%!important;min-width:0!important}.filters select{width:100%!important;min-width:0!important;font-size:12px!important}.packcard{flex-basis:min(63vw,220px)}.packfamily{padding:22px 0!important}}
-
-.quickresults[hidden]{display:none!important}.quickresults{border:1px solid #d7c2b9;background:#faf5ef;padding:12px 16px;margin:0 0 26px;max-height:360px;overflow-y:auto;overscroll-behavior:contain}
-.quicktitle{font:800 10px Arial,sans-serif;letter-spacing:1.6px;color:#4b1721;display:flex;justify-content:space-between;padding:8px 0 13px;border-bottom:1px solid #d7c2b9}.quicktitle span{color:#9b565e}
-.quickrow{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid #e5d9d0;text-decoration:none;color:#321d21}.quickrow:hover{color:#9b565e}.quickrow strong{font:700 13px Arial,sans-serif}.quickrow small{font:10px Arial,sans-serif;color:#806d70;text-align:right}.noquick{font-size:13px;color:#806d70}
-.heroart .record{margin-inline:auto!important;place-self:center!important;transform:none!important}
-@media(max-width:760px){.quickrow{align-items:flex-start;flex-direction:column;gap:4px}.quickrow small{text-align:left}.quickresults{max-height:290px}.heroart{display:grid!important;place-items:center!important}.heroart .record{justify-self:center!important}}
-
-.player{gap:12px!important;max-width:100vw!important;box-sizing:border-box!important}.playeridentity{min-width:100px;max-width:220px;display:grid;gap:3px}.playeridentity small{font:700 9px Arial,sans-serif;letter-spacing:1.4px;opacity:.7}.playeridentity strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}.player button{flex:0 0 36px;width:36px;height:36px;border-radius:50%;border:1px solid #a17a7f;background:transparent;color:inherit;font-size:20px}.player audio{min-width:120px;max-width:100%;flex:1}
-@media(max-width:760px){.player{left:0!important;right:0!important;bottom:0!important;width:100%!important;display:flex!important;flex-wrap:wrap!important;padding:10px 12px!important;gap:8px!important}.player:not(.on){display:none!important}.playeridentity{flex:1 1 calc(100% - 160px);min-width:100px}.player audio{order:5;flex:1 1 100%;width:100%;height:36px}.player button{flex-basis:34px;width:34px;height:34px}}
-
-#playerNotice{margin:0;flex:1 1 100%;font:11px/1.4 Arial,sans-serif;color:#f3cfc6;order:8}
-#playerNotice:empty{display:none}
-.player.on{display:flex!important;align-items:center!important}
-@media(min-width:761px){.player{flex-wrap:wrap!important}.player audio{flex:1 1 35%!important}}
-
-@media(max-width:760px){.dialog{width:min(94vw,520px)!important;max-height:calc(100dvh - 24px)!important;overflow-y:auto!important;padding:24px 18px!important;box-sizing:border-box!important}.modalactions{display:flex!important;flex-wrap:wrap!important;gap:10px!important}.modalactions .btn{flex:1 1 180px!important;min-width:0!important;white-space:normal!important}.lineitem{min-width:0!important;gap:10px!important}.lineitem>div{min-width:0!important;overflow-wrap:anywhere!important}.player{z-index:200!important}.filters,.quickresults,.families{min-width:0!important;max-width:100%!important}}
-
-.packcard{cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}.packcard:hover{transform:translateY(-3px);box-shadow:0 14px 26px #4b17211a}.packcard:focus-visible{outline:3px solid #a05c66;outline-offset:4px}
-.packdialog{max-width:580px!important}.packdetailpanel{border:1px solid #d4c3b9;background:#faf5ef;padding:20px;margin:18px 0;display:grid;gap:8px}.packdetailpanel strong{font:800 10px Arial,sans-serif;letter-spacing:1.4px;color:#4b1721}.packdetailpanel p{margin:0 0 12px;font:13px/1.7 Arial,sans-serif;color:#806d70}
-@media(max-width:760px){.packdialog{width:94vw!important;max-height:calc(100dvh - 24px)!important;overflow-y:auto!important;padding:24px 18px!important}.packdetailpanel{padding:14px}}
-
-/* Catalog filters, clarity and compact mobile controls */
-.filters select#productType{border-color:#8d5b64;color:#4b1721;font-weight:700;min-width:165px}
-.filters input:focus,.filters select:focus{outline:2px solid #8d5b64;outline-offset:2px}
-.quickresults .noquick,.empty{line-height:1.7}
-@media(max-width:760px){.filters select#productType{min-width:0;width:100%;grid-column:1/-1}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input{grid-column:1/-1}.filters select{min-width:0;width:100%}}
-.packfamily[hidden]{display:none!important}#clearFilters[hidden]{display:none!important}#clearFilters{margin:-8px 0 20px;padding:10px 15px;font-size:10px}
-@media(max-width:760px){#clearFilters{margin:0 0 15px}}
-.modal{z-index:10020!important}.player{z-index:10010!important}
-/* Editorial product details */
-.packdialog{position:relative;padding:0!important;overflow-y:auto;overflow-x:hidden;width:min(650px,94vw)!important;max-height:calc(100dvh - 32px)!important;border:1px solid #b89a95;box-shadow:0 28px 80px #1c080e55}
-.packhero{min-height:150px;padding:26px 32px;background:linear-gradient(120deg,#2a0d16,#642d3b);display:flex;align-items:center;justify-content:space-between;gap:15px;color:#f3e9dd}
-.packhero-monogram{font:italic 80px/1 Georgia,serif;letter-spacing:-6px;color:#e6c8be}
-.packhero-caption{font:700 10px/1.7 Arial,sans-serif;letter-spacing:2px;max-width:145px;text-align:right;padding-right:40px}
-.packbody{padding:32px 36px 35px}.packbody h2{font:normal clamp(37px,5vw,57px)/1.04 Georgia,serif;letter-spacing:-1.7px;margin:17px 0 14px}.packbody>.note{line-height:1.7}
-.pack-x{position:absolute;top:13px;right:15px;z-index:2;width:35px;height:35px;border:1px solid #d7b7b2;color:#fff5e9;background:#3a1722;font-size:25px;cursor:pointer}
-.packdetailpanel{padding:24px!important;margin:25px 0!important;border-left:3px solid #743e4b!important;background:#f8f1e8!important}.packdetailpanel strong{letter-spacing:2px!important}.packbody #closePack{margin-top:12px}
-@media(max-width:760px){.packdialog{width:calc(100vw - 28px)!important;max-height:calc(100dvh - 28px)!important}.packhero{min-height:125px;padding:20px}.packhero-monogram{font-size:64px}.packhero-caption{font-size:8px;max-width:150px;padding-right:38px}.packbody{padding:24px 22px 27px}.packbody h2{font-size:clamp(35px,10vw,46px)}.packdetailpanel{padding:18px!important}}
-.packdetailpanel audio{display:block;width:100%;height:42px;margin:7px 0 8px;accent-color:#4b1721}.packdetailpanel #packAudioNotice{font-size:11px}.livecatalog{font:700 10px Arial,sans-serif;letter-spacing:1.1px;color:#8e5962;margin-top:10px}@media(max-width:760px){.packdetailpanel audio{max-width:100%}}
-
-/* Mobile atelier: readable cards, controlled scrolling, no native download control */
-.showcaseLabel{display:inline-flex;align-items:center;justify-content:center;border-top:1px solid #a97980;color:#6e3a46;font:700 10px/1.4 Arial,sans-serif;letter-spacing:1.2px;text-align:center;padding:12px 4px;max-width:100%}
-.audioTrack{flex:1;min-width:130px;display:flex;flex-direction:column;gap:5px}.audioTrack input{width:100%;accent-color:#d6b3a7;cursor:pointer}.audioTrack small{font-size:10px;color:#e3c8c2}.player #audio{display:none!important}.player #toggleAudio{font-size:15px}
-html,body{width:100%;max-width:100%;overflow-x:clip} .wrap,main,.section,.hero,.families,.family,.packfamily,.collectionbar{min-width:0;max-width:100%}
-@media(max-width:760px){
- .wrap{width:calc(100% - 36px)!important}.hero h1{font-size:clamp(46px,12vw,68px);line-height:1.02;letter-spacing:-2px}.hero p,.sub{font-size:14px;line-height:1.7}
- .section h2{font-size:clamp(41px,10vw,56px)}.collectionbar h3{font-size:11px;line-height:1.5}.collectionbar small{font-size:14px}.collectionbar{min-width:0}
- .rail{max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;touch-action:pan-x;scroll-snap-type:x mandatory}
- .rail .card{flex:0 0 min(80%,315px)!important}.cover{aspect-ratio:1.12}.info{padding:17px}.info h4{font-size:27px}.info p{font-size:13px;min-height:0;line-height:1.55}.tags span{font-size:10px;padding:6px}.badge{font-size:9px}.price{font-size:24px}.showcaseLabel{font-size:10px}
- .packcard{flex-basis:min(80%,315px)}.packinfo strong{font-size:16px}.packinfo small{font-size:12px}
- .player{max-width:100%!important;flex-wrap:wrap}.playeridentity{min-width:0;flex:1}.audioTrack{order:5;flex:1 1 100%;min-width:0}.player button{flex-shrink:0}
- .links.open{display:flex;max-width:100%;padding:18px 22px 25px;background:#3a111d;color:#fff0e6;box-shadow:0 25px 50px #2b0c1455;border-top:1px solid #a2777e}.links a{font:normal 19px Georgia,serif;letter-spacing:0;padding:19px 5px;border-color:#85515b}.menu{border-radius:50%;background:#4b1721;color:#fff3e9;border-color:#4b1721}
- .filters select,.filters input{font-size:14px!important}.quickrow strong{font-size:14px}.edition{padding:28px 22px}.edition h2{font-size:42px}
+.brand {
+  font:italic 700 35px/1 Georgia,serif;
+  letter-spacing:-3px;
+  color:var(--wine);
+  white-space:nowrap;
 }
-@media(max-width:360px){.wrap{width:calc(100% - 28px)!important}.rail .card{flex-basis:85%!important}.collectionbar{flex-wrap:wrap}.controls{margin-left:auto}}
+.brand span {color:#9b5863}
+.links {display:flex;align-items:center;gap:24px}
+.links a {
+  font-size:10px;
+  letter-spacing:1.4px;
+  font-weight:800;
+  white-space:nowrap;
+}
+.links a:hover {color:#9d4c56}
+.menu {display:none}
+.cartbtn {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  border:0;
+  background:transparent;
+  color:var(--wine);
+}
+.cartbtn svg {width:22px;height:22px}
 
-/* Editorial catalog scale and premium controls */
-.filters input,.filters select{min-width:0;min-height:48px;border:1px solid #cbb4ac;background-color:#fffaf5;transition:border-color .2s,box-shadow .2s}
-.filters input:hover,.filters select:hover{border-color:#a77880}.filters input:focus,.filters select:focus{outline:none!important;border-color:#7f4050;box-shadow:0 0 0 3px #7f405021}
-.filters select{appearance:none;-webkit-appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%234b1721' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 11px center}
-.filters input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 24 24' fill='none' stroke='%23805c62' stroke-width='1.7'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:13px center;padding-left:41px}
-.rail.singleItem .card{flex-basis:clamp(270px,33%,440px)}.rail.doubleItem .card{flex-basis:clamp(250px,37%,430px)}
-.rail .card{box-shadow:0 12px 32px #4b17210b}.card .info h4{line-height:1.15}.card .info p{line-height:1.65}.showcaseLabel{border:1px solid #c9aca8;background:#f5e8df;padding:12px 15px;letter-spacing:1.1px}
-@media(max-width:760px){
- html,body{max-width:100%;overflow-x:clip!important;overscroll-behavior-x:none}
- .wrap,main,.hero,.section,.families,.family,.packfamily{max-width:100%;min-width:0}
- .rail{width:100%;max-width:100%;min-width:0;overflow-x:auto!important;overscroll-behavior-x:contain;touch-action:pan-x}
- .rail.singleItem .card,.rail.doubleItem .card,.rail .card{flex:0 0 min(87%,340px)!important}
- .filters{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}.filters>*{min-width:0!important;max-width:100%;width:100%!important}
- .filters input{grid-column:1/-1}.filters select#productType{grid-column:1/-1}.filters input,.filters select{font-size:14px!important;min-height:49px}
- .section h2{font-size:clamp(42px,10vw,58px);line-height:1.05}.info h4{font-size:27px!important}.info p{font-size:13px!important}.tags span{font-size:10px!important}
- .collectionbar{max-width:100%;min-width:0}.collectionbar>div:first-child{min-width:0}.controls{flex:0 0 auto}
- .packcard{flex:0 0 min(87%,340px)}
+/* HERO */
+.hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);
+  align-items:center;
+  gap:6%;
+  padding:75px 0 80px;
+}
+.hero h1 {
+  font:normal clamp(58px,7.5vw,116px)/.96
+    Didot,"Bodoni MT",Georgia,serif;
+  letter-spacing:-4px;
+  margin:25px 0;
+}
+.hero h1 em {color:var(--wine);font-weight:normal}
+.hero p {
+  max-width:470px;
+  font-size:15px;
+  line-height:1.9;
+  color:var(--muted);
+}
+.heroactions {display:flex;gap:10px;margin-top:30px}
+.heroart {
+  min-height:420px;
+  position:relative;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  background:linear-gradient(145deg,#632735,#2b0c14);
+  box-shadow:22px 22px #e1d5c9;
+}
+.heroart:before {
+  content:"F";
+  position:absolute;
+  font:italic 420px Georgia,serif;
+  color:#cfa6a521;
+}
+.hero-logo {
+  position:relative;
+  z-index:1;
+  padding:28px 65px;
+  background:var(--cream);
+  color:var(--wine);
+  font:italic 700 75px Georgia,serif;
+  letter-spacing:-8px;
+}
+.hero-logo span {color:#a36570}
+.heroart small {
+  position:absolute;
+  bottom:26px;
+  left:30px;
+  color:#e8cec5;
+  letter-spacing:3px;
+  font-size:10px;
+}
+.strip {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.strip span {
+  display:grid;
+  place-items:center;
+  text-align:center;
+  min-height:70px;
+  padding:16px 12px;
+  border-right:1px solid var(--line);
+  color:#654d50;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.3px;
+}
+.strip span:last-child {border-right:0}
+
+/* SECTION HEADINGS */
+.section {padding-top:75px;scroll-margin-top:110px}
+.section h2,.packfamily h2 {
+  font:normal clamp(43px,5vw,73px)
+    Didot,"Bodoni MT",Georgia,serif;
+  letter-spacing:-2px;
+  margin:10px 0;
+}
+.sub {
+  font-size:13px;
+  line-height:1.7;
+  color:var(--muted);
+}
+.livecatalog {
+  margin-top:10px;
+  color:#8e5962;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1.1px;
+}
+.searchlabel {
+  margin:26px 0 15px;
+  color:#92545c;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
 }
 
-/* Sold releases remain in the archive, clearly marked and not purchasable. */
-.soldCard .cover:after{content:'COLLECTED / EXCLUSIVE';position:absolute;left:0;right:0;bottom:0;padding:13px 16px;background:linear-gradient(transparent,#2b0c14c9);color:#fff2e6;font:700 9px Arial,sans-serif;letter-spacing:1.6px;pointer-events:none}
-.soldCard .badge{z-index:2}.soldBadge{position:absolute;z-index:3;top:9px;right:9px;background:#4b1721;color:#fff4e9;border:1px solid #e4b9b3;letter-spacing:2px;padding:8px 12px;box-shadow:0 5px 15px #2b0c1440;font:800 9px Arial,sans-serif}
-.soldCard .cover img{filter:saturate(.72)}.soldCard .play{z-index:3}.soldCard .showcaseLabel{background:#eee0d9;color:#65444b;border-color:#d6c0b7}
-</style></head><body><header><div class="wrap nav"><button aria-controls="links" aria-expanded="false" aria-label="Open menu" class="menu" id="menu">☰</button><a aria-label="FreddyBoy home" class="brand brand-mini" href="#top">fb<span>.</span></a><nav class="links" id="links"><a href="#beats">BEAT STORE</a><a href="#sample-packs">SAMPLE LOOP PACKS</a><a href="#drum-packs">DRUM PACKS</a><a href="#beat-tapes">BEAT TAPES</a></nav><button aria-label="Open cart" class="cartbtn" id="cartOpen"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.4 12.5a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 2-1.6L23 6H6"></path></svg><span id="cartCount">0</span></button></div></header><main class="wrap" id="top"><section class="hero"><div><div class="eyebrow">FREDDYBOY / INDEPENDENT SOUND STUDIO</div><h1>Sound has<br/><em>a signature.</em></h1><p>An exclusive archive of trap and hip-hop instrumentals. Each beat is a one-of-one piece, available to a single artist. Discover the one that belongs to your story.</p><div class="heroactions"><a class="btn" href="#beats">EXPLORE THE COLLECTION ↗</a></div></div><div class="heroart"><div class="record"><img alt="FreddyBoy original logo" id="heroLogo"/></div><small>FREDDYBOY / ORIGINAL SOUND</small></div></section><div class="strip"><span>THE ARCHIVE</span><span>€50 WAV</span><span>€70 STEMS</span><span>ONE ARTIST PER BEAT</span></div><section class="section" id="beats"><div class="eyebrow">THE SOUND LIBRARY</div><div class="livecatalog" id="liveCatalogNotice" role="status">Connecting to FreddyBoy Studio…</div><h2>The collection.</h2><p class="sub">Explore the sound. Browse sideways with the arrows, swipe on mobile, or use the scrollbar.</p><div class="searchlabel">EXPLORE THE ENTIRE FREDDYBOY CATALOG</div><div class="filters"><select aria-label="Filter product type" id="productType"><option value="">All products</option><option value="beats">Beats</option><option value="sample-packs">Sample Loop Packs</option><option value="drum-packs">Drum Packs</option><option value="beat-tapes">Beat Tapes</option></select><input aria-label="Search beats" id="search" placeholder="Search title, mood, key or BPM…"/><select aria-label="Filter genre" id="genre"><option value="">All genres</option><option>Trap</option><option>Hip-Hop</option><option>Drill</option><option>Boom Bap</option></select><select aria-label="Filter mood" id="mood"><option value="">All moods</option><option>Dark</option><option>Soulful</option><option>Aggressive</option><option>Cinematic</option><option>Chill</option><option>Melodic</option></select><select aria-label="Filter availability" id="availability"><option value="">All beats</option><option value="available">Available</option><option value="sold">Sold archive</option></select></div><p aria-live="polite" class="searchsummary" id="searchSummary"></p><button class="btn outline" hidden="" id="clearFilters" type="button">CLEAR FILTERS ×</button><div aria-live="polite" class="quickresults" hidden="" id="quickResults"></div><div class="collectionbar"><div><h3>THE FREDDYBOY SELECTION</h3><small>Curated sounds / Vol. 01</small></div></div><div class="rail" id="featured"></div><div class="collectionbar"><div><h3>01 / THE COMPLETE ARCHIVE</h3><small id="archiveCount">All instrumentals</small></div><div class="controls"><button aria-label="Previous beats" class="arrow" id="prev">←</button><span aria-live="polite" class="counter" hidden="" id="position"></span><button aria-label="Next beats" class="arrow" id="next">→</button></div></div><div aria-label="Complete beat collection. Scroll horizontally to browse." class="rail" id="archive" tabindex="0"></div></section><section class="families"><article class="family packfamily" id="sample-packs"><div class="eyebrow">02 / THE CREATIVE LIBRARY</div><h2>Sample &amp; loop packs.</h2><div class="packrail rail" data-pack="sample-packs"><div class="empty collection-coming">Original sounds are on their way. New releases will appear here soon.</div></div></article><article class="family packfamily" id="drum-packs"><div class="eyebrow">03 / THE RHYTHM LIBRARY</div><h2>Drum packs.</h2><div class="packrail rail" data-pack="drum-packs"><div class="empty collection-coming">Original sounds are on their way. New releases will appear here soon.</div></div></article><article class="family packfamily" id="beat-tapes"><div class="eyebrow">04 / THE ARCHIVES</div><h2>Beat tapes.</h2><div class="packrail rail" data-pack="beat-tapes"><div class="empty collection-coming">Original sounds are on their way. New releases will appear here soon.</div></div></article></section><section class="edition"><div class="eyebrow" style="color:#d5b4aa">THE TWO FILE EDITIONS</div><h2>Own the moment.</h2><p>€50 WAV includes the stereo master. €70 full stems includes the stereo WAV and separated tracks. Both are intended for exclusive purchase. Final license terms are agreed before payment.</p></section><section class="support" id="support"><div><div class="eyebrow">PRIVATE SUPPORT</div><h2>Let us talk sound.</h2><p>Questions about a beat, files, licensing or an order? Contact FreddyBoy directly.</p></div><a class="btn" href="mailto:freddyboy2775@gmail.com?subject=FreddyBoy%20Support">FREDDYBOY2775@GMAIL.COM ↗</a></section><footer><div class="footeridentity"><strong>FREDDYBOY<span class="footerperiod">.</span></strong><p>© FreddyBoy · Independent producer storefront</p><p>An independent sound atelier. · Original sound, curated with intention</p></div><a aria-label="Back to top" class="back-to-top-new" href="#top"><span>BACK TO TOP</span><span aria-hidden="true" class="back-to-top-arrow">↑</span></a></footer><!-- Visual in this file was generated with Microsoft Copilot. --></main><div class="modal" id="cartModal"><div class="dialog"><div class="eyebrow">YOUR SELECTION</div><h2>The bag.</h2><div id="cartItems"></div><div class="lineitem"><strong>SUBTOTAL</strong><strong id="total">€0</strong></div><label for="deliveryEmail">DELIVERY EMAIL FOR YOUR ORDER</label><input autocomplete="email" id="deliveryEmail" placeholder="artist@example.com" required="" type="email"/><p class="note">Payment and automatic delivery are not active yet. Your bag does not reserve beats.</p><div class="modalactions"><button class="btn outline" id="closeCart">CONTINUE BROWSING</button><button class="btn" id="request">REQUEST ORDER DETAILS ↗</button></div></div></div><div aria-labelledby="packTitle" aria-modal="true" class="modal" id="packModal" role="dialog"><div class="dialog packdialog"><button aria-label="Close product details" class="pack-x" id="packX" type="button">×</button><div class="packhero"><span class="packhero-monogram">fb.</span><span class="packhero-caption">FREDDYBOY / SOUND COLLECTION</span></div><div class="packbody"><div class="eyebrow" id="packType">FREDDYBOY COLLECTION</div><h2 id="packTitle"></h2><p class="note" id="packDescription"></p><div class="packdetailpanel"><strong>WHAT'S INSIDE</strong><p id="packContents"></p><strong>LISTENING PREVIEW</strong><audio aria-label="Pack audio preview" controls="" controlslist="nodownload noplaybackrate" disablepictureinpicture id="packAudio" preload="metadata"></audio><p id="packAudioNotice">No audio preview is available for this release.</p></div><p class="note">Contact FreddyBoy for availability and licensing details.</p><button class="btn outline" id="closePack" type="button">BACK TO COLLECTION ↗</button></div></div></div><div class="modal" id="licenseModal"><div class="dialog"><div class="eyebrow">EXCLUSIVE LICENSE</div><h2 id="licenseTitle"></h2><p class="note">Choose a file edition. Only one buyer may purchase each beat.</p><div id="licenseChoices"></div><div class="modalactions"><button class="btn outline" id="closeLicense">CLOSE</button></div></div></div><div class="player" id="player"><div class="playeridentity"><small>NOW LISTENING</small><strong id="playing"></strong></div><p id="playerNotice" role="status"></p><button aria-label="Previous beat" id="previousTrack" type="button">←</button><button type="button" id="toggleAudio" aria-label="Play or pause preview">▶</button><div class="audioTrack"><input id="seekAudio" type="range" min="0" max="1000" value="0" aria-label="Preview position"><small id="audioTime">0:00 / 0:00</small></div><audio id="audio" preload="metadata" controlslist="nodownload noplaybackrate" disablepictureinpicture></audio><button aria-label="Next beat" id="nextTrack" type="button">→</button><button aria-label="Close player" id="closePlayer">×</button></div><script>
-const LOGO="data:image/webp;base64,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",SEED=[];
-const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-$('#heroLogo').src=LOGO;
-let beats=SEED,cart=[];const SB_URL='https://suttdipeezfpeygmzgut.supabase.co';const SB_KEY='sb_publishable_Tf_hgb-Iv9Y-fk9nXx9YnA_qpecYG63';
-const cartKey='freddyboy-cart-v2';
-function restoreCart(){try{const saved=JSON.parse(localStorage.getItem(cartKey)||'[]');if(Array.isArray(saved))cart=saved.filter(x=>x&&typeof x.id==='string'&&['basic','stems'].includes(x.tier)).slice(0,100)}catch{cart=[]}}
-function saveCart(){try{localStorage.setItem(cartKey,JSON.stringify(cart))}catch{ /* storage may be disabled */ }}
-restoreCart();
-const euro=n=>'€'+Number(n).toFixed(0);
-const card=b=>`<article class="card ${b.sold?'soldCard':''}"><div class="cover"><img src="${b.image||LOGO}" alt="Artwork for ${esc(b.name)}" loading="lazy"><span class="badge">${esc(b.genre)}</span>${b.sold?'<span class="soldBadge">SOLD</span>':''}<button class="play" data-play="${b.id}" aria-label="Play ${esc(b.name)}">▶</button></div><div class="info"><h4>${esc(b.name)}</h4><p>${esc(b.description)}</p><div class="tags"><span>${b.bpm} BPM</span><span>${esc(b.key)}</span><span>${esc(b.mood)}</span></div><div class="foot"><div class="price">${b.delivery_format==='preview_only'?'<small>SHOWCASE</small>PREVIEW':`<small>STARTING AT</small>${euro(b.basic)}`}</div>${(b.sold||b.delivery_format==='preview_only'||b.has_wav===false)?`<span class="showcaseLabel">${b.sold?'COLLECTED':'STREAMING PREVIEW'}</span>`:`<button class="btn" data-buy="${b.id}">LICENSE BEAT ↗</button>`}</div></div></article>`;
-function render(){
- const q=$('#search').value.trim().toLowerCase(),g=$('#genre').value,m=$('#mood').value,a=$('#availability').value,type=$('#productType').value;
- const matches=b=>[b.name,b.genre,b.mood,b.key,b.bpm,b.description||'','beat'].join(' ').toLowerCase().includes(q)&&(!g||b.genre===g)&&(!m||b.mood===m)&&(!a||(a==='sold'?b.sold:!b.sold));
- const list=type&&type!=='beats'?[]:beats.filter(matches),featured=type&&type!=='beats'?[]:beats.filter(b=>b.featured).sort((a,b)=>(a.featured_order||999)-(b.featured_order||999)).filter(matches);
- $('#archive').innerHTML=list.length?list.map(card).join(''):'<div class="empty">Original sounds are on their way. Check back for the first release.</div>';
- $('#featured').innerHTML=featured.length?featured.map(card).join(''):'<div class="empty">Handpicked sounds. Coming soon.</div>';
- $('#archiveCount').textContent=list.length+' beat'+(list.length===1?'':'s')+' in this view';
- let packsShown=0;
- document.querySelectorAll('.packfamily').forEach(section=>{
-  let visible=0;section.querySelectorAll('.packcard').forEach(el=>{
-   const ok=(!q||el.dataset.name.includes(q))&&(!g||el.dataset.genre===g)&&(!m||el.dataset.mood===m)&&(!a||(a==='sold'?el.dataset.sold==='true':el.dataset.sold!=='true'))&&(!type||type===section.id);el.hidden=!ok;if(ok)visible++;
-  });if(section.querySelector('.packempty'))section.querySelector('.packempty').hidden=visible>0;section.hidden=visible===0&&!!(q||g||m||a||type);packsShown+=visible;
- });
- $('#clearFilters').hidden=!(q||g||m||a||type);$('#searchSummary').textContent=(q||g||m||a||type)?`${list.length} beats and ${packsShown} collections match your search`:'Browse beats, sample loops, drums and beat tapes';
- const quick=$('#quickResults');
- if(q||g||m||a||type){
-  const beatItems=list.slice(0,5).map(b=>`<a href="#archive" class="quickrow" data-jumpbeat="${b.id}"><strong>${esc(b.name)}</strong><small>BEAT · ${b.bpm} BPM · ${b.genre}</small></a>`);
-  const packItems=[...document.querySelectorAll('.packcard:not([hidden])')].slice(0,5).map(el=>`<a href="#${el.closest('.packfamily').id}" class="quickrow"><strong>${el.querySelector('.packinfo strong').textContent}</strong><small>COLLECTION · PREVIEW</small></a>`);
-  quick.innerHTML='<div class="quicktitle">MATCHING PRODUCTS <span>'+ (list.length+packsShown)+' FOUND</span></div>'+(beatItems.concat(packItems).join('')||'<p class="noquick">No matches. Try another name, genre or mood.</p>');
-  quick.hidden=false;
- }else{quick.hidden=true;quick.innerHTML='';}
- for(const id of ['archive','featured']){const rail=$('#'+id);rail.classList.toggle('singleItem',rail.querySelectorAll('.card').length===1);rail.classList.toggle('doubleItem',rail.querySelectorAll('.card').length===2)}$('#archive').scrollLeft=0;updateArrows();
+/* FILTERS */
+.filter-toggle {
+  display:inline-flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:45px;
+  min-width:190px;
+  padding:16px 24px;
+  background:var(--wine);
+  color:var(--cream);
+  border:1px solid var(--wine);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  transition:.2s;
 }
-function updateArrows(){const rail=$('#archive'),items=[...rail.querySelectorAll('.card')],max=Math.max(0,rail.scrollWidth-rail.clientWidth);const left=rail.scrollLeft;let index=0;if(items.length){let distance=Infinity;items.forEach((el,i)=>{const d=Math.abs(el.offsetLeft-items[0].offsetLeft-left);if(d<distance){distance=d;index=i}})}$('#position').textContent=items.length?`${index+1} / ${items.length}`:'0 / 0';$('#prev').disabled=left<=2;$('#next').disabled=left>=max-2||max<=0}
-function step(dir){const rail=$('#archive'),items=[...rail.querySelectorAll('.card')];if(!items.length)return;const first=items[0].offsetLeft;const currentLeft=rail.scrollLeft;let index=0,dist=Infinity;items.forEach((el,i)=>{const d=Math.abs(el.offsetLeft-first-currentLeft);if(d<dist){dist=d;index=i}});const target=items[Math.max(0,Math.min(items.length-1,index+dir))];rail.scrollTo({left:Math.max(0,target.offsetLeft-first),behavior:'smooth'})}
-$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);$('#archive').addEventListener('scroll',updateArrows,{passive:true});window.addEventListener('resize',updateArrows);window.addEventListener('orientationchange',()=>setTimeout(updateArrows,180));for(const id of ['search','genre','mood','availability','productType'])$('#'+id).addEventListener(id==='search'?'input':'change',render);
-$('#clearFilters').onclick=()=>{for(const id of ['search','genre','mood','availability','productType'])$('#'+id).value='';render();$('#search').focus()};$('#menu').onclick=()=>{let open=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',String(open));$('#menu').textContent=open?'×':'☰'};$('#links').onclick=e=>{if(e.target.closest('a')){$('#links').classList.remove('open');$('#menu').textContent='☰';$('#menu').setAttribute('aria-expanded','false')}};
-function show(id){$(id).classList.add('open')}function hide(id){$(id).classList.remove('open')}
-function renderCart(){cart=cart.filter((x,i,all)=>beats.some(b=>String(b.id)===String(x.id)&&!b.sold&&b.delivery_format!=='preview_only'&&b.has_wav!==false&&(x.tier==='basic'||(x.tier==='stems'&&b.delivery_format==='wav_stems'&&b.has_stems!==false)))&&['basic','stems'].includes(x.tier)&&all.findIndex(y=>String(y.id)===String(x.id))===i);saveCart();$('#cartCount').textContent=cart.length;$('#cartItems').innerHTML=cart.length?cart.map((x,i)=>{let b=beats.find(b=>String(b.id)===String(x.id));return `<div class="lineitem"><div><strong>${esc(b.name)}</strong><small>${x.tier==='basic'?'WAV master':'WAV + stems'} · ${euro(b[x.tier])}</small></div><button class="btn outline" data-remove="${i}">REMOVE</button></div>`}).join(''):'<p class="note">Your bag is empty.</p>';$('#total').textContent=euro(cart.reduce((a,x)=>a+beats.find(b=>String(b.id)===String(x.id))[x.tier],0))}
-$('#cartOpen').onclick=()=>{renderCart();show('#cartModal')};$('#closeCart').onclick=()=>hide('#cartModal');$('#closeLicense').onclick=()=>hide('#licenseModal');$('#cartItems').onclick=e=>{let b=e.target.closest('[data-remove]');if(b){cart.splice(Number(b.dataset.remove),1);saveCart();renderCart()}};
-$('#request').onclick=()=>{const email=$('#deliveryEmail');if(!email.value.trim()){email.setCustomValidity('Enter your delivery email.');email.reportValidity();email.setCustomValidity('');return;}if(!email.reportValidity())return;if(!cart.length){alert('Add a beat to your bag first.');return}let lines=cart.map(x=>{let b=beats.find(b=>String(b.id)===String(x.id));return b.name+' · '+(x.tier==='basic'?'WAV':'Stems')+' · '+euro(b[x.tier])}).join('\n');location.href='mailto:freddyboy2775@gmail.com?subject='+encodeURIComponent('FreddyBoy order enquiry')+'&body='+encodeURIComponent('Delivery email: '+email.value+'\n\n'+lines+'\n\nPlease confirm availability and payment options.')};
-let activePreviewId=null;
-const audio=$('#audio');const toggleAudio=$('#toggleAudio'),seekAudio=$('#seekAudio'),audioTime=$('#audioTime');const stamp=v=>Number.isFinite(v)?Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0'):'0:00';function syncAudio(){toggleAudio.textContent=audio.paused?'▶':'Ⅱ';seekAudio.value=audio.duration?Math.round(audio.currentTime/audio.duration*1000):0;audioTime.textContent=stamp(audio.currentTime)+' / '+stamp(audio.duration)}toggleAudio.onclick=()=>{if(!audio.src)return;if(audio.paused)audio.play().catch(()=>playerStatus('Tap play to start.'));else audio.pause()};seekAudio.oninput=()=>{if(Number.isFinite(audio.duration)&&audio.duration>0)audio.currentTime=Number(seekAudio.value)/1000*audio.duration};for(const event of ['play','pause','timeupdate','loadedmetadata','durationchange'])audio.addEventListener(event,syncAudio);
-function playerStatus(message){$('#playerNotice').textContent=message;}
-function startPreview(id){
- const b=beats.find(x=>String(x.id)===String(id));if(!b)return;
- activePreviewId=id;$('#playing').textContent=b.name;
- $('#player').classList.add('on');
- if(!b.preview){audio.pause();audio.removeAttribute('src');audio.load();playerStatus('Preview not uploaded yet. Audio will play here once FreddyBoy Studio publishes the MP3.');return;}
- audio.src=b.preview;playerStatus('');syncAudio();audio.play().catch(()=>playerStatus('Tap play to start this preview.'));
+.filter-toggle:hover {background:#702c3b}
+.filter-toggle span {font-size:20px;font-weight:400;line-height:1}
+.filters {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:20px 0 25px;
+  padding:24px;
+  border:1px solid var(--line);
+  background:var(--paper);
 }
-function changePreview(dir){let i=beats.findIndex(b=>String(b.id)===String(activePreviewId));if(i<0)i=0;i=(i+dir+beats.length)%beats.length;startPreview(beats[i].id)}
-$('#previousTrack').onclick=()=>changePreview(-1);$('#nextTrack').onclick=()=>changePreview(1);
-audio.addEventListener('ended',()=>changePreview(1));
-audio.addEventListener('error',()=>playerStatus('This audio preview could not be loaded.'));
-$('#beats').onclick=e=>{const buy=e.target.closest('[data-buy]'),play=e.target.closest('[data-play]');if(buy){let b=beats.find(b=>b.id===buy.dataset.buy);if(!b||b.sold||b.delivery_format==='preview_only'||b.has_wav===false)return;$('#licenseTitle').textContent=b.name;$('#licenseChoices').innerHTML=[['basic','WAV MASTER','Stereo WAV file'],...((b.delivery_format==='wav_stems'&&b.has_stems!==false)?[['stems','FULL STEMS','Stereo WAV and separated tracks']]:[])].map(([tier,title,desc])=>`<div class="lineitem"><div><strong>${title} · ${euro(b[tier])}</strong><small>${desc}</small></div><button class="btn" data-add="${b.id}" data-tier="${tier}">+ BAG</button></div>`).join('');show('#licenseModal')}if(play){startPreview(play.dataset.play)}};
-$('#licenseChoices').onclick=e=>{let btn=e.target.closest('[data-add]');if(!btn)return;let id=btn.dataset.add;const chosen=beats.find(b=>String(b.id)===String(id));if(!chosen||chosen.sold||chosen.delivery_format==='preview_only'||(btn.dataset.tier==='stems'&&chosen.delivery_format!=='wav_stems')||!['basic','stems'].includes(btn.dataset.tier)){alert('This edition is unavailable.');return;}if(cart.some(x=>String(x.id)===String(id))){alert('This beat is already in your bag.');return}cart.push({id,tier:btn.dataset.tier});saveCart();renderCart();hide('#licenseModal');show('#cartModal')};
-for(const id of ['cartModal','licenseModal'])$('#'+id).addEventListener('click',e=>{if(e.target===$('#'+id))hide('#'+id)});$('#closePlayer').onclick=()=>{$('#audio').pause();$('#player').classList.remove('on')};render();renderCart();
-async function loadPublishedBeats(){
- const notice=document.getElementById('liveCatalogNotice');
- try{
-  const r=await fetch(SB_URL+'/rest/v1/public_beat_catalog?select=*&order=created_at.desc&limit=500',{headers:{apikey:SB_KEY}});
-  if(!r.ok)throw Error('Catalog API returned '+r.status);
-  const rows=await r.json();if(!Array.isArray(rows))throw Error('Unexpected catalog response');
-  if(!rows.length){notice.textContent='New releases are coming soon.';return}
-  const safe=rows.map(b=>({id:b.id,name:String(b.title||'Untitled'),genre:b.genre||'Trap',mood:b.mood||'Dark',key:b.musical_key||'—',bpm:Number(b.bpm)||0,description:b.description||'',basic:Number(b.basic_price)||50,stems:Number(b.stems_price)||70,sold:b.status==='sold',delivery_format:b.delivery_format||'preview_only',has_wav:!!b.has_wav,has_stems:!!b.has_stems,featured:!!b.featured,featured_order:Number(b.featured_order)||0,image:b.cover_path?SB_URL+'/storage/v1/object/public/beat-previews/'+b.cover_path:'',preview:b.preview_path?SB_URL+'/storage/v1/object/public/beat-previews/'+b.preview_path:null}));
-  beats=safe;cart=cart.filter(x=>beats.some(b=>b.id===x.id&&!b.sold&&b.delivery_format!=='preview_only'&&(x.tier==='basic'||(x.tier==='stems'&&b.delivery_format==='wav_stems'))));saveCart();render();renderCart();notice.textContent='LIVE CATALOG · '+safe.length+' published beats';
- }catch(e){notice.textContent='New releases are coming soon.';}
+.filters input,.filters select {
+  min-height:49px;
+  min-width:130px;
+  padding:13px;
+  border:1px solid #cbb4ac;
+  background:#fffaf5;
+  color:var(--ink);
 }
-loadPublishedBeats();
-  async function loadPublishedPacks(){
-    try{
-      const r=await fetch(SB_URL+'/rest/v1/public_studio_catalog?select=*&order=created_at.desc&limit=500',{headers:{apikey:SB_KEY}});
-      if(!r.ok)throw Error('Collections unavailable');const rows=await r.json();if(!Array.isArray(rows))return;
-      const group={sample:'sample-packs',drum:'drum-packs',tape:'beat-tapes'};
-      Object.values(group).forEach(id=>{const rail=document.querySelector('#'+id+' .packrail');rail.innerHTML='<div class="empty packempty">New releases will appear here soon.</div>'});
-      rows.forEach(p=>{const id=group[p.type];if(!id)return;const rail=document.querySelector('#'+id+' .packrail');const el=document.createElement('article');el.className='packcard';el.tabIndex=0;el.dataset.name=String(p.title||'').toLowerCase();el.dataset.genre=p.genre||'';el.dataset.mood=p.mood||'';el.dataset.sold=String(p.status==='sold');el.dataset.preview=p.preview_path?SB_URL+'/storage/v1/object/public/beat-previews/'+p.preview_path:'';el.dataset.contents=p.contents||'';el.dataset.description=p.description||'';el.dataset.price=String(p.price||0);
-      const image=p.cover_path?SB_URL+'/storage/v1/object/public/beat-previews/'+p.cover_path:'';
-      el.innerHTML='<div class="packart"'+(image?' style="background-image:linear-gradient(#24091044,#24091044),url(&quot;'+encodeURI(image).replace(/&/g,'&amp;')+'&quot;);background-size:cover;background-position:center"':'')+'><span>FREDDYBOY / COLLECTION</span><strong>'+esc(p.title)+'</strong><small>'+esc(p.status==='sold'?'COLLECTED':'EXPLORE RELEASE')+'</small></div><div class="packinfo"><strong>'+esc(p.title)+'</strong><small>'+esc(p.description||'Original FreddyBoy sounds')+'</small><span>'+esc(p.genre||'ORIGINAL SOUND')+' · '+euro(p.price)+'</span></div>';rail.append(el)});render();
-    }catch(e){console.warn('Public collection loading unavailable:',e.message)}
+.filters input {flex:1;min-width:200px}
+.searchsummary {
+  margin:15px 0 24px;
+  font-size:12px;
+  line-height:1.6;
+  color:var(--muted);
+}
+#clearFilters {margin-bottom:20px}
+.quickresults {
+  margin-bottom:26px;
+  padding:12px 16px;
+  max-height:360px;
+  overflow-y:auto;
+  border:1px solid #d7c2b9;
+  background:#faf5ef;
+}
+.quicktitle {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  padding:8px 0 13px;
+  border-bottom:1px solid var(--line);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+.quickrow {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  padding:13px 0;
+  border-bottom:1px solid #e5d9d0;
+}
+.quickrow strong {font-size:13px}
+.quickrow small {font-size:10px;color:var(--muted)}
+
+/* COLLECTIONS */
+.collectionbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  margin:28px 0 20px;
+  padding:18px 0;
+  border-bottom:1px solid var(--line);
+}
+.collectionbar h3 {
+  margin:0;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.collectionbar small {
+  display:block;
+  margin-top:8px;
+  color:var(--muted);
+  font:italic 15px Georgia,serif;
+}
+.controls {display:flex;gap:8px;flex-shrink:0}
+.arrow {
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border:1px solid #b79a98;
+  border-radius:50%;
+  background:transparent;
+  color:var(--wine);
+  font-size:23px;
+}
+.arrow:hover:not(:disabled) {background:var(--wine);color:white}
+.arrow:disabled {opacity:.3;cursor:default}
+.rail {
+  display:flex;
+  gap:12px;
+  width:100%;
+  min-width:0;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  overscroll-behavior-x:contain;
+  padding-bottom:20px;
+  scrollbar-width:thin;
+  scrollbar-color:#8c555b #e3d7cd;
+}
+.rail.dragging {cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.rail.dragging * {pointer-events:none}
+.card {
+  flex:0 0 calc((100% - 48px)/5);
+  min-width:0;
+  scroll-snap-align:start;
+  border:1px solid #ddcfc5;
+  background:var(--paper);
+  box-shadow:0 12px 32px #4b17210b;
+}
+.cover {
+  position:relative;
+  aspect-ratio:1.18;
+  overflow:hidden;
+  background:var(--wine);
+}
+.cover img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .4s;
+}
+.card:hover .cover img {transform:scale(1.04)}
+.coverFallback {
+  display:grid;
+  place-items:center;
+  width:100%;
+  height:100%;
+  background:linear-gradient(145deg,#2b0c14,#713b48);
+  color:#f2ede5;
+  font:italic 55px Georgia,serif;
+}
+.badge {
+  position:absolute;
+  top:9px;
+  left:9px;
+  z-index:2;
+  padding:7px 9px;
+  background:#f2ede5ed;
+  color:var(--wine);
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+.soldBadge {
+  position:absolute;
+  top:9px;
+  right:9px;
+  z-index:3;
+  padding:8px 12px;
+  background:var(--wine);
+  color:#fff4e9;
+  border:1px solid #e4b9b3;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.soldCard .cover img {filter:saturate(.72)}
+.play {
+  position:absolute;
+  right:10px;
+  bottom:10px;
+  z-index:4;
+  display:grid;
+  place-items:center;
+  width:40px;
+  height:40px;
+  border:0;
+  border-radius:50%;
+  background:var(--cream);
+  color:var(--wine);
+  font-size:18px;
+}
+.info {padding:14px}
+.info h4 {
+  margin:0 0 8px;
+  font:normal 23px Didot,Georgia,serif;
+}
+.info p {
+  min-height:35px;
+  color:#857174;
+  font-size:11px;
+  line-height:1.6;
+}
+.tags {display:flex;flex-wrap:wrap;gap:5px;margin:13px 0}
+.tags span {
+  padding:6px;
+  border:1px solid #e1d5cc;
+  color:#80666b;
+  font-size:9px;
+}
+.foot {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding-top:13px;
+  border-top:1px solid #dfd0c8;
+}
+.price {font:25px Georgia,serif}
+.price small {
+  display:block;
+  margin-bottom:5px;
+  color:#947e80;
+  font:9px Arial,sans-serif;
+  letter-spacing:1px;
+}
+.foot .btn {width:100%;padding:12px}
+.showcaseLabel {
+  display:inline-block;
+  padding:12px;
+  border:1px solid #c9aca8;
+  background:#f5e8df;
+  color:#6e3a46;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+.empty {
+  width:100%;
+  padding:40px;
+  border:1px dashed #bda6a1;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+  text-align:center;
+}
+.rail.singleItem .card {flex-basis:clamp(270px,33%,440px)}
+.rail.doubleItem .card {flex-basis:clamp(250px,37%,430px)}
+
+/* PACKS */
+.families {margin-top:90px}
+.packfamily {
+  padding:35px 0;
+  border-top:1px solid var(--line);
+  scroll-margin-top:110px;
+}
+.packfamily h2 {margin:12px 0 25px}
+.packcard {
+  flex:0 0 clamp(175px,26vw,260px);
+  min-width:0;
+  scroll-snap-align:start;
+  border:1px solid var(--line);
+  background:#f8f3ec;
+  cursor:pointer;
+  transition:transform .18s,box-shadow .18s;
+}
+.packcard:hover {
+  transform:translateY(-3px);
+  box-shadow:0 14px 26px #4b17211a;
+}
+.packart {
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  aspect-ratio:1;
+  padding:18px;
+  background:linear-gradient(145deg,#2c1019,#713b48);
+  color:#f3e9dd;
+}
+.packart strong {
+  font:italic clamp(23px,3vw,37px)/1.1 Georgia,serif;
+  overflow-wrap:anywhere;
+}
+.packart span,.packart small {
+  font-size:9px;
+  font-weight:700;
+  letter-spacing:1.5px;
+}
+.packinfo {display:grid;gap:8px;padding:16px}
+.packinfo strong {font-size:13px}
+.packinfo small {color:var(--muted);font-size:11px}
+.packinfo span {color:#90565d;font-size:10px}
+
+/* BEAT TAPE DETAIL PAGE */
+.tapePage {
+  min-height:65vh;
+  padding:45px 0 80px;
+}
+.tapeBack {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:35px;
+  color:var(--wine);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.4px;
+}
+.tapeHero {
+  display:grid;
+  grid-template-columns:minmax(0,360px) minmax(0,1fr);
+  gap:6%;
+  align-items:center;
+  padding-bottom:50px;
+  border-bottom:1px solid var(--line);
+}
+.tapeArtwork {
+  display:grid;
+  place-items:center;
+  aspect-ratio:1;
+  overflow:hidden;
+  background:linear-gradient(145deg,#2b0c14,#713b48);
+  color:#f2ede5;
+}
+.tapeArtwork img {width:100%;height:100%;object-fit:cover}
+.tapeArtwork .tapeMonogram {
+  font:italic 100px Georgia,serif;
+}
+.tapeHero h1 {
+  margin:15px 0;
+  font:normal clamp(45px,6vw,83px)/1.05 Didot,Georgia,serif;
+  letter-spacing:-2px;
+  overflow-wrap:anywhere;
+}
+.tapeHero p {
+  max-width:650px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.8;
+}
+.tapeMeta {
+  margin-top:25px;
+  color:#8e5962;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+.tapeTracks {padding-top:55px}
+.tapeTracks h2 {
+  font:normal clamp(38px,5vw,64px) Didot,Georgia,serif;
+  margin:12px 0;
+}
+.tapeTrackIntro {
+  margin-bottom:30px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+.tapeTrackGrid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+.tapeTrackGrid .card {width:100%;min-width:0}
+.tapeTrackGrid .cover {aspect-ratio:1.12}
+.tapeTrackGrid .info {padding:17px}
+.tapeTrackGrid .info h4 {font-size:25px}
+.tapeTrackGrid .info p {font-size:12px}
+.tapeTrackGrid .tags span {font-size:10px}
+.tapeTrackGrid .card .btn {width:100%}
+.tapeTrackGrid .empty {grid-column:1/-1}
+
+/* EDITION AND SUPPORT */
+.edition {
+  margin-top:70px;
+  padding:55px;
+  background:var(--wine);
+  color:#f4e9df;
+}
+.edition h2 {
+  margin:12px 0;
+  font:normal 53px Didot,Georgia,serif;
+}
+.edition p {
+  max-width:750px;
+  color:#dfc8c0;
+  font-size:13px;
+  line-height:1.8;
+}
+.support {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+  padding:65px 0;
+}
+.support h2 {
+  margin:10px 0;
+  font:normal 50px Didot,Georgia,serif;
+}
+.support p {font-size:13px;color:var(--muted)}
+.support .btn {overflow-wrap:anywhere}
+footer {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+  padding:38px 0;
+  border-top:1px solid var(--line);
+}
+.footeridentity strong {
+  color:var(--wine);
+  font:32px Didot,Georgia,serif;
+}
+.footeridentity p {
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.6;
+}
+.back-to-top-new {
+  display:flex;
+  align-items:center;
+  gap:18px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+.back-to-top-arrow {
+  display:grid;
+  place-items:center;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:var(--wine);
+  color:var(--cream);
+  font-size:25px;
+}
+
+/* MODALS */
+.modal {
+  position:fixed;
+  inset:0;
+  z-index:10020;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  background:#230b13ba;
+}
+.modal.open {display:flex}
+.dialog {
+  width:min(560px,100%);
+  max-height:90vh;
+  overflow-y:auto;
+  padding:28px;
+  background:#f8f1e9;
+}
+.dialog h2 {font:normal 38px Georgia,serif}
+.lineitem {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:15px 0;
+  border-bottom:1px solid var(--line);
+}
+.lineitem strong {font-size:13px}
+.lineitem small {
+  display:block;
+  margin-top:6px;
+  color:var(--muted);
+  font-size:11px;
+}
+.dialog label {
+  display:block;
+  margin:18px 0 8px;
+  font-size:11px;
+  font-weight:700;
+}
+.dialog input {
+  width:100%;
+  padding:13px;
+  border:1px solid var(--line);
+  background:#fffaf5;
+}
+.modalactions {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  gap:10px;
+  margin-top:22px;
+}
+.note {color:var(--muted);font-size:11px;line-height:1.7}
+.packdialog {
+  position:relative;
+  width:min(650px,94vw);
+  padding:0;
+}
+.packhero {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  min-height:150px;
+  padding:26px;
+  background:linear-gradient(120deg,#2a0d16,#642d3b);
+  color:#f3e9dd;
+}
+.packhero-monogram {font:italic 80px Georgia,serif}
+.packhero-caption {font-size:10px;letter-spacing:2px}
+.packbody {padding:32px}
+.packbody h2 {
+  margin:16px 0;
+  font:normal 48px Georgia,serif;
+  overflow-wrap:anywhere;
+}
+.pack-x {
+  position:absolute;
+  top:13px;
+  right:15px;
+  width:35px;
+  height:35px;
+  border:1px solid #d7b7b2;
+  background:var(--wine);
+  color:white;
+  font-size:24px;
+}
+.packdetailpanel {
+  margin:25px 0;
+  padding:24px;
+  border-left:3px solid #743e4b;
+  background:#f8f1e8;
+}
+.packdetailpanel strong {
+  display:block;
+  margin:12px 0;
+  font-size:10px;
+  letter-spacing:2px;
+}
+.packdetailpanel audio {width:100%}
+
+/* PREMIUM AUDIO PLAYER */
+.player {
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  z-index:10010;
+  display:none;
+  align-items:center;
+  gap:18px;
+  flex-wrap:wrap;
+  padding:16px 5%;
+  background:var(--deep);
+  color:#f4e9df;
+  box-shadow:0 -12px 35px #1a050b35;
+}
+.player.on {display:flex}
+.playeridentity {
+  display:grid;
+  gap:5px;
+  min-width:120px;
+  max-width:220px;
+}
+.playeridentity small {
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  opacity:.7;
+}
+.playeridentity strong {
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  font:normal 17px Georgia,serif;
+}
+.player button {
+  display:grid;
+  place-items:center;
+  flex:0 0 38px;
+  width:38px;
+  height:38px;
+  border:1px solid #a17a7f;
+  border-radius:50%;
+  background:transparent;
+  color:white;
+  font-size:19px;
+  transition:.2s;
+}
+.player button:hover {background:#6d3543}
+.player #toggleAudio {
+  flex:0 0 46px;
+  width:46px;
+  height:46px;
+  border-color:var(--cream);
+  background:var(--cream);
+  color:var(--wine);
+}
+.player #toggleAudio svg {
+  width:19px;
+  height:19px;
+  fill:currentColor;
+}
+.audioTrack {
+  display:flex;
+  flex:1;
+  flex-direction:column;
+  gap:6px;
+  min-width:150px;
+}
+.audioTrack input {
+  width:100%;
+  accent-color:#d6b3a7;
+  cursor:pointer;
+}
+.audioTrack small {color:#e3c8c2;font-size:10px}
+.player audio {display:none}
+#playerNotice {
+  flex:1 1 100%;
+  order:8;
+  margin:0;
+  color:#f3cfc6;
+  font-size:11px;
+}
+#playerNotice:empty {display:none}
+
+/* RESPONSIVE */
+@media(max-width:1200px) {
+  .card {flex-basis:calc((100% - 36px)/4)}
+  .tapeTrackGrid {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:1000px) {
+  .links {gap:12px}
+  .links a {font-size:9px}
+}
+@media(max-width:900px) {
+  .card {flex-basis:calc((100% - 24px)/3)}
+  .tapeTrackGrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px) {
+  body {padding-top:68px}
+  .wrap {width:calc(100% - 32px)}
+  .nav {
+    display:grid;
+    grid-template-columns:44px minmax(0,1fr) 44px;
+    gap:8px;
+    height:68px;
   }
-  loadPublishedPacks();
-
-</script><script>
-// Desktop mouse drag for horizontal collections; native touch swipe remains enabled.
-if(window.matchMedia('(pointer:fine)').matches){
- document.querySelectorAll('.rail').forEach(rail=>{
-  let down=false,startX=0,startLeft=0,moved=false;
-  rail.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button,a,input'))return;down=true;moved=false;startX=e.clientX;startLeft=rail.scrollLeft;});
-  window.addEventListener('pointermove',e=>{if(!down)return;let dx=e.clientX-startX;if(Math.abs(dx)>5){moved=true;rail.classList.add('dragging');rail.scrollLeft=startLeft-dx;}});
-  window.addEventListener('pointerup',()=>{if(down){down=false;rail.classList.remove('dragging')}});
-  rail.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
- });
+  .menu {
+    display:grid;
+    place-items:center;
+    width:44px;
+    height:44px;
+    border:0;
+    border-radius:50%;
+    background:var(--wine);
+    color:white;
+    font-size:22px;
+  }
+  .brand {justify-self:center;font-size:30px}
+  .cartbtn {justify-content:center}
+  .links {
+    display:none;
+    position:absolute;
+    top:68px;
+    left:0;
+    right:0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:18px 22px;
+    background:#3a111d;
+    color:white;
+    box-shadow:0 25px 50px #2b0c1455;
+  }
+  .links.open {display:flex}
+  .links a {
+    padding:19px 5px;
+    border-bottom:1px solid #85515b;
+    font:normal 19px Georgia,serif;
+  }
+  .hero {
+    grid-template-columns:minmax(0,1fr);
+    gap:35px;
+    padding:40px 0;
+  }
+  .hero h1 {
+    font-size:clamp(48px,11vw,70px);
+    letter-spacing:-2px;
+  }
+  .heroart {min-height:270px;box-shadow:10px 10px #e1d5c9}
+  .hero-logo {padding:20px 45px;font-size:60px}
+  .strip {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip span {
+    min-height:76px;
+    border-bottom:1px solid var(--line);
+    font-size:9px;
+  }
+  .section {padding-top:50px}
+  .section h2 {font-size:46px}
+  .filter-toggle {width:100%}
+  .filters {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    padding:15px;
+  }
+  .filters input,.filters select {width:100%;min-width:0}
+  .filters input,#productType {grid-column:1/-1}
+  .rail .card,.rail.singleItem .card,.rail.doubleItem .card {
+    flex:0 0 min(87%,340px);
+  }
+  .info {padding:17px}
+  .info h4 {font-size:27px}
+  .info p {font-size:13px}
+  .tags span {font-size:10px}
+  .packcard {flex:0 0 min(87%,340px)}
+  .tapePage {padding:25px 0 55px}
+  .tapeHero {grid-template-columns:1fr;gap:25px}
+  .tapeArtwork {max-width:440px;width:100%}
+  .tapeHero h1 {font-size:clamp(45px,10vw,65px)}
+  .tapeTrackGrid {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tapeTrackGrid .info {padding:12px}
+  .tapeTrackGrid .info h4 {font-size:21px}
+  .tapeTrackGrid .info p {font-size:11px}
+  .tapeTrackGrid .tags span {font-size:9px}
+  .edition {padding:30px 22px}
+  .edition h2 {font-size:42px}
+  .support {display:block;padding:50px 0}
+  .support h2 {font-size:42px}
+  .support .btn {max-width:100%;margin-top:15px}
+  footer {flex-direction:column;align-items:stretch}
+  .back-to-top-new {
+    justify-content:space-between;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .dialog {max-height:calc(100dvh - 24px);padding:22px}
+  .packdialog {padding:0}
+  .packbody {padding:24px}
+  .packbody h2 {font-size:38px}
+  .player {gap:10px;padding:12px}
+  .playeridentity {flex:1;min-width:0}
+  .audioTrack {order:5;flex:1 1 100%}
+  .quickrow {flex-direction:column;align-items:flex-start;gap:5px}
 }
-</script><script>
-document.querySelector('#quickResults').addEventListener('click',e=>{
- const row=e.target.closest('[data-jumpbeat]');if(!row)return;
- const id=row.dataset.jumpbeat;
- setTimeout(()=>{const card=[...document.querySelectorAll('#archive .card')].find(el=>el.querySelector('[data-buy="'+id+'"]')||el.querySelector('[data-id="'+id+'"]'));if(card)card.scrollIntoView({behavior:'smooth',block:'center',inline:'center'});},60);
+@media(max-width:400px) {
+  .wrap {width:calc(100% - 24px)}
+  .hero h1 {font-size:45px}
+  .collectionbar {flex-wrap:wrap}
+  .tapeTrackGrid {grid-template-columns:1fr}
+  .tapeTrackGrid .info h4 {font-size:26px}
+  .tapeTrackGrid .info p {font-size:13px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <button class="menu" id="menu" type="button"
+      aria-label="Open menu" aria-controls="links"
+      aria-expanded="false">☰</button>
+
+    <a class="brand" href="#top" id="homeBrand"
+      aria-label="FreddyBoy home">fb<span>.</span></a>
+
+    <nav class="links" id="links">
+      <a href="#beats">BEAT STORE</a>
+      <a href="#sample-packs">SAMPLE LOOP PACKS</a>
+      <a href="#drum-packs">DRUM PACKS</a>
+      <a href="#beat-tapes">BEAT TAPES</a>
+    </nav>
+
+    <button class="cartbtn" id="cartOpen" type="button"
+      aria-label="Open cart">
+      <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9" cy="21" r="1"/>
+        <circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.4 12.5a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 2-1.6L23 6H6"/>
+      </svg>
+      <span id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<div id="storeHome">
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">FREDDYBOY / INDEPENDENT SOUND STUDIO</div>
+      <h1>Sound has<br><em>a signature.</em></h1>
+      <p>
+        An exclusive archive of trap and hip-hop instrumentals.
+        Each beat is a one-of-one piece, available to a single artist.
+        Discover the one that belongs to your story.
+      </p>
+      <div class="heroactions">
+        <a class="btn" href="#beats">EXPLORE THE COLLECTION ↗</a>
+      </div>
+    </div>
+
+    <div class="heroart">
+      <div class="hero-logo">fb<span>.</span></div>
+      <small>FREDDYBOY / ORIGINAL SOUND</small>
+    </div>
+  </section>
+
+  <div class="strip">
+    <span>THE ARCHIVE</span>
+    <span>€50 WAV</span>
+    <span>€70 STEMS</span>
+    <span>ONE ARTIST PER BEAT</span>
+  </div>
+
+  <section class="section" id="beats">
+    <div class="eyebrow">THE SOUND LIBRARY</div>
+    <div class="livecatalog" id="liveCatalogNotice" role="status">
+      Connecting to FreddyBoy Studio…
+    </div>
+    <h2>The collection.</h2>
+    <p class="sub">
+      Explore the sound. Browse sideways with the arrows,
+      swipe on mobile, or use the scrollbar.
+    </p>
+
+    <div class="searchlabel">
+      EXPLORE THE ENTIRE FREDDYBOY CATALOG
+    </div>
+
+    <button class="filter-toggle" id="filterToggle"
+      type="button" aria-expanded="false"
+      aria-controls="filterPanel">
+      FILTERS <span id="filterSymbol">+</span>
+    </button>
+
+    <div class="filters" id="filterPanel" hidden>
+      <select id="productType" aria-label="Filter product type">
+        <option value="">All products</option>
+        <option value="beats">Beats</option>
+        <option value="sample-packs">Sample Loop Packs</option>
+        <option value="drum-packs">Drum Packs</option>
+        <option value="beat-tapes">Beat Tapes</option>
+      </select>
+
+      <input id="search" aria-label="Search products"
+        placeholder="Search title, mood, key or BPM…">
+
+      <select id="genre" aria-label="Filter genre">
+        <option value="">All genres</option>
+        <option>Trap</option>
+        <option>Hip-Hop</option>
+        <option>Drill</option>
+        <option>Boom Bap</option>
+        <option>R&amp;B</option>
+        <option>Lo-Fi</option>
+        <option>Afrobeat</option>
+        <option>Other</option>
+      </select>
+
+      <select id="mood" aria-label="Filter mood">
+        <option value="">All moods</option>
+        <option>Dark</option>
+        <option>Soulful</option>
+        <option>Aggressive</option>
+        <option>Cinematic</option>
+        <option>Chill</option>
+        <option>Melodic</option>
+        <option>Energetic</option>
+        <option>Sad</option>
+        <option>Uplifting</option>
+      </select>
+
+      <select id="availability" aria-label="Filter availability">
+        <option value="">All beats</option>
+        <option value="available">Available</option>
+        <option value="sold">Sold archive</option>
+      </select>
+    </div>
+
+    <p class="searchsummary" id="searchSummary" aria-live="polite"></p>
+
+    <button class="btn outline" id="clearFilters"
+      type="button" hidden>CLEAR FILTERS ×</button>
+
+    <div class="quickresults" id="quickResults"
+      aria-live="polite" hidden></div>
+
+    <div class="collectionbar">
+      <div>
+        <h3>THE FREDDYBOY SELECTION</h3>
+        <small>Curated sounds / Vol. 01</small>
+      </div>
+    </div>
+    <div class="rail" id="featured"></div>
+
+    <div class="collectionbar">
+      <div>
+        <h3>01 / THE COMPLETE ARCHIVE</h3>
+        <small id="archiveCount">All instrumentals</small>
+      </div>
+      <div class="controls">
+        <button class="arrow" id="prev" type="button"
+          aria-label="Previous beats">←</button>
+        <button class="arrow" id="next" type="button"
+          aria-label="Next beats">→</button>
+      </div>
+    </div>
+    <div class="rail" id="archive" tabindex="0"
+      aria-label="Complete beat collection"></div>
+  </section>
+
+  <section class="families">
+    <article class="packfamily" id="sample-packs">
+      <div class="eyebrow">02 / THE CREATIVE LIBRARY</div>
+      <h2>Sample &amp; loop packs.</h2>
+      <div class="rail packrail" data-pack="sample-packs">
+        <div class="empty">New releases will appear here soon.</div>
+      </div>
+    </article>
+
+    <article class="packfamily" id="drum-packs">
+      <div class="eyebrow">03 / THE RHYTHM LIBRARY</div>
+      <h2>Drum packs.</h2>
+      <div class="rail packrail" data-pack="drum-packs">
+        <div class="empty">New releases will appear here soon.</div>
+      </div>
+    </article>
+
+    <article class="packfamily" id="beat-tapes">
+      <div class="eyebrow">04 / THE ARCHIVES</div>
+      <h2>Beat tapes.</h2>
+      <div class="rail packrail" data-pack="beat-tapes">
+        <div class="empty">New releases will appear here soon.</div>
+      </div>
+    </article>
+  </section>
+
+  <section class="edition">
+    <div class="eyebrow" style="color:#d5b4aa">
+      THE TWO FILE EDITIONS
+    </div>
+    <h2>Own the moment.</h2>
+    <p>
+      €50 WAV includes the stereo master.
+      €70 full stems includes the stereo WAV and separated tracks.
+      Both are intended for exclusive purchase.
+      Final license terms are agreed before payment.
+    </p>
+  </section>
+
+</div>
+
+<!-- DEDICATED BEAT TAPE VIEW -->
+<section class="tapePage" id="tapePage" hidden>
+  <a class="tapeBack" href="#beat-tapes" id="tapeBack">
+    ← BACK TO THE COLLECTION
+  </a>
+
+  <div class="tapeHero">
+    <div class="tapeArtwork" id="tapeArtwork">
+      <span class="tapeMonogram">fb.</span>
+    </div>
+    <div>
+      <div class="eyebrow">FREDDYBOY / BEAT TAPE</div>
+      <h1 id="tapeTitle">The tape.</h1>
+      <p id="tapeDescription"></p>
+      <div class="tapeMeta" id="tapeMeta"></div>
+    </div>
+  </div>
+
+  <div class="tapeTracks">
+    <div class="eyebrow">THE TRACKLIST</div>
+    <h2>Inside the tape.</h2>
+    <p class="tapeTrackIntro">
+      Each instrumental is its own exclusive release.
+      Listen to the previews and license an available beat individually.
+      Sold tracks remain visible in the archive.
+    </p>
+    <div class="tapeTrackGrid" id="tapeTrackGrid"></div>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div>
+    <div class="eyebrow">PRIVATE SUPPORT</div>
+    <h2>Let us talk sound.</h2>
+    <p>
+      Questions about a beat, files, licensing or an order?
+      Contact FreddyBoy directly.
+    </p>
+  </div>
+  <a class="btn"
+    href="mailto:freddyboy2775@gmail.com?subject=FreddyBoy%20Support">
+    FREDDYBOY2775@GMAIL.COM ↗
+  </a>
+</section>
+
+<footer>
+  <div class="footeridentity">
+    <strong>FREDDYBOY.</strong>
+    <p>© FreddyBoy · Independent producer storefront</p>
+    <p>An independent sound atelier. Original sound, curated with intention.</p>
+  </div>
+  <a class="back-to-top-new" href="#top">
+    <span>BACK TO TOP</span>
+    <span class="back-to-top-arrow">↑</span>
+  </a>
+</footer>
+
+</main>
+
+<!-- CART -->
+<div class="modal" id="cartModal" role="dialog"
+  aria-modal="true" aria-labelledby="cartTitle">
+  <div class="dialog">
+    <div class="eyebrow">YOUR SELECTION</div>
+    <h2 id="cartTitle">The bag.</h2>
+    <div id="cartItems"></div>
+    <div class="lineitem">
+      <strong>SUBTOTAL</strong>
+      <strong id="total">€0</strong>
+    </div>
+    <label for="deliveryEmail">DELIVERY EMAIL FOR YOUR ORDER</label>
+    <input id="deliveryEmail" type="email" autocomplete="email"
+      placeholder="artist@example.com">
+    <p class="note">
+      Payment and automatic delivery are not active yet.
+      Your bag does not reserve beats.
+    </p>
+    <div class="modalactions">
+      <button class="btn outline" id="closeCart"
+        type="button">CONTINUE BROWSING</button>
+      <button class="btn" id="request"
+        type="button">REQUEST ORDER DETAILS ↗</button>
+    </div>
+  </div>
+</div>
+
+<!-- LICENSE -->
+<div class="modal" id="licenseModal" role="dialog"
+  aria-modal="true" aria-labelledby="licenseTitle">
+  <div class="dialog">
+    <div class="eyebrow">EXCLUSIVE LICENSE</div>
+    <h2 id="licenseTitle"></h2>
+    <p class="note">
+      Choose a file edition. Only one buyer may purchase each beat.
+    </p>
+    <div id="licenseChoices"></div>
+    <div class="modalactions">
+      <button class="btn outline" id="closeLicense"
+        type="button">CLOSE</button>
+    </div>
+  </div>
+</div>
+
+<!-- PACK DETAILS -->
+<div class="modal" id="packModal" role="dialog"
+  aria-modal="true" aria-labelledby="packTitle">
+  <div class="dialog packdialog">
+    <button class="pack-x" id="packX" type="button"
+      aria-label="Close details">×</button>
+    <div class="packhero">
+      <span class="packhero-monogram">fb.</span>
+      <span class="packhero-caption">
+        FREDDYBOY / SOUND COLLECTION
+      </span>
+    </div>
+    <div class="packbody">
+      <div class="eyebrow" id="packType"></div>
+      <h2 id="packTitle"></h2>
+      <p class="note" id="packDescription"></p>
+      <div class="packdetailpanel">
+        <strong>WHAT'S INSIDE</strong>
+        <p id="packContents"></p>
+        <strong>LISTENING PREVIEW</strong>
+        <audio id="packAudio" controls preload="metadata"
+          controlslist="nodownload noplaybackrate"></audio>
+        <p id="packAudioNotice" class="note"></p>
+      </div>
+      <p class="note">
+        Contact FreddyBoy for availability and licensing details.
+      </p>
+      <button class="btn outline" id="closePack"
+        type="button">BACK TO COLLECTION ↗</button>
+    </div>
+  </div>
+</div>
+
+<!-- PLAYER -->
+<div class="player" id="player">
+  <div class="playeridentity">
+    <small>NOW LISTENING</small>
+    <strong id="playing"></strong>
+  </div>
+
+  <button id="previousTrack" type="button"
+    aria-label="Previous beat">←</button>
+
+  <button id="toggleAudio" type="button"
+    aria-label="Play preview">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 4v16l13-8z"/>
+    </svg>
+  </button>
+
+  <div class="audioTrack">
+    <input id="seekAudio" type="range"
+      min="0" max="1000" value="0"
+      aria-label="Preview position">
+    <small id="audioTime">0:00 / 0:00</small>
+  </div>
+
+  <audio id="audio" preload="metadata"
+    controlslist="nodownload noplaybackrate"></audio>
+
+  <button id="nextTrack" type="button"
+    aria-label="Next beat">→</button>
+
+  <button id="closePlayer" type="button"
+    aria-label="Close player">×</button>
+
+  <p id="playerNotice" role="status"></p>
+</div>
+
+<script>
+"use strict";
+
+const SB_URL = "https://suttdipeezfpeygmzgut.supabase.co";
+const SB_KEY = "sb_publishable_Tf_hgb-Iv9Y-fk9nXx9YnA_qpecYG63";
+const SUPPORT_EMAIL = "freddyboy2775@gmail.com";
+const CART_KEY = "freddyboy-cart-v2";
+
+const $ = selector => document.querySelector(selector);
+
+const esc = value => String(value ?? "").replace(
+  /[&<>"']/g,
+  character => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[character]
+);
+
+const euro = value => "€" + Number(value || 0).toFixed(0);
+const sameId = (a,b) => String(a) === String(b);
+
+let beats = [];
+let packs = [];
+let cart = [];
+let activePreviewId = null;
+let activeTapeId = null;
+
+/* FILTERS */
+$("#filterToggle").addEventListener("click", () => {
+  const panel = $("#filterPanel");
+  const opening = panel.hidden;
+  panel.hidden = !opening;
+  $("#filterToggle").setAttribute(
+    "aria-expanded", String(opening)
+  );
+  $("#filterSymbol").textContent = opening ? "−" : "+";
 });
-</script><script>
-(function(){
- const modal=document.getElementById('packModal');
- const close=()=>{document.getElementById('packAudio').pause();modal.classList.remove('open');document.body.style.overflow='';};
- const open=card=>{
-  const section=card.closest('.packfamily');
-  document.getElementById('packType').textContent=section.querySelector('.eyebrow').textContent;
-  document.getElementById('packTitle').textContent=card.querySelector('.packinfo strong').textContent;
-  document.getElementById('packDescription').textContent=card.querySelector('.packinfo small').textContent;
-  const name=card.querySelector('.packinfo strong').textContent;
-  const contents={
-    'MAISON MELODIES':'12 melodic loops · WAV format · BPM and key labels · royalty terms to be defined',
-    'MIDNIGHT TEXTURES':'8 ambient loops · atmospheric layers · WAV format · royalty terms to be defined',
-    'BORDEAUX DRUMS':'32 one-shots · kicks, snares, hats and 808s · WAV format',
-    'DUST & KICKS':'24 boom-bap drum sounds · kicks, snares, percussion and textures',
-    'AFTER DARK VOL. I':'6 instrumental tracks · tracklist and preview player planned',
-    'THE IVORY SESSIONS':'5 instrumental tracks · tracklist and preview player planned'
+
+/* MENU */
+$("#menu").addEventListener("click", () => {
+  const opened = $("#links").classList.toggle("open");
+  $("#menu").textContent = opened ? "×" : "☰";
+  $("#menu").setAttribute("aria-expanded", String(opened));
+});
+
+$("#links").addEventListener("click", event => {
+  if (!event.target.closest("a")) return;
+  $("#links").classList.remove("open");
+  $("#menu").textContent = "☰";
+  $("#menu").setAttribute("aria-expanded", "false");
+});
+
+/* CART */
+function restoreCart() {
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem(CART_KEY) || "[]"
+    );
+    if (Array.isArray(saved)) {
+      cart = saved.filter(item =>
+        item &&
+        item.id != null &&
+        ["basic","stems"].includes(item.tier)
+      ).slice(0,100);
+    }
+  } catch {
+    cart = [];
+  }
+}
+
+function saveCart() {
+  try {
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  } catch {}
+}
+
+restoreCart();
+
+function eligible(beat,tier) {
+  if (!beat || beat.sold ||
+      beat.delivery_format === "preview_only" ||
+      !beat.has_wav) return false;
+
+  if (tier === "basic") return true;
+
+  return tier === "stems" &&
+    beat.delivery_format === "wav_stems" &&
+    beat.has_stems;
+}
+
+function renderCart() {
+  const seen = new Set();
+
+  cart = cart.filter(item => {
+    const beat = beats.find(b => sameId(b.id,item.id));
+    const key = String(item.id);
+    if (!eligible(beat,item.tier) || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  saveCart();
+
+  $("#cartCount").textContent = cart.length;
+
+  $("#cartItems").innerHTML = cart.length
+    ? cart.map((item,index) => {
+        const beat = beats.find(b => sameId(b.id,item.id));
+        return `
+          <div class="lineitem">
+            <div>
+              <strong>${esc(beat.name)}</strong>
+              <small>
+                ${item.tier === "basic" ? "WAV master" : "WAV + stems"}
+                · ${euro(beat[item.tier])}
+              </small>
+            </div>
+            <button class="btn outline" type="button"
+              data-remove="${index}">REMOVE</button>
+          </div>
+        `;
+      }).join("")
+    : '<p class="note">Your bag is empty.</p>';
+
+  const total = cart.reduce((sum,item) => {
+    const beat = beats.find(b => sameId(b.id,item.id));
+    return sum + (beat ? Number(beat[item.tier]) || 0 : 0);
+  },0);
+
+  $("#total").textContent = euro(total);
+}
+
+function showModal(id) {
+  $(id).classList.add("open");
+}
+
+function hideModal(id) {
+  $(id).classList.remove("open");
+}
+
+$("#cartOpen").onclick = () => {
+  renderCart();
+  showModal("#cartModal");
+};
+
+$("#closeCart").onclick = () => hideModal("#cartModal");
+$("#closeLicense").onclick = () => hideModal("#licenseModal");
+
+$("#cartItems").addEventListener("click", event => {
+  const button = event.target.closest("[data-remove]");
+  if (!button) return;
+  cart.splice(Number(button.dataset.remove),1);
+  renderCart();
+});
+
+$("#request").onclick = () => {
+  const input = $("#deliveryEmail");
+
+  if (!input.value.trim() || !input.reportValidity()) {
+    if (!input.value.trim()) {
+      input.setCustomValidity("Enter your delivery email.");
+      input.reportValidity();
+      input.setCustomValidity("");
+    }
+    return;
+  }
+
+  if (!cart.length) {
+    alert("Add a beat to your bag first.");
+    return;
+  }
+
+  const lines = cart.map(item => {
+    const beat = beats.find(b => sameId(b.id,item.id));
+    return beat.name + " · " +
+      (item.tier === "basic" ? "WAV" : "Stems") +
+      " · " + euro(beat[item.tier]);
+  }).join("\n");
+
+  location.href =
+    "mailto:" + SUPPORT_EMAIL +
+    "?subject=" + encodeURIComponent("FreddyBoy order enquiry") +
+    "&body=" + encodeURIComponent(
+      "Delivery email: " + input.value +
+      "\n\n" + lines +
+      "\n\nPlease confirm availability and payment options."
+    );
+};
+
+for (const id of ["#cartModal","#licenseModal","#packModal"]) {
+  $(id).addEventListener("click", event => {
+    if (event.target === $(id)) {
+      if (id === "#packModal") $("#packAudio").pause();
+      hideModal(id);
+    }
+  });
+}
+
+/* PRODUCT CARD */
+function beatCard(beat) {
+  const unavailable = !eligible(beat,"basic");
+
+  const artwork = beat.image
+    ? `<img src="${esc(beat.image)}"
+         alt="Artwork for ${esc(beat.name)}" loading="lazy">`
+    : '<div class="coverFallback">fb.</div>';
+
+  return `
+    <article class="card ${beat.sold ? "soldCard" : ""}">
+      <div class="cover">
+        ${artwork}
+        <span class="badge">${esc(beat.genre)}</span>
+        ${beat.sold ? '<span class="soldBadge">SOLD</span>' : ""}
+        <button class="play" type="button"
+          data-play="${esc(beat.id)}"
+          aria-label="Play ${esc(beat.name)}">▶</button>
+      </div>
+      <div class="info">
+        <h4>${esc(beat.name)}</h4>
+        <p>${esc(beat.description)}</p>
+        <div class="tags">
+          <span>${beat.bpm} BPM</span>
+          <span>${esc(beat.key)}</span>
+          <span>${esc(beat.mood)}</span>
+        </div>
+        <div class="foot">
+          <div class="price">
+            ${beat.delivery_format === "preview_only"
+              ? "<small>SHOWCASE</small>PREVIEW"
+              : `<small>STARTING AT</small>${euro(beat.basic)}`}
+          </div>
+          ${unavailable
+            ? `<span class="showcaseLabel">${
+                beat.sold ? "COLLECTED" : "STREAMING PREVIEW"
+              }</span>`
+            : `<button class="btn" type="button"
+                data-buy="${esc(beat.id)}">LICENSE BEAT ↗</button>`}
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+/* FILTERED STORE */
+function render() {
+  const q = $("#search").value.trim().toLowerCase();
+  const genre = $("#genre").value;
+  const mood = $("#mood").value;
+  const availability = $("#availability").value;
+  const type = $("#productType").value;
+
+  const matchesBeat = beat => {
+    const text = [
+      beat.name,beat.genre,beat.mood,beat.key,
+      beat.bpm,beat.description,"beat"
+    ].join(" ").toLowerCase();
+
+    return text.includes(q) &&
+      (!genre || beat.genre === genre) &&
+      (!mood || beat.mood === mood) &&
+      (!availability ||
+        (availability === "sold" ? beat.sold : !beat.sold));
   };
-  document.getElementById('packContents').textContent=card.dataset.contents||'Contact FreddyBoy for the full contents.';const pa=document.getElementById('packAudio');pa.pause();pa.removeAttribute('src');if(card.dataset.preview)pa.src=card.dataset.preview;pa.load();document.getElementById('packAudioNotice').textContent=card.dataset.preview?'Tap play to hear the preview.':'No audio preview is available for this release.';
-  modal.classList.add('open');document.getElementById('closePack').focus();
- };
- document.querySelectorAll('.packfamily').forEach(section=>{
-  section.addEventListener('click',e=>{const card=e.target.closest('.packcard');if(card)open(card)});
-  section.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.packcard')){e.preventDefault();open(e.target)}});
- });
- document.getElementById('closePack').addEventListener('click',close);document.getElementById('packX').addEventListener('click',close);
- modal.addEventListener('click',e=>{if(e.target===modal)close()});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))close()});
-})();
-</script></body></html>
+
+  const list = type && type !== "beats"
+    ? [] : beats.filter(matchesBeat);
+
+  const featured = type && type !== "beats"
+    ? [] : beats.filter(b => b.featured)
+      .sort((a,b) =>
+        (a.featured_order || 999) - (b.featured_order || 999))
+      .filter(matchesBeat);
+
+  $("#archive").innerHTML = list.length
+    ? list.map(beatCard).join("")
+    : '<div class="empty">No beats match this selection.</div>';
+
+  $("#featured").innerHTML = featured.length
+    ? featured.map(beatCard).join("")
+    : '<div class="empty">Handpicked sounds. Coming soon.</div>';
+
+  $("#archiveCount").textContent =
+    list.length + " beat" + (list.length === 1 ? "" : "s") +
+    " in this view";
+
+  let packsShown = 0;
+
+  document.querySelectorAll(".packfamily").forEach(section => {
+    let visible = 0;
+
+    section.querySelectorAll(".packcard").forEach(element => {
+      const ok =
+        (!q || element.dataset.name.includes(q)) &&
+        (!genre || element.dataset.genre === genre) &&
+        (!mood || element.dataset.mood === mood) &&
+        (!availability ||
+          (availability === "sold"
+            ? element.dataset.sold === "true"
+            : element.dataset.sold !== "true")) &&
+        (!type || type === section.id);
+
+      element.hidden = !ok;
+      if (ok) visible++;
+    });
+
+    section.hidden = visible === 0 &&
+      !!(q || genre || mood || availability || type);
+
+    packsShown += visible;
+  });
+
+  const filtering = !!(q || genre || mood || availability || type);
+
+  $("#clearFilters").hidden = !filtering;
+  $("#searchSummary").textContent = filtering
+    ? `${list.length} beats and ${packsShown} collections match your search`
+    : "Browse beats, sample loops, drums and beat tapes";
+
+  const quick = $("#quickResults");
+
+  if (filtering) {
+    const beatItems = list.slice(0,5).map(b => `
+      <a href="#archive" class="quickrow"
+        data-jumpbeat="${esc(b.id)}">
+        <strong>${esc(b.name)}</strong>
+        <small>BEAT · ${b.bpm} BPM · ${esc(b.genre)}</small>
+      </a>
+    `);
+
+    const packItems = [
+      ...document.querySelectorAll(".packcard:not([hidden])")
+    ].slice(0,5).map(el => `
+      <a href="#${el.closest(".packfamily").id}" class="quickrow">
+        <strong>${esc(el.dataset.title)}</strong>
+        <small>COLLECTION · PREVIEW</small>
+      </a>
+    `);
+
+    quick.innerHTML = `
+      <div class="quicktitle">
+        MATCHING PRODUCTS
+        <span>${list.length + packsShown} FOUND</span>
+      </div>
+      ${beatItems.concat(packItems).join("") ||
+        '<p class="note">No matches. Try another search.</p>'}
+    `;
+    quick.hidden = false;
+  } else {
+    quick.hidden = true;
+    quick.innerHTML = "";
+  }
+
+  for (const id of ["archive","featured"]) {
+    const rail = $("#" + id);
+    const count = rail.querySelectorAll(".card").length;
+    rail.classList.toggle("singleItem",count === 1);
+    rail.classList.toggle("doubleItem",count === 2);
+  }
+
+  $("#archive").scrollLeft = 0;
+  updateArrows();
+}
+
+for (const id of [
+  "search","genre","mood","availability","productType"
+]) {
+  $("#" + id).addEventListener(
+    id === "search" ? "input" : "change",render
+  );
+}
+
+$("#clearFilters").onclick = () => {
+  for (const id of [
+    "search","genre","mood","availability","productType"
+  ]) $("#" + id).value = "";
+
+  render();
+  $("#filterPanel").hidden = false;
+  $("#filterToggle").setAttribute("aria-expanded","true");
+  $("#filterSymbol").textContent = "−";
+  $("#search").focus();
+};
+
+/* ARCHIVE ARROWS */
+function updateArrows() {
+  const rail = $("#archive");
+  const max = Math.max(0,rail.scrollWidth - rail.clientWidth);
+  $("#prev").disabled = rail.scrollLeft <= 2;
+  $("#next").disabled = rail.scrollLeft >= max - 2 || max <= 0;
+}
+
+function step(direction) {
+  const rail = $("#archive");
+  const items = [...rail.querySelectorAll(".card")];
+  if (!items.length) return;
+
+  const first = items[0].offsetLeft;
+  const left = rail.scrollLeft;
+  let index = 0;
+  let distance = Infinity;
+
+  items.forEach((item,i) => {
+    const d = Math.abs(item.offsetLeft - first - left);
+    if (d < distance) {
+      distance = d;
+      index = i;
+    }
+  });
+
+  const target = items[Math.max(
+    0,Math.min(items.length - 1,index + direction)
+  )];
+
+  rail.scrollTo({
+    left:Math.max(0,target.offsetLeft - first),
+    behavior:"smooth"
+  });
+}
+
+$("#prev").onclick = () => step(-1);
+$("#next").onclick = () => step(1);
+$("#archive").addEventListener("scroll",updateArrows,{passive:true});
+window.addEventListener("resize",updateArrows);
+
+/* AUDIO PLAYER */
+const audio = $("#audio");
+const toggleAudio = $("#toggleAudio");
+const seekAudio = $("#seekAudio");
+const audioTime = $("#audioTime");
+
+const PLAY_ICON =
+  '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+  '<path d="M7 4v16l13-8z"/></svg>';
+
+const PAUSE_ICON =
+  '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+  '<rect x="5" y="4" width="5" height="16" rx="1"/>' +
+  '<rect x="14" y="4" width="5" height="16" rx="1"/></svg>';
+
+function stamp(value) {
+  if (!Number.isFinite(value)) return "0:00";
+  return Math.floor(value / 60) + ":" +
+    String(Math.floor(value % 60)).padStart(2,"0");
+}
+
+function syncAudio() {
+  toggleAudio.innerHTML = audio.paused ? PLAY_ICON : PAUSE_ICON;
+  toggleAudio.setAttribute(
+    "aria-label",audio.paused ? "Play preview" : "Pause preview"
+  );
+
+  seekAudio.value =
+    Number.isFinite(audio.duration) && audio.duration > 0
+      ? Math.round(audio.currentTime / audio.duration * 1000)
+      : 0;
+
+  audioTime.textContent =
+    stamp(audio.currentTime) + " / " + stamp(audio.duration);
+}
+
+function playerStatus(message) {
+  $("#playerNotice").textContent = message;
+}
+
+function startPreview(id) {
+  const beat = beats.find(b => sameId(b.id,id));
+  if (!beat) return;
+
+  activePreviewId = beat.id;
+  $("#playing").textContent = beat.name;
+  $("#player").classList.add("on");
+
+  audio.pause();
+
+  if (!beat.preview) {
+    audio.removeAttribute("src");
+    audio.load();
+    playerStatus(
+      "Preview not uploaded yet. Add an MP3 in FreddyBoy Studio."
+    );
+    syncAudio();
+    return;
+  }
+
+  audio.src = beat.preview;
+  playerStatus("");
+  syncAudio();
+
+  audio.play().catch(() => {
+    playerStatus("Tap play to start this preview.");
+  });
+}
+
+toggleAudio.onclick = () => {
+  if (!audio.getAttribute("src")) return;
+
+  if (audio.paused) {
+    audio.play().catch(() => playerStatus("Tap play to start."));
+  } else {
+    audio.pause();
+  }
+};
+
+seekAudio.oninput = () => {
+  if (Number.isFinite(audio.duration) && audio.duration > 0) {
+    audio.currentTime =
+      Number(seekAudio.value) / 1000 * audio.duration;
+  }
+};
+
+for (const event of [
+  "play","pause","timeupdate","loadedmetadata","durationchange"
+]) {
+  audio.addEventListener(event,syncAudio);
+}
+
+function changePreview(direction) {
+  if (!beats.length) return;
+
+  let index = beats.findIndex(b => sameId(b.id,activePreviewId));
+  if (index < 0) index = 0;
+  else index = (index + direction + beats.length) % beats.length;
+
+  startPreview(beats[index].id);
+}
+
+$("#previousTrack").onclick = () => changePreview(-1);
+$("#nextTrack").onclick = () => changePreview(1);
+
+audio.addEventListener("ended",() => changePreview(1));
+audio.addEventListener("error",() => {
+  playerStatus("This audio preview could not be loaded.");
+});
+
+$("#closePlayer").onclick = () => {
+  audio.pause();
+  $("#player").classList.remove("on");
+};
+
+/* LICENSE MODAL */
+function openLicense(id) {
+  const beat = beats.find(b => sameId(b.id,id));
+  if (!eligible(beat,"basic")) return;
+
+  $("#licenseTitle").textContent = beat.name;
+
+  const editions = [
+    ["basic","WAV MASTER","Stereo WAV file"]
+  ];
+
+  if (eligible(beat,"stems")) {
+    editions.push([
+      "stems","FULL STEMS","Stereo WAV and separated tracks"
+    ]);
+  }
+
+  $("#licenseChoices").innerHTML = editions.map(
+    ([tier,title,description]) => `
+      <div class="lineitem">
+        <div>
+          <strong>${title} · ${euro(beat[tier])}</strong>
+          <small>${description}</small>
+        </div>
+        <button class="btn" type="button"
+          data-add="${esc(beat.id)}"
+          data-tier="${tier}">+ BAG</button>
+      </div>
+    `
+  ).join("");
+
+  showModal("#licenseModal");
+}
+
+$("#licenseChoices").addEventListener("click",event => {
+  const button = event.target.closest("[data-add]");
+  if (!button) return;
+
+  const id = button.dataset.add;
+  const tier = button.dataset.tier;
+  const beat = beats.find(b => sameId(b.id,id));
+
+  if (!eligible(beat,tier)) {
+    alert("This edition is unavailable.");
+    return;
+  }
+
+  if (cart.some(item => sameId(item.id,id))) {
+    alert("This beat is already in your bag.");
+    return;
+  }
+
+  cart.push({id:String(id),tier});
+  renderCart();
+  hideModal("#licenseModal");
+  showModal("#cartModal");
+});
+
+/* ALL BEAT CARDS, INCLUDING TAPE TRACKS */
+document.addEventListener("click",event => {
+  const play = event.target.closest("[data-play]");
+  if (play) {
+    startPreview(play.dataset.play);
+    return;
+  }
+
+  const buy = event.target.closest("[data-buy]");
+  if (buy) openLicense(buy.dataset.buy);
+});
+
+/* QUICK SEARCH */
+$("#quickResults").addEventListener("click",event => {
+  const row = event.target.closest("[data-jumpbeat]");
+  if (!row) return;
+
+  const id = row.dataset.jumpbeat;
+
+  setTimeout(() => {
+    const button = [...document.querySelectorAll(
+      "#archive [data-play]"
+    )].find(el => sameId(el.dataset.play,id));
+
+    if (button) {
+      button.closest(".card").scrollIntoView({
+        behavior:"smooth",
+        block:"center",
+        inline:"center"
+      });
+    }
+  },80);
+});
+
+/* PACK AND TAPE CARDS */
+function packCard(product) {
+  const element = document.createElement("article");
+  element.className = "packcard";
+  element.tabIndex = 0;
+  element.setAttribute("role","button");
+  element.setAttribute(
+    "aria-label","Open " + product.title
+  );
+
+  element.dataset.id = String(product.id);
+  element.dataset.title = product.title;
+  element.dataset.name = product.title.toLowerCase();
+  element.dataset.genre = product.genre;
+  element.dataset.mood = product.mood;
+  element.dataset.sold = String(product.status === "sold");
+
+  const art = document.createElement("div");
+  art.className = "packart";
+
+  if (product.image) {
+    art.style.backgroundImage =
+      'linear-gradient(#24091044,#24091044),url("' +
+      product.image.replace(/["\\]/g,"") + '")';
+    art.style.backgroundSize = "cover";
+    art.style.backgroundPosition = "center";
+  }
+
+  art.innerHTML = `
+    <span>FREDDYBOY / COLLECTION</span>
+    <strong>${esc(product.title)}</strong>
+    <small>${
+      product.status === "sold" ? "COLLECTED" : "EXPLORE RELEASE"
+    }</small>
+  `;
+
+  const info = document.createElement("div");
+  info.className = "packinfo";
+  info.innerHTML = `
+    <strong>${esc(product.title)}</strong>
+    <small>${esc(product.description || "Original FreddyBoy sounds")}</small>
+    <span>${esc(product.genre || "ORIGINAL SOUND")}
+      · ${euro(product.price)}</span>
+  `;
+
+  element.append(art,info);
+  return element;
+}
+
+function renderPacks() {
+  const groups = {
+    sample:"sample-packs",
+    drum:"drum-packs",
+    tape:"beat-tapes"
+  };
+
+  Object.values(groups).forEach(id => {
+    const rail = document.querySelector("#" + id + " .packrail");
+    rail.innerHTML =
+      '<div class="empty">New releases will appear here soon.</div>';
+  });
+
+  packs.forEach(product => {
+    const sectionId = groups[product.type];
+    if (!sectionId) return;
+
+    const rail = document.querySelector(
+      "#" + sectionId + " .packrail"
+    );
+
+    if (rail.querySelector(".empty")) rail.innerHTML = "";
+    rail.append(packCard(product));
+  });
+
+  render();
+}
+
+function openPack(product) {
+  $("#packType").textContent =
+    product.type === "sample"
+      ? "SAMPLE & LOOP COLLECTION"
+      : "DRUM COLLECTION";
+
+  $("#packTitle").textContent = product.title;
+  $("#packDescription").textContent = product.description;
+  $("#packContents").textContent =
+    product.contents || "Contact FreddyBoy for the full contents.";
+
+  const preview = $("#packAudio");
+  preview.pause();
+  preview.removeAttribute("src");
+
+  if (product.preview) preview.src = product.preview;
+  preview.load();
+
+  $("#packAudioNotice").textContent = product.preview
+    ? "Tap play to hear the preview."
+    : "No audio preview is available for this release.";
+
+  showModal("#packModal");
+}
+
+function closePack() {
+  $("#packAudio").pause();
+  hideModal("#packModal");
+}
+
+$("#closePack").onclick = closePack;
+$("#packX").onclick = closePack;
+
+document.querySelectorAll(".packfamily").forEach(section => {
+  const activate = card => {
+    const product = packs.find(
+      p => sameId(p.id,card.dataset.id)
+    );
+    if (!product) return;
+
+    if (product.type === "tape") {
+      location.hash = "tape/" + encodeURIComponent(product.id);
+    } else {
+      openPack(product);
+    }
+  };
+
+  section.addEventListener("click",event => {
+    const card = event.target.closest(".packcard");
+    if (card) activate(card);
+  });
+
+  section.addEventListener("keydown",event => {
+    if ((event.key === "Enter" || event.key === " ") &&
+        event.target.matches(".packcard")) {
+      event.preventDefault();
+      activate(event.target);
+    }
+  });
+});
+
+/* DEDICATED TAPE PAGES */
+function tapeTracks(product) {
+  const explicitIds = Array.isArray(product.track_ids)
+    ? product.track_ids.map(String)
+    : [];
+
+  return beats.filter(beat => {
+    if (beat.tape_id != null &&
+        sameId(beat.tape_id,product.id)) return true;
+
+    return explicitIds.includes(String(beat.id));
+  });
+}
+
+function showTape(id) {
+  const tape = packs.find(
+    p => p.type === "tape" && sameId(p.id,id)
+  );
+
+  if (!tape) {
+    showHome();
+    return;
+  }
+
+  activeTapeId = tape.id;
+  $("#storeHome").hidden = true;
+  $("#tapePage").hidden = false;
+
+  $("#tapeTitle").textContent = tape.title;
+  $("#tapeDescription").textContent =
+    tape.description || "An original FreddyBoy beat tape.";
+
+  const tracks = tapeTracks(tape);
+
+  $("#tapeMeta").textContent =
+    tracks.length + " TRACK" + (tracks.length === 1 ? "" : "S") +
+    " / FREDDYBOY ORIGINAL SOUND";
+
+  const artwork = $("#tapeArtwork");
+  artwork.innerHTML = "";
+
+  if (tape.image) {
+    const image = document.createElement("img");
+    image.src = tape.image;
+    image.alt = "Artwork for " + tape.title;
+    artwork.append(image);
+  } else {
+    artwork.innerHTML =
+      '<span class="tapeMonogram">fb.</span>';
+  }
+
+  $("#tapeTrackGrid").innerHTML = tracks.length
+    ? tracks.map(beatCard).join("")
+    : `<div class="empty">
+        No tracks have been assigned to this beat tape yet.
+        The tracklist will appear here once FreddyBoy
+        connects the beats in Studio.
+       </div>`;
+
+  document.title = tape.title + " | FreddyBoy";
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+function showHome() {
+  activeTapeId = null;
+  $("#storeHome").hidden = false;
+  $("#tapePage").hidden = true;
+  document.title = "FreddyBoy | Original Sound Atelier";
+}
+
+function route() {
+  const hash = location.hash.slice(1);
+
+  if (hash.startsWith("tape/")) {
+    let id;
+    try {
+      id = decodeURIComponent(hash.slice(5));
+    } catch {
+      showHome();
+      return;
+    }
+
+    showTape(id);
+  } else {
+    showHome();
+  }
+}
+
+window.addEventListener("hashchange",route);
+
+$("#homeBrand").addEventListener("click",() => {
+  showHome();
+});
+
+$("#tapeBack").addEventListener("click",() => {
+  showHome();
+});
+
+/* SUPABASE PUBLIC CATALOG */
+function publicAsset(path) {
+  if (!path) return "";
+  return SB_URL +
+    "/storage/v1/object/public/beat-previews/" +
+    String(path).split("/").map(encodeURIComponent).join("/");
+}
+
+async function loadPublishedBeats() {
+  const notice = $("#liveCatalogNotice");
+
+  try {
+    const response = await fetch(
+      SB_URL +
+      "/rest/v1/public_beat_catalog?select=*&order=created_at.desc&limit=500",
+      {headers:{apikey:SB_KEY}}
+    );
+
+    if (!response.ok) {
+      throw Error("Catalog API returned " + response.status);
+    }
+
+    const rows = await response.json();
+
+    if (!Array.isArray(rows)) {
+      throw Error("Unexpected catalog response");
+    }
+
+    beats = rows.map(b => ({
+      id:b.id,
+      name:String(b.title || "Untitled"),
+      genre:b.genre || "Trap",
+      mood:b.mood || "Dark",
+      key:b.musical_key || "—",
+      bpm:Number(b.bpm) || 0,
+      description:b.description || "",
+      basic:Number(b.basic_price) || 50,
+      stems:Number(b.stems_price) || 70,
+      sold:b.status === "sold",
+      delivery_format:b.delivery_format || "preview_only",
+      has_wav:!!b.has_wav,
+      has_stems:!!b.has_stems,
+      featured:!!b.featured,
+      featured_order:Number(b.featured_order) || 0,
+      image:publicAsset(b.cover_path),
+      preview:publicAsset(b.preview_path),
+      tape_id:b.tape_id ?? null
+    }));
+
+    render();
+    renderCart();
+    route();
+
+    notice.textContent = rows.length
+      ? "LIVE CATALOG · " + rows.length + " published beats"
+      : "New releases are coming soon.";
+
+  } catch(error) {
+    notice.textContent = "Catalog currently unavailable.";
+    console.warn("Beat catalog:",error.message);
+  }
+}
+
+async function loadPublishedPacks() {
+  try {
+    const response = await fetch(
+      SB_URL +
+      "/rest/v1/public_studio_catalog?select=*&order=created_at.desc&limit=500",
+      {headers:{apikey:SB_KEY}}
+    );
+
+    if (!response.ok) {
+      throw Error("Collections API returned " + response.status);
+    }
+
+    const rows = await response.json();
+    if (!Array.isArray(rows)) return;
+
+    packs = rows.map(p => ({
+      id:p.id,
+      type:p.type,
+      title:String(p.title || "Untitled collection"),
+      description:p.description || "",
+      contents:p.contents || "",
+      genre:p.genre || "",
+      mood:p.mood || "",
+      status:p.status || "available",
+      price:Number(p.price) || 0,
+      image:publicAsset(p.cover_path),
+      preview:publicAsset(p.preview_path),
+      track_ids:Array.isArray(p.track_ids) ? p.track_ids : []
+    }));
+
+    renderPacks();
+    route();
+
+  } catch(error) {
+    console.warn("Collection catalog:",error.message);
+  }
+}
+
+/* KEYBOARD AND MODAL ACCESS */
+document.addEventListener("keydown",event => {
+  if (event.key !== "Escape") return;
+
+  for (const id of [
+    "#cartModal","#licenseModal","#packModal"
+  ]) {
+    if ($(id).classList.contains("open")) {
+      if (id === "#packModal") $("#packAudio").pause();
+      hideModal(id);
+    }
+  }
+});
+
+/* DESKTOP DRAG SCROLL */
+if (window.matchMedia("(pointer:fine)").matches) {
+  document.querySelectorAll(".rail").forEach(rail => {
+    let down = false;
+    let startX = 0;
+    let startLeft = 0;
+    let moved = false;
+
+    rail.addEventListener("pointerdown",event => {
+      if (event.button !== 0 ||
+          event.target.closest("button,a,input")) return;
+
+      down = true;
+      moved = false;
+      startX = event.clientX;
+      startLeft = rail.scrollLeft;
+    });
+
+    window.addEventListener("pointermove",event => {
+      if (!down) return;
+
+      const dx = event.clientX - startX;
+
+      if (Math.abs(dx) > 5) {
+        moved = true;
+        rail.classList.add("dragging");
+        rail.scrollLeft = startLeft - dx;
+      }
+    });
+
+    window.addEventListener("pointerup",() => {
+      if (down) {
+        down = false;
+        rail.classList.remove("dragging");
+      }
+    });
+
+    rail.addEventListener("click",event => {
+      if (moved) {
+        event.preventDefault();
+        event.stopPropagation();
+        moved = false;
+      }
+    },true);
+  });
+}
+
+/* INITIALIZE */
+render();
+renderCart();
+route();
+syncAudio();
+
+loadPublishedBeats();
+loadPublishedPacks();
+</script>
+
+</body>
+</html>
