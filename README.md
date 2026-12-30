@@ -6,21 +6,6 @@ FreddyBoy is an independent music production brand focused on original sound, ex
 
 This project combines music production, modern web development, and an editorial-inspired visual identity.
 
-## 🎨 Design Philosophy
-
-FreddyBoy takes inspiration from luxury editorial design.
-
-The interface combines:
-
-- Deep Bordeaux and warm cream colors
-- Elegant typography
-- Minimalist navigation
-- Responsive product collections
-- Premium music artwork
-- A clean, immersive listening experience
-
-The goal is to create a beat store that feels more like a curated music gallery than a traditional marketplace.
-
 ## 🎵 Features
 
 ### Music Storefront
