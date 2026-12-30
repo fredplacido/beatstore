@@ -1,987 +1,1149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#4b1721">
 <meta name="apple-mobile-web-app-title" content="FreddyBoy">
 <title>FreddyBoy | Original Sound Atelier</title>
-
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%234b1721'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='31' font-style='italic' text-anchor='middle' fill='%23f2ede5'%3Efb.%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="store-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="store-icon.png">
 
 <style>
 :root {
-  --wine:#4b1721;
-  --deep:#2b0c14;
-  --cream:#f2ede5;
-  --paper:#fbf7f0;
-  --ink:#321d21;
-  --muted:#806d70;
-  --line:#d4c3b9;
+  --w:#4b1721;
+  --c:#f2ede5;
+  --d:#2b0c14;
+  --m:#806d70;
+  --l:#d4c3b9;
 }
-
-* {box-sizing:border-box}
-html {scroll-behavior:smooth;scroll-padding-top:100px}
-body {
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
   margin:0;
-  padding-top:84px;
-  background:var(--cream);
-  color:var(--ink);
+  padding-top:76px;
+  background:var(--c);
+  color:#321d21;
   font-family:Arial,sans-serif;
-  overflow-x:hidden;
+  overflow-x:hidden
 }
-button,input,select {font:inherit}
-button {cursor:pointer}
-a {color:inherit;text-decoration:none}
-img {max-width:100%}
-[hidden] {display:none!important}
-.wrap {width:min(1370px,90%);margin:auto}
-.eyebrow {
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:3px;
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.wrap{width:min(1370px,90%);margin:auto}
+.eyebrow{
   color:#9b565e;
+  font-size:10px;
+  letter-spacing:3px;
+  font-weight:800
 }
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  border:1px solid var(--wine);
-  background:var(--wine);
+.btn{
+  display:inline-block;
+  background:var(--w);
+  border:1px solid var(--w);
   color:#fff6ed;
-  padding:15px 21px;
+  padding:14px 19px;
   font-size:10px;
   font-weight:800;
-  letter-spacing:1.3px;
-  text-align:center;
-  transition:.2s;
+  letter-spacing:1.3px
 }
-.btn:hover {background:var(--deep);transform:translateY(-2px)}
-.btn.outline {background:transparent;color:var(--wine)}
-.btn.outline:hover {background:var(--wine);color:white}
-.btn:focus-visible,button:focus-visible,a:focus-visible,
-input:focus-visible,select:focus-visible {
-  outline:3px solid #a05c66;
-  outline-offset:3px;
-}
-
-/* HEADER */
-header {
+.btn.outline{background:transparent;color:var(--w)}
+header{
   position:fixed;
   inset:0 0 auto;
   z-index:1000;
   background:#f2ede5f7;
   backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
+  border-bottom:1px solid var(--l)
 }
-.nav {
-  height:84px;
+.nav{
+  height:76px;
   display:flex;
-  align-items:center;
   justify-content:space-between;
-  gap:24px;
+  align-items:center;
+  gap:20px
 }
-.brand {
-  font:italic 700 35px/1 Georgia,serif;
+.brand{
+  font:italic bold 35px Georgia,serif;
   letter-spacing:-3px;
-  color:var(--wine);
-  white-space:nowrap;
+  color:var(--w)
 }
-.brand span {color:#9b5863}
-.links {display:flex;align-items:center;gap:24px}
-.links a {
+.brand span{color:#9b5863}
+.links{display:flex;gap:24px}
+.links a{
   font-size:10px;
-  letter-spacing:1.4px;
   font-weight:800;
-  white-space:nowrap;
+  letter-spacing:1.4px
 }
-.links a:hover {color:#9d4c56}
-.menu {display:none}
-.cartbtn {
+.menu{display:none}
+.cartbtn{
+  border:0;
+  background:none;
+  color:var(--w);
   display:flex;
   align-items:center;
-  gap:7px;
-  border:0;
-  background:transparent;
-  color:var(--wine);
+  gap:7px
 }
-.cartbtn svg {width:22px;height:22px}
-
-/* HERO */
-.hero {
+.cartbtn svg{width:22px;height:22px}
+.hero{
   display:grid;
-  grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);
-  align-items:center;
+  grid-template-columns:1.07fr .93fr;
   gap:6%;
-  padding:75px 0 80px;
+  align-items:center;
+  padding:75px 0
 }
-.hero h1 {
-  font:normal clamp(58px,7.5vw,116px)/.96
-    Didot,"Bodoni MT",Georgia,serif;
+.hero h1{
+  font:normal clamp(58px,7.5vw,116px)/.96 Didot,Georgia,serif;
   letter-spacing:-4px;
-  margin:25px 0;
+  margin:25px 0
 }
-.hero h1 em {color:var(--wine);font-weight:normal}
-.hero p {
+.hero h1 em{color:var(--w)}
+.hero p{
   max-width:470px;
+  color:var(--m);
   font-size:15px;
-  line-height:1.9;
-  color:var(--muted);
+  line-height:1.9
 }
-.heroactions {display:flex;gap:10px;margin-top:30px}
-.heroart {
-  min-height:420px;
-  position:relative;
+.heroart{
+  min-height:380px;
   display:grid;
   place-items:center;
-  overflow:hidden;
-  background:linear-gradient(145deg,#632735,#2b0c14);
-  box-shadow:22px 22px #e1d5c9;
-}
-.heroart:before {
-  content:"F";
-  position:absolute;
-  font:italic 420px Georgia,serif;
-  color:#cfa6a521;
-}
-.hero-logo {
   position:relative;
-  z-index:1;
-  padding:28px 65px;
-  background:var(--cream);
-  color:var(--wine);
-  font:italic 700 75px Georgia,serif;
+  background:linear-gradient(145deg,#632735,var(--d));
+  box-shadow:18px 18px #e1d5c9
+}
+.hero-logo{
+  background:var(--c);
+  color:var(--w);
+  font:italic bold 76px Georgia,serif;
   letter-spacing:-8px;
+  padding:22px 60px
 }
-.hero-logo span {color:#a36570}
-.heroart small {
+.hero-logo span{color:#a36570}
+.heroart small{
   position:absolute;
-  bottom:26px;
-  left:30px;
+  bottom:25px;
+  left:25px;
   color:#e8cec5;
-  letter-spacing:3px;
-  font-size:10px;
+  letter-spacing:2px;
+  font-size:10px
 }
-.strip {
+.strip{
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+  grid-template-columns:repeat(4,1fr);
+  border-block:1px solid var(--l)
 }
-.strip span {
-  display:grid;
-  place-items:center;
+.strip span{
+  padding:24px 10px;
   text-align:center;
-  min-height:70px;
-  padding:16px 12px;
-  border-right:1px solid var(--line);
-  color:#654d50;
+  border-right:1px solid var(--l);
   font-size:10px;
   font-weight:800;
-  letter-spacing:1.3px;
+  letter-spacing:1px
 }
-.strip span:last-child {border-right:0}
-
-/* SECTION HEADINGS */
-.section {padding-top:75px;scroll-margin-top:110px}
-.section h2,.packfamily h2 {
-  font:normal clamp(43px,5vw,73px)
-    Didot,"Bodoni MT",Georgia,serif;
-  letter-spacing:-2px;
-  margin:10px 0;
+.section{padding-top:70px;scroll-margin-top:95px}
+.section h2,.packfamily h2{
+  font:normal clamp(43px,5vw,73px) Didot,Georgia,serif;
+  margin:10px 0
 }
-.sub {
+.sub{
+  color:var(--m);
   font-size:13px;
-  line-height:1.7;
-  color:var(--muted);
+  line-height:1.7
 }
-.livecatalog {
-  margin-top:10px;
+.livecatalog{
   color:#8e5962;
   font-size:10px;
   font-weight:700;
-  letter-spacing:1.1px;
+  letter-spacing:1px;
+  margin-top:10px
 }
-.searchlabel {
-  margin:26px 0 15px;
+.searchlabel{
+  margin:28px 0 15px;
   color:#92545c;
   font-size:10px;
   font-weight:800;
-  letter-spacing:2px;
+  letter-spacing:2px
 }
-
-/* FILTERS */
-.filter-toggle {
+.filter-toggle{
   display:inline-flex;
   align-items:center;
   justify-content:space-between;
   gap:45px;
   min-width:190px;
-  padding:16px 24px;
-  background:var(--wine);
-  color:var(--cream);
-  border:1px solid var(--wine);
+  padding:15px 22px;
+  border:0;
+  background:var(--w);
+  color:var(--c);
   font-size:11px;
   font-weight:800;
-  letter-spacing:2px;
-  transition:.2s;
+  letter-spacing:2px
 }
-.filter-toggle:hover {background:#702c3b}
-.filter-toggle span {font-size:20px;font-weight:400;line-height:1}
-.filters {
+.filter-toggle span{font-size:20px}
+.filters{
   display:flex;
   flex-wrap:wrap;
   gap:10px;
   margin:20px 0 25px;
-  padding:24px;
-  border:1px solid var(--line);
-  background:var(--paper);
+  padding:22px;
+  border:1px solid var(--l);
+  background:#fbf7f0
 }
-.filters input,.filters select {
-  min-height:49px;
+.filters input,.filters select{
+  min-height:48px;
   min-width:130px;
-  padding:13px;
+  padding:12px;
   border:1px solid #cbb4ac;
-  background:#fffaf5;
-  color:var(--ink);
+  background:#fffaf5
 }
-.filters input {flex:1;min-width:200px}
-.searchsummary {
-  margin:15px 0 24px;
+.filters input{flex:1;min-width:200px}
+.searchsummary{
   font-size:12px;
-  line-height:1.6;
-  color:var(--muted);
+  color:var(--m);
+  margin:15px 0 24px
 }
-#clearFilters {margin-bottom:20px}
-.quickresults {
-  margin-bottom:26px;
-  padding:12px 16px;
-  max-height:360px;
-  overflow-y:auto;
-  border:1px solid #d7c2b9;
-  background:#faf5ef;
+.quickresults{
+  padding:15px;
+  border:1px solid var(--l);
+  margin:12px 0;
+  background:#faf5ef
 }
-.quicktitle {
+.quickrow{
   display:flex;
   justify-content:space-between;
-  gap:10px;
-  padding:8px 0 13px;
-  border-bottom:1px solid var(--line);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:1.5px;
+  padding:12px 0;
+  border-bottom:1px solid var(--l);
+  font-size:13px
 }
-.quickrow {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  padding:13px 0;
-  border-bottom:1px solid #e5d9d0;
-}
-.quickrow strong {font-size:13px}
-.quickrow small {font-size:10px;color:var(--muted)}
-
-/* COLLECTIONS */
-.collectionbar {
+.collectionbar{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:15px;
-  margin:28px 0 20px;
+  gap:12px;
+  border-bottom:1px solid var(--l);
   padding:18px 0;
-  border-bottom:1px solid var(--line);
+  margin:26px 0 18px
 }
-.collectionbar h3 {
+.collectionbar h3{
   margin:0;
   font-size:11px;
   font-weight:800;
-  letter-spacing:2px;
+  letter-spacing:2px
 }
-.collectionbar small {
+.collectionbar small{
   display:block;
   margin-top:8px;
-  color:var(--muted);
-  font:italic 15px Georgia,serif;
+  color:var(--m);
+  font:italic 15px Georgia,serif
 }
-.controls {display:flex;gap:8px;flex-shrink:0}
-.arrow {
-  display:grid;
-  place-items:center;
+.controls{display:flex;gap:8px}
+.arrow{
   width:44px;
   height:44px;
   border:1px solid #b79a98;
   border-radius:50%;
   background:transparent;
-  color:var(--wine);
-  font-size:23px;
+  color:var(--w);
+  font-size:23px
 }
-.arrow:hover:not(:disabled) {background:var(--wine);color:white}
-.arrow:disabled {opacity:.3;cursor:default}
-.rail {
+.arrow:disabled{opacity:.3}
+.rail{
   display:flex;
   gap:12px;
   width:100%;
-  min-width:0;
   overflow-x:auto;
-  overflow-y:hidden;
   scroll-snap-type:x mandatory;
   scroll-behavior:smooth;
-  overscroll-behavior-x:contain;
-  padding-bottom:20px;
-  scrollbar-width:thin;
-  scrollbar-color:#8c555b #e3d7cd;
+  padding-bottom:20px
 }
-.rail.dragging {cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
-.rail.dragging * {pointer-events:none}
-.card {
+.card{
   flex:0 0 calc((100% - 48px)/5);
   min-width:0;
   scroll-snap-align:start;
-  border:1px solid #ddcfc5;
-  background:var(--paper);
-  box-shadow:0 12px 32px #4b17210b;
+  background:#fbf7f0;
+  border:1px solid #ddcfc5
 }
-.cover {
-  position:relative;
+.cover{
   aspect-ratio:1.18;
+  position:relative;
   overflow:hidden;
-  background:var(--wine);
+  background:var(--w)
 }
-.cover img {
-  display:block;
+.cover img{
   width:100%;
   height:100%;
-  object-fit:cover;
-  transition:transform .4s;
+  object-fit:cover
 }
-.card:hover .cover img {transform:scale(1.04)}
-.coverFallback {
+.coverFallback{
   display:grid;
   place-items:center;
-  width:100%;
   height:100%;
-  background:linear-gradient(145deg,#2b0c14,#713b48);
-  color:#f2ede5;
   font:italic 55px Georgia,serif;
+  color:var(--c)
 }
-.badge {
+.badge,.soldBadge{
   position:absolute;
   top:9px;
-  left:9px;
-  z-index:2;
   padding:7px 9px;
-  background:#f2ede5ed;
-  color:var(--wine);
   font-size:9px;
   font-weight:800;
-  letter-spacing:1px;
+  letter-spacing:1px
 }
-.soldBadge {
-  position:absolute;
-  top:9px;
+.badge{
+  left:9px;
+  background:var(--c);
+  color:var(--w)
+}
+.soldBadge{
   right:9px;
-  z-index:3;
-  padding:8px 12px;
-  background:var(--wine);
-  color:#fff4e9;
-  border:1px solid #e4b9b3;
-  font-size:9px;
-  font-weight:800;
-  letter-spacing:2px;
+  background:var(--w);
+  color:white;
+  border:1px solid #e4b9b3
 }
-.soldCard .cover img {filter:saturate(.72)}
-.play {
+.play{
   position:absolute;
-  right:10px;
   bottom:10px;
-  z-index:4;
-  display:grid;
-  place-items:center;
+  right:10px;
   width:40px;
   height:40px;
   border:0;
   border-radius:50%;
-  background:var(--cream);
-  color:var(--wine);
-  font-size:18px;
+  background:var(--c);
+  color:var(--w);
+  font-size:18px
 }
-.info {padding:14px}
-.info h4 {
-  margin:0 0 8px;
+.info{padding:14px}
+.info h4{
   font:normal 23px Didot,Georgia,serif;
+  margin:0 0 8px
 }
-.info p {
-  min-height:35px;
+.info p{
   color:#857174;
   font-size:11px;
   line-height:1.6;
+  min-height:35px
 }
-.tags {display:flex;flex-wrap:wrap;gap:5px;margin:13px 0}
-.tags span {
-  padding:6px;
-  border:1px solid #e1d5cc;
-  color:#80666b;
-  font-size:9px;
-}
-.foot {
+.tags{
   display:flex;
   flex-wrap:wrap;
-  align-items:center;
+  gap:5px;
+  margin:13px 0
+}
+.tags span{
+  border:1px solid #e1d5cc;
+  padding:6px;
+  font-size:9px
+}
+.foot{
+  display:flex;
+  flex-wrap:wrap;
   justify-content:space-between;
   gap:10px;
   padding-top:13px;
-  border-top:1px solid #dfd0c8;
+  border-top:1px solid #dfd0c8
 }
-.price {font:25px Georgia,serif}
-.price small {
+.price{font:25px Georgia,serif}
+.price small{
   display:block;
-  margin-bottom:5px;
-  color:#947e80;
   font:9px Arial,sans-serif;
-  letter-spacing:1px;
+  color:#947e80
 }
-.foot .btn {width:100%;padding:12px}
-.showcaseLabel {
-  display:inline-block;
-  padding:12px;
+.foot .btn{width:100%;text-align:center}
+.showcaseLabel{
   border:1px solid #c9aca8;
   background:#f5e8df;
-  color:#6e3a46;
+  padding:12px;
   font-size:10px;
-  font-weight:700;
-  letter-spacing:1px;
+  font-weight:700
 }
-.empty {
+.empty{
   width:100%;
-  padding:40px;
+  padding:38px;
   border:1px dashed #bda6a1;
-  color:var(--muted);
+  color:var(--m);
   font-size:13px;
   line-height:1.7;
-  text-align:center;
+  text-align:center
 }
-.rail.singleItem .card {flex-basis:clamp(270px,33%,440px)}
-.rail.doubleItem .card {flex-basis:clamp(250px,37%,430px)}
+  /* ==========================================
+   PART 2 OF 5
+   COLLECTIONS AND PRODUCT FAMILIES
+   ========================================== */
 
-/* PACKS */
-.families {margin-top:90px}
+.families {
+  margin-top: 80px;
+}
+
 .packfamily {
-  padding:35px 0;
-  border-top:1px solid var(--line);
-  scroll-margin-top:110px;
+  padding: 35px 0;
+  border-top: 1px solid var(--l);
+  scroll-margin-top: 100px;
 }
-.packfamily h2 {margin:12px 0 25px}
+
 .packcard {
-  flex:0 0 clamp(175px,26vw,260px);
-  min-width:0;
-  scroll-snap-align:start;
-  border:1px solid var(--line);
-  background:#f8f3ec;
-  cursor:pointer;
-  transition:transform .18s,box-shadow .18s;
+  flex: 0 0 clamp(175px,26vw,260px);
+  min-width: 0;
+  scroll-snap-align: start;
+  border: 1px solid var(--l);
+  background: #f8f3ec;
+  cursor: pointer;
 }
+
 .packcard:hover {
-  transform:translateY(-3px);
-  box-shadow:0 14px 26px #4b17211a;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 26px #4b17211a;
 }
+
 .packart {
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  aspect-ratio:1;
-  padding:18px;
-  background:linear-gradient(145deg,#2c1019,#713b48);
-  color:#f3e9dd;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+  background: linear-gradient(145deg,#2c1019,#713b48);
+  color: #f3e9dd;
 }
+
 .packart strong {
-  font:italic clamp(23px,3vw,37px)/1.1 Georgia,serif;
-  overflow-wrap:anywhere;
+  font: italic 30px Georgia,serif;
+  overflow-wrap: anywhere;
 }
-.packart span,.packart small {
-  font-size:9px;
-  font-weight:700;
-  letter-spacing:1.5px;
-}
-.packinfo {display:grid;gap:8px;padding:16px}
-.packinfo strong {font-size:13px}
-.packinfo small {color:var(--muted);font-size:11px}
-.packinfo span {color:#90565d;font-size:10px}
 
-/* BEAT TAPE DETAIL PAGE */
+.packart span,
+.packart small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.packinfo {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+}
+
+.packinfo strong {
+  font-size: 13px;
+}
+
+.packinfo small {
+  color: var(--m);
+}
+
+.packinfo span {
+  font-size: 10px;
+  color: #90565d;
+}
+
+/* ==========================================
+   DEDICATED BEAT TAPE PAGE
+   ========================================== */
+
 .tapePage {
-  min-height:65vh;
-  padding:45px 0 80px;
+  padding: 45px 0 80px;
+  min-height: 65vh;
 }
+
 .tapeBack {
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  margin-bottom:35px;
-  color:var(--wine);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.4px;
+  display: inline-block;
+  margin-bottom: 35px;
+  color: var(--w);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
 }
+
+.tapeBack:hover {
+  text-decoration: underline;
+}
+
 .tapeHero {
-  display:grid;
-  grid-template-columns:minmax(0,360px) minmax(0,1fr);
-  gap:6%;
-  align-items:center;
-  padding-bottom:50px;
-  border-bottom:1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0,360px) minmax(0,1fr);
+  gap: 6%;
+  align-items: center;
+  border-bottom: 1px solid var(--l);
+  padding-bottom: 50px;
 }
+
 .tapeArtwork {
-  display:grid;
-  place-items:center;
-  aspect-ratio:1;
-  overflow:hidden;
-  background:linear-gradient(145deg,#2b0c14,#713b48);
-  color:#f2ede5;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: linear-gradient(145deg,#2b0c14,#713b48);
+  color: var(--c);
+  font: italic 100px Georgia,serif;
 }
-.tapeArtwork img {width:100%;height:100%;object-fit:cover}
-.tapeArtwork .tapeMonogram {
-  font:italic 100px Georgia,serif;
+
+.tapeArtwork img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
+
 .tapeHero h1 {
-  margin:15px 0;
-  font:normal clamp(45px,6vw,83px)/1.05 Didot,Georgia,serif;
-  letter-spacing:-2px;
-  overflow-wrap:anywhere;
+  font: normal clamp(45px,6vw,83px) Didot,Georgia,serif;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
 }
+
 .tapeHero p {
-  max-width:650px;
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.8;
+  font-size: 14px;
+  color: var(--m);
+  line-height: 1.8;
 }
+
 .tapeMeta {
-  margin-top:25px;
-  color:#8e5962;
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #8e5962;
 }
-.tapeTracks {padding-top:55px}
+
+.tapeTracks {
+  padding-top: 55px;
+}
+
 .tapeTracks h2 {
-  font:normal clamp(38px,5vw,64px) Didot,Georgia,serif;
-  margin:12px 0;
+  font: normal 60px Didot,Georgia,serif;
+  margin: 12px 0;
 }
-.tapeTrackIntro {
-  margin-bottom:30px;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.7;
-}
+
 .tapeTrackGrid {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:18px;
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 18px;
+  margin-top: 30px;
 }
-.tapeTrackGrid .card {width:100%;min-width:0}
-.tapeTrackGrid .cover {aspect-ratio:1.12}
-.tapeTrackGrid .info {padding:17px}
-.tapeTrackGrid .info h4 {font-size:25px}
-.tapeTrackGrid .info p {font-size:12px}
-.tapeTrackGrid .tags span {font-size:10px}
-.tapeTrackGrid .card .btn {width:100%}
-.tapeTrackGrid .empty {grid-column:1/-1}
 
-/* EDITION AND SUPPORT */
+.tapeTrackGrid .card {
+  width: 100%;
+}
+
+.tapeTrackGrid .empty {
+  grid-column: 1 / -1;
+}
+
+/* ==========================================
+   LICENSING INFORMATION
+   ========================================== */
+
 .edition {
-  margin-top:70px;
-  padding:55px;
-  background:var(--wine);
-  color:#f4e9df;
+  margin-top: 70px;
+  padding: 55px;
+  background: var(--w);
+  color: #f4e9df;
 }
+
 .edition h2 {
-  margin:12px 0;
-  font:normal 53px Didot,Georgia,serif;
+  font: normal 53px Didot,Georgia,serif;
+  margin: 12px 0;
 }
+
 .edition p {
-  max-width:750px;
-  color:#dfc8c0;
-  font-size:13px;
-  line-height:1.8;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #dfc8c0;
+  max-width: 750px;
 }
+
+/* ==========================================
+   SUPPORT
+   ========================================== */
+
 .support {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
-  padding:65px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 65px 0;
 }
+
 .support h2 {
-  margin:10px 0;
-  font:normal 50px Didot,Georgia,serif;
+  font: normal 50px Didot,Georgia,serif;
+  margin: 10px 0;
 }
-.support p {font-size:13px;color:var(--muted)}
-.support .btn {overflow-wrap:anywhere}
+
+.support p {
+  font-size: 13px;
+  color: var(--m);
+}
+
+.support .btn {
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
 footer {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
-  padding:38px 0;
-  border-top:1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-top: 1px solid var(--l);
+  padding: 38px 0;
 }
+
 .footeridentity strong {
-  color:var(--wine);
-  font:32px Didot,Georgia,serif;
+  font: 32px Didot,Georgia,serif;
+  color: var(--w);
 }
+
 .footeridentity p {
-  color:var(--muted);
-  font-size:11px;
-  line-height:1.6;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--m);
 }
+
 .back-to-top-new {
-  display:flex;
-  align-items:center;
-  gap:18px;
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
 }
+
 .back-to-top-arrow {
-  display:grid;
-  place-items:center;
-  width:52px;
-  height:52px;
-  border-radius:50%;
-  background:var(--wine);
-  color:var(--cream);
-  font-size:25px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--w);
+  color: var(--c);
+  font-size: 25px;
 }
 
-/* MODALS */
+/* ==========================================
+   MODALS
+   ========================================== */
+
 .modal {
-  position:fixed;
-  inset:0;
-  z-index:10020;
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:16px;
-  background:#230b13ba;
+  position: fixed;
+  inset: 0;
+  z-index: 10020;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #230b13ba;
 }
-.modal.open {display:flex}
+
+.modal.open {
+  display: flex;
+}
+
 .dialog {
-  width:min(560px,100%);
-  max-height:90vh;
-  overflow-y:auto;
-  padding:28px;
-  background:#f8f1e9;
+  width: min(560px,100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 28px;
+  background: #f8f1e9;
 }
-.dialog h2 {font:normal 38px Georgia,serif}
+
+.dialog h2 {
+  font: normal 38px Georgia,serif;
+}
+
 .lineitem {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:15px 0;
-  border-bottom:1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--l);
+  padding: 15px 0;
 }
-.lineitem strong {font-size:13px}
+
+.lineitem strong {
+  font-size: 13px;
+}
+
 .lineitem small {
-  display:block;
-  margin-top:6px;
-  color:var(--muted);
-  font-size:11px;
+  display: block;
+  color: var(--m);
+  font-size: 11px;
+  margin-top: 6px;
 }
+
 .dialog label {
-  display:block;
-  margin:18px 0 8px;
-  font-size:11px;
-  font-weight:700;
+  display: block;
+  margin: 18px 0 8px;
+  font-size: 11px;
+  font-weight: 700;
 }
+
 .dialog input {
-  width:100%;
-  padding:13px;
-  border:1px solid var(--line);
-  background:#fffaf5;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--l);
+  background: #fffaf5;
 }
+
 .modalactions {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:flex-end;
-  gap:10px;
-  margin-top:22px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
 }
-.note {color:var(--muted);font-size:11px;line-height:1.7}
+
+.note {
+  font-size: 11px;
+  color: var(--m);
+  line-height: 1.7;
+}
+
+/* ==========================================
+   PRODUCT DETAILS
+   ========================================== */
+
 .packdialog {
-  position:relative;
-  width:min(650px,94vw);
-  padding:0;
+  position: relative;
+  padding: 0;
+  width: min(650px,94vw);
 }
+
 .packhero {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  min-height:150px;
-  padding:26px;
-  background:linear-gradient(120deg,#2a0d16,#642d3b);
-  color:#f3e9dd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 150px;
+  padding: 26px;
+  background: linear-gradient(120deg,#2a0d16,#642d3b);
+  color: #f3e9dd;
 }
-.packhero-monogram {font:italic 80px Georgia,serif}
-.packhero-caption {font-size:10px;letter-spacing:2px}
-.packbody {padding:32px}
+
+.packhero-monogram {
+  font: italic 80px Georgia,serif;
+}
+
+.packhero-caption {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.packbody {
+  padding: 32px;
+}
+
 .packbody h2 {
-  margin:16px 0;
-  font:normal 48px Georgia,serif;
-  overflow-wrap:anywhere;
+  font: normal 48px Georgia,serif;
+  overflow-wrap: anywhere;
 }
+
 .pack-x {
-  position:absolute;
-  top:13px;
-  right:15px;
-  width:35px;
-  height:35px;
-  border:1px solid #d7b7b2;
-  background:var(--wine);
-  color:white;
-  font-size:24px;
+  position: absolute;
+  right: 15px;
+  top: 13px;
+  width: 35px;
+  height: 35px;
+  background: var(--w);
+  color: white;
+  border: 1px solid #d7b7b2;
+  font-size: 24px;
 }
+
 .packdetailpanel {
-  margin:25px 0;
-  padding:24px;
-  border-left:3px solid #743e4b;
-  background:#f8f1e8;
+  padding: 24px;
+  margin: 25px 0;
+  border-left: 3px solid #743e4b;
+  background: #f8f1e8;
 }
+
 .packdetailpanel strong {
-  display:block;
-  margin:12px 0;
-  font-size:10px;
-  letter-spacing:2px;
+  display: block;
+  margin: 12px 0;
+  font-size: 10px;
+  letter-spacing: 2px;
 }
-.packdetailpanel audio {width:100%}
 
-/* PREMIUM AUDIO PLAYER */
+.packdetailpanel audio {
+  width: 100%;
+}
+
+/* ==========================================
+   PREMIUM AUDIO PLAYER
+   ========================================== */
+
 .player {
-  position:fixed;
-  bottom:0;
-  left:0;
-  right:0;
-  z-index:10010;
-  display:none;
-  align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
-  padding:16px 5%;
-  background:var(--deep);
-  color:#f4e9df;
-  box-shadow:0 -12px 35px #1a050b35;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10010;
+  display: none;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 16px 5%;
+  background: var(--d);
+  color: #f4e9df;
+  box-shadow: 0 -12px 35px #1a050b35;
 }
-.player.on {display:flex}
-.playeridentity {
-  display:grid;
-  gap:5px;
-  min-width:120px;
-  max-width:220px;
-}
-.playeridentity small {
-  font-size:9px;
-  font-weight:800;
-  letter-spacing:1.5px;
-  opacity:.7;
-}
-.playeridentity strong {
-  overflow:hidden;
-  text-overflow:ellipsis;
-  white-space:nowrap;
-  font:normal 17px Georgia,serif;
-}
-.player button {
-  display:grid;
-  place-items:center;
-  flex:0 0 38px;
-  width:38px;
-  height:38px;
-  border:1px solid #a17a7f;
-  border-radius:50%;
-  background:transparent;
-  color:white;
-  font-size:19px;
-  transition:.2s;
-}
-.player button:hover {background:#6d3543}
-.player #toggleAudio {
-  flex:0 0 46px;
-  width:46px;
-  height:46px;
-  border-color:var(--cream);
-  background:var(--cream);
-  color:var(--wine);
-}
-.player #toggleAudio svg {
-  width:19px;
-  height:19px;
-  fill:currentColor;
-}
-.audioTrack {
-  display:flex;
-  flex:1;
-  flex-direction:column;
-  gap:6px;
-  min-width:150px;
-}
-.audioTrack input {
-  width:100%;
-  accent-color:#d6b3a7;
-  cursor:pointer;
-}
-.audioTrack small {color:#e3c8c2;font-size:10px}
-.player audio {display:none}
-#playerNotice {
-  flex:1 1 100%;
-  order:8;
-  margin:0;
-  color:#f3cfc6;
-  font-size:11px;
-}
-#playerNotice:empty {display:none}
 
-/* RESPONSIVE */
-@media(max-width:1200px) {
-  .card {flex-basis:calc((100% - 36px)/4)}
-  .tapeTrackGrid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.player.on {
+  display: flex;
 }
-@media(max-width:1000px) {
-  .links {gap:12px}
-  .links a {font-size:9px}
+
+.playeridentity {
+  display: grid;
+  gap: 5px;
+  min-width: 120px;
+  max-width: 220px;
 }
-@media(max-width:900px) {
-  .card {flex-basis:calc((100% - 24px)/3)}
-  .tapeTrackGrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.playeridentity small {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
 }
-@media(max-width:760px) {
-  body {padding-top:68px}
-  .wrap {width:calc(100% - 32px)}
+
+.playeridentity strong {
+  font: normal 17px Georgia,serif;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #a17a7f;
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  font-size: 19px;
+  transition: background .2s;
+}
+
+.player button:hover {
+  background: #713242;
+}
+
+.player #toggleAudio {
+  width: 46px;
+  height: 46px;
+  background: var(--c);
+  color: var(--w);
+  border-color: var(--c);
+}
+
+.player #toggleAudio svg {
+  width: 19px;
+  height: 19px;
+  fill: currentColor;
+}
+
+.audioTrack {
+  display: flex;
+  flex: 1;
+  min-width: 150px;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.audioTrack input {
+  width: 100%;
+  accent-color: #d6b3a7;
+  cursor: pointer;
+}
+
+.audioTrack small {
+  font-size: 10px;
+  color: #e3c8c2;
+}
+
+.player audio {
+  display: none;
+}
+
+#playerNotice {
+  flex: 1 1 100%;
+  order: 8;
+  margin: 0;
+  color: #f3cfc6;
+  font-size: 11px;
+}
+
+#playerNotice:empty {
+  display: none;
+}
+
+/* ==========================================
+   RESPONSIVE DESKTOP / TABLET
+   ========================================== */
+
+@media (max-width: 1200px) {
+  .card {
+    flex-basis: calc((100% - 36px)/4);
+  }
+
+  .tapeTrackGrid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .card {
+    flex-basis: calc((100% - 24px)/3);
+  }
+
+  .tapeTrackGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 760px) {
+  body {
+    padding-top: 68px;
+  }
+
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
   .nav {
-    display:grid;
-    grid-template-columns:44px minmax(0,1fr) 44px;
-    gap:8px;
-    height:68px;
+    height: 68px;
+    display: grid;
+    grid-template-columns: 44px minmax(0,1fr) 44px;
   }
+
   .menu {
-    display:grid;
-    place-items:center;
-    width:44px;
-    height:44px;
-    border:0;
-    border-radius:50%;
-    background:var(--wine);
-    color:white;
-    font-size:22px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--w);
+    color: white;
+    font-size: 22px;
   }
-  .brand {justify-self:center;font-size:30px}
-  .cartbtn {justify-content:center}
+
+  .brand {
+    justify-self: center;
+    font-size: 30px;
+  }
+
+  .cartbtn {
+    justify-content: center;
+  }
+
   .links {
-    display:none;
-    position:absolute;
-    top:68px;
-    left:0;
-    right:0;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-    padding:18px 22px;
-    background:#3a111d;
-    color:white;
-    box-shadow:0 25px 50px #2b0c1455;
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 18px 22px;
+    background: #3a111d;
+    color: white;
+    box-shadow: 0 25px 50px #2b0c1455;
   }
-  .links.open {display:flex}
+
+  .links.open {
+    display: flex;
+  }
+
   .links a {
-    padding:19px 5px;
-    border-bottom:1px solid #85515b;
-    font:normal 19px Georgia,serif;
+    padding: 19px 5px;
+    border-bottom: 1px solid #85515b;
+    font: normal 19px Georgia,serif;
   }
+
   .hero {
-    grid-template-columns:minmax(0,1fr);
-    gap:35px;
-    padding:40px 0;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 0;
   }
+
   .hero h1 {
-    font-size:clamp(48px,11vw,70px);
-    letter-spacing:-2px;
+    font-size: clamp(48px,11vw,70px);
+    letter-spacing: -2px;
   }
-  .heroart {min-height:270px;box-shadow:10px 10px #e1d5c9}
-  .hero-logo {padding:20px 45px;font-size:60px}
-  .strip {grid-template-columns:repeat(2,minmax(0,1fr))}
+
+  .heroart {
+    min-height: 270px;
+    box-shadow: 10px 10px #e1d5c9;
+  }
+
+  .hero-logo {
+    font-size: 60px;
+    padding: 20px 45px;
+  }
+
+  .strip {
+    grid-template-columns: repeat(2,1fr);
+  }
+
   .strip span {
-    min-height:76px;
-    border-bottom:1px solid var(--line);
-    font-size:9px;
+    min-height: 76px;
+    border-bottom: 1px solid var(--l);
+    font-size: 9px;
   }
-  .section {padding-top:50px}
-  .section h2 {font-size:46px}
-  .filter-toggle {width:100%}
+
+  .section {
+    padding-top: 50px;
+  }
+
+  .section h2 {
+    font-size: 46px;
+  }
+
+  .filter-toggle {
+    width: 100%;
+  }
+
   .filters {
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    padding:15px;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    padding: 15px;
   }
-  .filters input,.filters select {width:100%;min-width:0}
-  .filters input,#productType {grid-column:1/-1}
-  .rail .card,.rail.singleItem .card,.rail.doubleItem .card {
-    flex:0 0 min(87%,340px);
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 0;
   }
-  .info {padding:17px}
-  .info h4 {font-size:27px}
-  .info p {font-size:13px}
-  .tags span {font-size:10px}
-  .packcard {flex:0 0 min(87%,340px)}
-  .tapePage {padding:25px 0 55px}
-  .tapeHero {grid-template-columns:1fr;gap:25px}
-  .tapeArtwork {max-width:440px;width:100%}
-  .tapeHero h1 {font-size:clamp(45px,10vw,65px)}
-  .tapeTrackGrid {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .tapeTrackGrid .info {padding:12px}
-  .tapeTrackGrid .info h4 {font-size:21px}
-  .tapeTrackGrid .info p {font-size:11px}
-  .tapeTrackGrid .tags span {font-size:9px}
-  .edition {padding:30px 22px}
-  .edition h2 {font-size:42px}
-  .support {display:block;padding:50px 0}
-  .support h2 {font-size:42px}
-  .support .btn {max-width:100%;margin-top:15px}
-  footer {flex-direction:column;align-items:stretch}
-  .back-to-top-new {
-    justify-content:space-between;
-    padding-top:20px;
-    border-top:1px solid var(--line);
+
+  .filters input,
+  #productType {
+    grid-column: 1 / -1;
   }
-  .dialog {max-height:calc(100dvh - 24px);padding:22px}
-  .packdialog {padding:0}
-  .packbody {padding:24px}
-  .packbody h2 {font-size:38px}
-  .player {gap:10px;padding:12px}
-  .playeridentity {flex:1;min-width:0}
-  .audioTrack {order:5;flex:1 1 100%}
-  .quickrow {flex-direction:column;align-items:flex-start;gap:5px}
+
+  .rail .card {
+    flex: 0 0 min(87%,340px);
+  }
+
+  .info {
+    padding: 17px;
+  }
+
+  .info h4 {
+    font-size: 27px;
+  }
+
+  .info p {
+    font-size: 13px;
+  }
+
+  .packcard {
+    flex: 0 0 min(87%,340px);
+  }
+
+  .tapeHero {
+    grid-template-columns: 1fr;
+  }
+
+  .tapeTrackGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+  }
+
+  .tapeTrackGrid .info h4 {
+    font-size: 21px;
+  }
+
+  .edition {
+    padding: 30px 22px;
+  }
+
+  .support {
+    display: block;
+  }
+
+  .support .btn {
+    max-width: 100%;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dialog {
+    max-height: calc(100dvh - 24px);
+    padding: 22px;
+  }
+
+  .packdialog {
+    padding: 0;
+  }
+
+  .packbody {
+    padding: 24px;
+  }
+
+  .player {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .playeridentity {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .audioTrack {
+    order: 5;
+    flex: 1 1 100%;
+  }
 }
-@media(max-width:400px) {
-  .wrap {width:calc(100% - 24px)}
-  .hero h1 {font-size:45px}
-  .collectionbar {flex-wrap:wrap}
-  .tapeTrackGrid {grid-template-columns:1fr}
-  .tapeTrackGrid .info h4 {font-size:26px}
-  .tapeTrackGrid .info p {font-size:13px}
+
+@media (max-width: 400px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .collectionbar {
+    flex-wrap: wrap;
+  }
+
+  .tapeTrackGrid {
+    grid-template-columns: 1fr;
+  }
 }
-</style>
+  </style>
 </head>
 
 <body>
 
+<!-- ==========================================
+     FREDDYBOY NAVIGATION
+     ========================================== -->
+
 <header>
   <div class="wrap nav">
-    <button class="menu" id="menu" type="button"
-      aria-label="Open menu" aria-controls="links"
-      aria-expanded="false">☰</button>
 
-    <a class="brand" href="#top" id="homeBrand"
-      aria-label="FreddyBoy home">fb<span>.</span></a>
+    <button
+      class="menu"
+      id="menu"
+      type="button"
+      aria-label="Open menu"
+      aria-controls="links"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <a class="brand" href="#top" aria-label="FreddyBoy home">
+      fb<span>.</span>
+    </a>
 
     <nav class="links" id="links">
       <a href="#beats">BEAT STORE</a>
@@ -990,57 +1152,115 @@ footer {
       <a href="#beat-tapes">BEAT TAPES</a>
     </nav>
 
-    <button class="cartbtn" id="cartOpen" type="button"
+    <button
+      class="cartbtn"
+      id="cartOpen"
+      type="button"
       aria-label="Open cart">
-      <svg viewBox="0 0 24 24" fill="none"
-        stroke="currentColor" stroke-width="1.7"
-        stroke-linecap="round" stroke-linejoin="round">
+
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        aria-hidden="true">
+
         <circle cx="9" cy="21" r="1"/>
         <circle cx="20" cy="21" r="1"/>
-        <path d="M1 1h4l2.4 12.5a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 2-1.6L23 6H6"/>
+
+        <path
+          d="M1 1h4l2.4 12.5a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 2-1.6L23 6H6"/>
       </svg>
+
       <span id="cartCount">0</span>
+
     </button>
+
   </div>
 </header>
+
+
+<!-- ==========================================
+     MAIN STORE
+     ========================================== -->
 
 <main class="wrap" id="top">
 
 <div id="storeHome">
 
+  <!-- HERO -->
+
   <section class="hero">
+
     <div>
-      <div class="eyebrow">FREDDYBOY / INDEPENDENT SOUND STUDIO</div>
-      <h1>Sound has<br><em>a signature.</em></h1>
+
+      <div class="eyebrow">
+        FREDDYBOY / INDEPENDENT SOUND STUDIO
+      </div>
+
+      <h1>
+        Sound has<br>
+        <em>a signature.</em>
+      </h1>
+
       <p>
         An exclusive archive of trap and hip-hop instrumentals.
-        Each beat is a one-of-one piece, available to a single artist.
-        Discover the one that belongs to your story.
+        Each beat is a one-of-one piece, available to a single
+        artist. Discover the one that belongs to your story.
       </p>
-      <div class="heroactions">
-        <a class="btn" href="#beats">EXPLORE THE COLLECTION ↗</a>
-      </div>
+
+      <a class="btn" href="#beats">
+        EXPLORE THE COLLECTION ↗
+      </a>
+
     </div>
 
     <div class="heroart">
-      <div class="hero-logo">fb<span>.</span></div>
-      <small>FREDDYBOY / ORIGINAL SOUND</small>
+
+      <div class="hero-logo">
+        fb<span>.</span>
+      </div>
+
+      <small>
+        FREDDYBOY / ORIGINAL SOUND
+      </small>
+
     </div>
+
   </section>
 
+
+  <!-- ARCHIVE STRIP -->
+
   <div class="strip">
+
     <span>THE ARCHIVE</span>
     <span>€50 WAV</span>
     <span>€70 STEMS</span>
     <span>ONE ARTIST PER BEAT</span>
+
   </div>
 
+
+  <!-- ========================================
+       BEAT COLLECTION
+       ======================================== -->
+
   <section class="section" id="beats">
-    <div class="eyebrow">THE SOUND LIBRARY</div>
-    <div class="livecatalog" id="liveCatalogNotice" role="status">
+
+    <div class="eyebrow">
+      THE SOUND LIBRARY
+    </div>
+
+    <div
+      class="livecatalog"
+      id="liveCatalogNotice"
+      role="status">
       Connecting to FreddyBoy Studio…
     </div>
+
     <h2>The collection.</h2>
+
     <p class="sub">
       Explore the sound. Browse sideways with the arrows,
       swipe on mobile, or use the scrollbar.
@@ -1050,25 +1270,52 @@ footer {
       EXPLORE THE ENTIRE FREDDYBOY CATALOG
     </div>
 
-    <button class="filter-toggle" id="filterToggle"
-      type="button" aria-expanded="false"
-      aria-controls="filterPanel">
-      FILTERS <span id="filterSymbol">+</span>
+
+    <!-- COLLAPSIBLE FILTERS -->
+
+    <button
+      class="filter-toggle"
+      id="filterToggle"
+      type="button"
+      aria-controls="filterPanel"
+      aria-expanded="false">
+
+      FILTERS
+
+      <span id="filterSymbol">+</span>
+
     </button>
 
-    <div class="filters" id="filterPanel" hidden>
-      <select id="productType" aria-label="Filter product type">
+
+    <div
+      class="filters"
+      id="filterPanel"
+      hidden>
+
+      <select
+        id="productType"
+        aria-label="Filter product type">
+
         <option value="">All products</option>
         <option value="beats">Beats</option>
         <option value="sample-packs">Sample Loop Packs</option>
         <option value="drum-packs">Drum Packs</option>
         <option value="beat-tapes">Beat Tapes</option>
+
       </select>
 
-      <input id="search" aria-label="Search products"
+
+      <input
+        id="search"
+        type="search"
+        aria-label="Search products"
         placeholder="Search title, mood, key or BPM…">
 
-      <select id="genre" aria-label="Filter genre">
+
+      <select
+        id="genre"
+        aria-label="Filter genre">
+
         <option value="">All genres</option>
         <option>Trap</option>
         <option>Hip-Hop</option>
@@ -1077,10 +1324,14 @@ footer {
         <option>R&amp;B</option>
         <option>Lo-Fi</option>
         <option>Afrobeat</option>
-        <option>Other</option>
+
       </select>
 
-      <select id="mood" aria-label="Filter mood">
+
+      <select
+        id="mood"
+        aria-label="Filter mood">
+
         <option value="">All moods</option>
         <option>Dark</option>
         <option>Soulful</option>
@@ -1088,330 +1339,844 @@ footer {
         <option>Cinematic</option>
         <option>Chill</option>
         <option>Melodic</option>
-        <option>Energetic</option>
-        <option>Sad</option>
-        <option>Uplifting</option>
+
       </select>
 
-      <select id="availability" aria-label="Filter availability">
+
+      <select
+        id="availability"
+        aria-label="Filter availability">
+
         <option value="">All beats</option>
         <option value="available">Available</option>
         <option value="sold">Sold archive</option>
+
       </select>
+
     </div>
 
-    <p class="searchsummary" id="searchSummary" aria-live="polite"></p>
 
-    <button class="btn outline" id="clearFilters"
-      type="button" hidden>CLEAR FILTERS ×</button>
+    <p
+      class="searchsummary"
+      id="searchSummary"
+      aria-live="polite">
+    </p>
 
-    <div class="quickresults" id="quickResults"
-      aria-live="polite" hidden></div>
 
-    <div class="collectionbar">
-      <div>
-        <h3>THE FREDDYBOY SELECTION</h3>
-        <small>Curated sounds / Vol. 01</small>
-      </div>
+    <button
+      class="btn outline"
+      id="clearFilters"
+      type="button"
+      hidden>
+      CLEAR FILTERS ×
+    </button>
+
+
+    <div
+      class="quickresults"
+      id="quickResults"
+      aria-live="polite"
+      hidden>
     </div>
-    <div class="rail" id="featured"></div>
+
+
+    <!-- FEATURED COLLECTION -->
 
     <div class="collectionbar">
+
       <div>
-        <h3>01 / THE COMPLETE ARCHIVE</h3>
-        <small id="archiveCount">All instrumentals</small>
+
+        <h3>
+          THE FREDDYBOY SELECTION
+        </h3>
+
+        <small>
+          Curated sounds / Vol. 01
+        </small>
+
       </div>
+
+    </div>
+
+
+    <div
+      class="rail"
+      id="featured"
+      aria-label="Featured beats">
+    </div>
+
+
+    <!-- COMPLETE ARCHIVE -->
+
+    <div class="collectionbar">
+
+      <div>
+
+        <h3>
+          01 / THE COMPLETE ARCHIVE
+        </h3>
+
+        <small id="archiveCount">
+          All instrumentals
+        </small>
+
+      </div>
+
+
       <div class="controls">
-        <button class="arrow" id="prev" type="button"
-          aria-label="Previous beats">←</button>
-        <button class="arrow" id="next" type="button"
-          aria-label="Next beats">→</button>
+
+        <button
+          class="arrow"
+          id="prev"
+          type="button"
+          aria-label="Previous beats">
+          ←
+        </button>
+
+        <button
+          class="arrow"
+          id="next"
+          type="button"
+          aria-label="Next beats">
+          →
+        </button>
+
       </div>
+
     </div>
-    <div class="rail" id="archive" tabindex="0"
-      aria-label="Complete beat collection"></div>
+
+
+    <div
+      class="rail"
+      id="archive"
+      tabindex="0"
+      aria-label="Complete beat collection">
+    </div>
+
   </section>
+
+
+  <!-- ========================================
+       SAMPLE LOOP PACKS
+       ======================================== -->
 
   <section class="families">
-    <article class="packfamily" id="sample-packs">
-      <div class="eyebrow">02 / THE CREATIVE LIBRARY</div>
-      <h2>Sample &amp; loop packs.</h2>
-      <div class="rail packrail" data-pack="sample-packs">
-        <div class="empty">New releases will appear here soon.</div>
+
+    <article
+      class="packfamily"
+      id="sample-packs">
+
+      <div class="eyebrow">
+        02 / THE CREATIVE LIBRARY
       </div>
+
+      <h2>
+        Sample &amp; loop packs.
+      </h2>
+
+      <div class="rail packrail">
+
+        <div class="empty">
+          New releases will appear here soon.
+        </div>
+
+      </div>
+
     </article>
 
-    <article class="packfamily" id="drum-packs">
-      <div class="eyebrow">03 / THE RHYTHM LIBRARY</div>
-      <h2>Drum packs.</h2>
-      <div class="rail packrail" data-pack="drum-packs">
-        <div class="empty">New releases will appear here soon.</div>
+
+    <!-- DRUM PACKS -->
+
+    <article
+      class="packfamily"
+      id="drum-packs">
+
+      <div class="eyebrow">
+        03 / THE RHYTHM LIBRARY
       </div>
+
+      <h2>
+        Drum packs.
+      </h2>
+
+      <div class="rail packrail">
+
+        <div class="empty">
+          New releases will appear here soon.
+        </div>
+
+      </div>
+
     </article>
 
-    <article class="packfamily" id="beat-tapes">
-      <div class="eyebrow">04 / THE ARCHIVES</div>
-      <h2>Beat tapes.</h2>
-      <div class="rail packrail" data-pack="beat-tapes">
-        <div class="empty">New releases will appear here soon.</div>
+
+    <!-- BEAT TAPES -->
+
+    <article
+      class="packfamily"
+      id="beat-tapes">
+
+      <div class="eyebrow">
+        04 / THE ARCHIVES
       </div>
+
+      <h2>
+        Beat tapes.
+      </h2>
+
+      <div class="rail packrail">
+
+        <div class="empty">
+          New releases will appear here soon.
+        </div>
+
+      </div>
+
     </article>
+
   </section>
 
+
+  <!-- ========================================
+       LICENSING INFORMATION
+       ======================================== -->
+
   <section class="edition">
-    <div class="eyebrow" style="color:#d5b4aa">
+
+    <div
+      class="eyebrow"
+      style="color:#d5b4aa">
+
       THE TWO FILE EDITIONS
+
     </div>
-    <h2>Own the moment.</h2>
+
+    <h2>
+      Own the moment.
+    </h2>
+
     <p>
       €50 WAV includes the stereo master.
       €70 full stems includes the stereo WAV and separated tracks.
       Both are intended for exclusive purchase.
       Final license terms are agreed before payment.
     </p>
+
   </section>
 
 </div>
 
-<!-- DEDICATED BEAT TAPE VIEW -->
-<section class="tapePage" id="tapePage" hidden>
-  <a class="tapeBack" href="#beat-tapes" id="tapeBack">
+
+<!-- ==========================================
+     DEDICATED BEAT TAPE PAGE
+     ========================================== -->
+
+<section
+  class="tapePage"
+  id="tapePage"
+  hidden>
+
+  <a
+    class="tapeBack"
+    href="#beat-tapes">
+
     ← BACK TO THE COLLECTION
+
   </a>
 
+
   <div class="tapeHero">
-    <div class="tapeArtwork" id="tapeArtwork">
-      <span class="tapeMonogram">fb.</span>
+
+    <div
+      class="tapeArtwork"
+      id="tapeArtwork">
+
+      fb.
+
     </div>
+
+
     <div>
-      <div class="eyebrow">FREDDYBOY / BEAT TAPE</div>
-      <h1 id="tapeTitle">The tape.</h1>
+
+      <div class="eyebrow">
+        FREDDYBOY / BEAT TAPE
+      </div>
+
+      <h1 id="tapeTitle"></h1>
+
       <p id="tapeDescription"></p>
-      <div class="tapeMeta" id="tapeMeta"></div>
+
+      <div
+        class="tapeMeta"
+        id="tapeMeta">
+      </div>
+
     </div>
+
   </div>
+
 
   <div class="tapeTracks">
-    <div class="eyebrow">THE TRACKLIST</div>
-    <h2>Inside the tape.</h2>
-    <p class="tapeTrackIntro">
+
+    <div class="eyebrow">
+      THE TRACKLIST
+    </div>
+
+    <h2>
+      Inside the tape.
+    </h2>
+
+    <p class="sub">
       Each instrumental is its own exclusive release.
-      Listen to the previews and license an available beat individually.
-      Sold tracks remain visible in the archive.
+      Listen and license available beats individually.
+      Sold tracks remain visible.
     </p>
-    <div class="tapeTrackGrid" id="tapeTrackGrid"></div>
+
+    <div
+      class="tapeTrackGrid"
+      id="tapeTrackGrid">
+    </div>
+
   </div>
+
 </section>
 
-<section class="support" id="support">
+
+<!-- ==========================================
+     SUPPORT
+     ========================================== -->
+
+<section class="support">
+
   <div>
-    <div class="eyebrow">PRIVATE SUPPORT</div>
-    <h2>Let us talk sound.</h2>
+
+    <div class="eyebrow">
+      PRIVATE SUPPORT
+    </div>
+
+    <h2>
+      Let us talk sound.
+    </h2>
+
     <p>
       Questions about a beat, files, licensing or an order?
       Contact FreddyBoy directly.
     </p>
+
   </div>
-  <a class="btn"
+
+
+  <a
+    class="btn"
     href="mailto:freddyboy2775@gmail.com?subject=FreddyBoy%20Support">
+
     FREDDYBOY2775@GMAIL.COM ↗
+
   </a>
+
 </section>
 
+
+<!-- ==========================================
+     FOOTER
+     ========================================== -->
+
 <footer>
+
   <div class="footeridentity">
-    <strong>FREDDYBOY.</strong>
-    <p>© FreddyBoy · Independent producer storefront</p>
-    <p>An independent sound atelier. Original sound, curated with intention.</p>
+
+    <strong>
+      FREDDYBOY.
+    </strong>
+
+    <p>
+      © FreddyBoy · Independent producer storefront
+    </p>
+
+    <p>
+      An independent sound atelier.
+      Original sound, curated with intention.
+    </p>
+
   </div>
-  <a class="back-to-top-new" href="#top">
-    <span>BACK TO TOP</span>
-    <span class="back-to-top-arrow">↑</span>
+
+
+  <a
+    class="back-to-top-new"
+    href="#top">
+
+    BACK TO TOP
+
+    <span class="back-to-top-arrow">
+      ↑
+    </span>
+
   </a>
+
 </footer>
 
 </main>
 
-<!-- CART -->
-<div class="modal" id="cartModal" role="dialog"
-  aria-modal="true" aria-labelledby="cartTitle">
+
+<!-- ==========================================
+     SHOPPING CART MODAL
+     ========================================== -->
+
+<div
+  class="modal"
+  id="cartModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="cartTitle">
+
   <div class="dialog">
-    <div class="eyebrow">YOUR SELECTION</div>
-    <h2 id="cartTitle">The bag.</h2>
-    <div id="cartItems"></div>
-    <div class="lineitem">
-      <strong>SUBTOTAL</strong>
-      <strong id="total">€0</strong>
+
+    <div class="eyebrow">
+      YOUR SELECTION
     </div>
-    <label for="deliveryEmail">DELIVERY EMAIL FOR YOUR ORDER</label>
-    <input id="deliveryEmail" type="email" autocomplete="email"
+
+    <h2 id="cartTitle">
+      The bag.
+    </h2>
+
+    <div id="cartItems"></div>
+
+
+    <div class="lineitem">
+
+      <strong>
+        SUBTOTAL
+      </strong>
+
+      <strong id="total">
+        €0
+      </strong>
+
+    </div>
+
+
+    <label for="deliveryEmail">
+      DELIVERY EMAIL FOR YOUR ORDER
+    </label>
+
+
+    <input
+      id="deliveryEmail"
+      type="email"
+      autocomplete="email"
       placeholder="artist@example.com">
+
+
     <p class="note">
       Payment and automatic delivery are not active yet.
       Your bag does not reserve beats.
     </p>
+
+
     <div class="modalactions">
-      <button class="btn outline" id="closeCart"
-        type="button">CONTINUE BROWSING</button>
-      <button class="btn" id="request"
-        type="button">REQUEST ORDER DETAILS ↗</button>
+
+      <button
+        class="btn outline"
+        id="closeCart"
+        type="button">
+
+        CONTINUE BROWSING
+
+      </button>
+
+
+      <button
+        class="btn"
+        id="request"
+        type="button">
+
+        REQUEST ORDER DETAILS ↗
+
+      </button>
+
     </div>
+
   </div>
+
 </div>
 
-<!-- LICENSE -->
-<div class="modal" id="licenseModal" role="dialog"
-  aria-modal="true" aria-labelledby="licenseTitle">
+
+<!-- ==========================================
+     LICENSE MODAL
+     ========================================== -->
+
+<div
+  class="modal"
+  id="licenseModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="licenseTitle">
+
   <div class="dialog">
-    <div class="eyebrow">EXCLUSIVE LICENSE</div>
-    <h2 id="licenseTitle"></h2>
-    <p class="note">
-      Choose a file edition. Only one buyer may purchase each beat.
-    </p>
-    <div id="licenseChoices"></div>
-    <div class="modalactions">
-      <button class="btn outline" id="closeLicense"
-        type="button">CLOSE</button>
+
+    <div class="eyebrow">
+      EXCLUSIVE LICENSE
     </div>
+
+    <h2 id="licenseTitle"></h2>
+
+
+    <p class="note">
+      Choose a file edition.
+      Only one buyer may purchase each beat.
+    </p>
+
+
+    <div id="licenseChoices"></div>
+
+
+    <div class="modalactions">
+
+      <button
+        class="btn outline"
+        id="closeLicense"
+        type="button">
+
+        CLOSE
+
+      </button>
+
+    </div>
+
   </div>
+
 </div>
 
-<!-- PACK DETAILS -->
-<div class="modal" id="packModal" role="dialog"
-  aria-modal="true" aria-labelledby="packTitle">
+
+<!-- ==========================================
+     PACK DETAILS MODAL
+     ========================================== -->
+
+<div
+  class="modal"
+  id="packModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="packTitle">
+
   <div class="dialog packdialog">
-    <button class="pack-x" id="packX" type="button"
-      aria-label="Close details">×</button>
+
+    <button
+      class="pack-x"
+      id="packX"
+      type="button"
+      aria-label="Close product details">
+
+      ×
+
+    </button>
+
+
     <div class="packhero">
-      <span class="packhero-monogram">fb.</span>
+
+      <span class="packhero-monogram">
+        fb.
+      </span>
+
       <span class="packhero-caption">
         FREDDYBOY / SOUND COLLECTION
       </span>
+
     </div>
+
+
     <div class="packbody">
-      <div class="eyebrow" id="packType"></div>
-      <h2 id="packTitle"></h2>
-      <p class="note" id="packDescription"></p>
-      <div class="packdetailpanel">
-        <strong>WHAT'S INSIDE</strong>
-        <p id="packContents"></p>
-        <strong>LISTENING PREVIEW</strong>
-        <audio id="packAudio" controls preload="metadata"
-          controlslist="nodownload noplaybackrate"></audio>
-        <p id="packAudioNotice" class="note"></p>
+
+      <div
+        class="eyebrow"
+        id="packType">
       </div>
-      <p class="note">
-        Contact FreddyBoy for availability and licensing details.
+
+      <h2 id="packTitle"></h2>
+
+      <p
+        class="note"
+        id="packDescription">
       </p>
-      <button class="btn outline" id="closePack"
-        type="button">BACK TO COLLECTION ↗</button>
+
+
+      <div class="packdetailpanel">
+
+        <strong>
+          WHAT'S INSIDE
+        </strong>
+
+        <p id="packContents"></p>
+
+
+        <strong>
+          LISTENING PREVIEW
+        </strong>
+
+
+        <audio
+          id="packAudio"
+          controls
+          preload="metadata"
+          controlslist="nodownload noplaybackrate">
+        </audio>
+
+
+        <p
+          class="note"
+          id="packAudioNotice">
+        </p>
+
+      </div>
+
+
+      <button
+        class="btn outline"
+        id="closePack"
+        type="button">
+
+        BACK TO COLLECTION ↗
+
+      </button>
+
     </div>
+
   </div>
+
 </div>
 
-<!-- PLAYER -->
-<div class="player" id="player">
+
+<!-- ==========================================
+     PREMIUM AUDIO PLAYER
+     ========================================== -->
+
+<div
+  class="player"
+  id="player">
+
   <div class="playeridentity">
-    <small>NOW LISTENING</small>
+
+    <small>
+      NOW LISTENING
+    </small>
+
     <strong id="playing"></strong>
+
   </div>
 
-  <button id="previousTrack" type="button"
-    aria-label="Previous beat">←</button>
 
-  <button id="toggleAudio" type="button"
-    aria-label="Play preview">
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M7 4v16l13-8z"/>
-    </svg>
+  <button
+    id="previousTrack"
+    type="button"
+    aria-label="Previous beat">
+
+    ←
+
   </button>
 
+
+  <button
+    id="toggleAudio"
+    type="button"
+    aria-label="Play preview">
+  </button>
+
+
   <div class="audioTrack">
-    <input id="seekAudio" type="range"
-      min="0" max="1000" value="0"
+
+    <input
+      id="seekAudio"
+      type="range"
+      min="0"
+      max="1000"
+      value="0"
       aria-label="Preview position">
-    <small id="audioTime">0:00 / 0:00</small>
+
+
+    <small id="audioTime">
+      0:00 / 0:00
+    </small>
+
   </div>
 
-  <audio id="audio" preload="metadata"
-    controlslist="nodownload noplaybackrate"></audio>
 
-  <button id="nextTrack" type="button"
-    aria-label="Next beat">→</button>
+  <audio
+    id="audio"
+    preload="metadata"
+    controlslist="nodownload noplaybackrate">
+  </audio>
 
-  <button id="closePlayer" type="button"
-    aria-label="Close player">×</button>
 
-  <p id="playerNotice" role="status"></p>
+  <button
+    id="nextTrack"
+    type="button"
+    aria-label="Next beat">
+
+    →
+
+  </button>
+
+
+  <button
+    id="closePlayer"
+    type="button"
+    aria-label="Close player">
+
+    ×
+
+  </button>
+
+
+  <p
+    id="playerNotice"
+    role="status">
+  </p>
+
 </div>
+<!-- ==========================================
+     FREDDYBOY STORE
+     PART 4 OF 5
+     JAVASCRIPT
+     ========================================== -->
 
 <script>
 "use strict";
 
-const SB_URL = "https://suttdipeezfpeygmzgut.supabase.co";
-const SB_KEY = "sb_publishable_Tf_hgb-Iv9Y-fk9nXx9YnA_qpecYG63";
-const SUPPORT_EMAIL = "freddyboy2775@gmail.com";
+/* ==========================================
+   SUPABASE CONFIGURATION
+   ========================================== */
+
+const SB_URL =
+  "https://suttdipeezfpeygmzgut.supabase.co";
+
+const SB_KEY =
+  "sb_publishable_Tf_hgb-Iv9Y-fk9nXx9YnA_qpecYG63";
+
 const CART_KEY = "freddyboy-cart-v2";
+
+const SUPPORT_EMAIL = "freddyboy2775@gmail.com";
+
+/* ==========================================
+   APPLICATION STATE
+   ========================================== */
+
+let beats = [];
+let packs = [];
+let cart = [];
+let activePreviewId = null;
+
+/* ==========================================
+   HELPERS
+   ========================================== */
 
 const $ = selector => document.querySelector(selector);
 
 const esc = value => String(value ?? "").replace(
   /[&<>"']/g,
   character => ({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
   })[character]
 );
 
-const euro = value => "€" + Number(value || 0).toFixed(0);
-const sameId = (a,b) => String(a) === String(b);
+const euro = value =>
+  "€" + Number(value || 0).toFixed(0);
 
-let beats = [];
-let packs = [];
-let cart = [];
-let activePreviewId = null;
-let activeTapeId = null;
+const sameId = (a, b) =>
+  String(a) === String(b);
 
-/* FILTERS */
+const filterIds = [
+  "search",
+  "genre",
+  "mood",
+  "availability",
+  "productType"
+];
+
+function publicAsset(path) {
+  if (!path) return "";
+
+  return SB_URL +
+    "/storage/v1/object/public/beat-previews/" +
+    String(path)
+      .split("/")
+      .map(encodeURIComponent)
+      .join("/");
+}
+
+function showModal(selector) {
+  $(selector).classList.add("open");
+}
+
+function hideModal(selector) {
+  $(selector).classList.remove("open");
+}
+
+/* ==========================================
+   COLLAPSIBLE FILTERS
+   ========================================== */
+
 $("#filterToggle").addEventListener("click", () => {
   const panel = $("#filterPanel");
   const opening = panel.hidden;
+
   panel.hidden = !opening;
+
   $("#filterToggle").setAttribute(
-    "aria-expanded", String(opening)
+    "aria-expanded",
+    String(opening)
   );
-  $("#filterSymbol").textContent = opening ? "−" : "+";
+
+  $("#filterSymbol").textContent =
+    opening ? "−" : "+";
 });
 
-/* MENU */
+/* ==========================================
+   MOBILE NAVIGATION
+   ========================================== */
+
 $("#menu").addEventListener("click", () => {
   const opened = $("#links").classList.toggle("open");
+
   $("#menu").textContent = opened ? "×" : "☰";
-  $("#menu").setAttribute("aria-expanded", String(opened));
+
+  $("#menu").setAttribute(
+    "aria-expanded",
+    String(opened)
+  );
 });
 
 $("#links").addEventListener("click", event => {
   if (!event.target.closest("a")) return;
+
   $("#links").classList.remove("open");
   $("#menu").textContent = "☰";
-  $("#menu").setAttribute("aria-expanded", "false");
+
+  $("#menu").setAttribute(
+    "aria-expanded",
+    "false"
+  );
 });
 
-/* CART */
+/* ==========================================
+   CART STORAGE
+   ========================================== */
+
 function restoreCart() {
   try {
     const saved = JSON.parse(
       localStorage.getItem(CART_KEY) || "[]"
     );
+
     if (Array.isArray(saved)) {
       cart = saved.filter(item =>
         item &&
         item.id != null &&
-        ["basic","stems"].includes(item.tier)
-      ).slice(0,100);
+        ["basic", "stems"].includes(item.tier)
+      ).slice(0, 100);
     }
   } catch {
     cart = [];
@@ -1420,16 +2185,30 @@ function restoreCart() {
 
 function saveCart() {
   try {
-    localStorage.setItem(CART_KEY, JSON.stringify(cart));
-  } catch {}
+    localStorage.setItem(
+      CART_KEY,
+      JSON.stringify(cart)
+    );
+  } catch (error) {
+    console.warn("Cart storage unavailable:", error);
+  }
 }
 
 restoreCart();
 
-function eligible(beat,tier) {
-  if (!beat || beat.sold ||
-      beat.delivery_format === "preview_only" ||
-      !beat.has_wav) return false;
+/* ==========================================
+   LICENSE AVAILABILITY
+   ========================================== */
+
+function eligible(beat, tier) {
+  if (
+    !beat ||
+    beat.sold ||
+    beat.delivery_format === "preview_only" ||
+    !beat.has_wav
+  ) {
+    return false;
+  }
 
   if (tier === "basic") return true;
 
@@ -1438,14 +2217,47 @@ function eligible(beat,tier) {
     beat.has_stems;
 }
 
+/* ==========================================
+   RENDER SHOPPING CART
+   ========================================== */
+
 function renderCart() {
+
+  /*
+    Preserve saved selections while the
+    Supabase catalog is still loading.
+  */
+
+  if (!beats.length) {
+    $("#cartCount").textContent = cart.length;
+
+    $("#cartItems").innerHTML =
+      '<p class="note">' +
+      'Your saved selection will appear when ' +
+      'the catalog loads.' +
+      '</p>';
+
+    $("#total").textContent = "€0";
+    return;
+  }
+
   const seen = new Set();
 
   cart = cart.filter(item => {
-    const beat = beats.find(b => sameId(b.id,item.id));
-    const key = String(item.id);
-    if (!eligible(beat,item.tier) || seen.has(key)) return false;
-    seen.add(key);
+    const beat = beats.find(b =>
+      sameId(b.id, item.id)
+    );
+
+    const id = String(item.id);
+
+    if (
+      !eligible(beat, item.tier) ||
+      seen.has(id)
+    ) {
+      return false;
+    }
+
+    seen.add(id);
     return true;
   });
 
@@ -1453,67 +2265,101 @@ function renderCart() {
 
   $("#cartCount").textContent = cart.length;
 
-  $("#cartItems").innerHTML = cart.length
-    ? cart.map((item,index) => {
-        const beat = beats.find(b => sameId(b.id,item.id));
-        return `
-          <div class="lineitem">
-            <div>
-              <strong>${esc(beat.name)}</strong>
-              <small>
-                ${item.tier === "basic" ? "WAV master" : "WAV + stems"}
-                · ${euro(beat[item.tier])}
-              </small>
-            </div>
-            <button class="btn outline" type="button"
-              data-remove="${index}">REMOVE</button>
-          </div>
-        `;
-      }).join("")
-    : '<p class="note">Your bag is empty.</p>';
+  if (!cart.length) {
+    $("#cartItems").innerHTML =
+      '<p class="note">Your bag is empty.</p>';
 
-  const total = cart.reduce((sum,item) => {
-    const beat = beats.find(b => sameId(b.id,item.id));
-    return sum + (beat ? Number(beat[item.tier]) || 0 : 0);
-  },0);
+    $("#total").textContent = "€0";
+    return;
+  }
+
+  $("#cartItems").innerHTML = cart.map(
+    (item, index) => {
+      const beat = beats.find(b =>
+        sameId(b.id, item.id)
+      );
+
+      const edition = item.tier === "basic"
+        ? "WAV master"
+        : "WAV + stems";
+
+      return `
+        <div class="lineitem">
+          <div>
+            <strong>${esc(beat.name)}</strong>
+            <small>
+              ${edition} · ${euro(beat[item.tier])}
+            </small>
+          </div>
+
+          <button
+            class="btn outline"
+            type="button"
+            data-remove="${index}">
+            REMOVE
+          </button>
+        </div>
+      `;
+    }
+  ).join("");
+
+  const total = cart.reduce((sum, item) => {
+    const beat = beats.find(b =>
+      sameId(b.id, item.id)
+    );
+
+    return sum +
+      (beat ? Number(beat[item.tier]) || 0 : 0);
+  }, 0);
 
   $("#total").textContent = euro(total);
 }
 
-function showModal(id) {
-  $(id).classList.add("open");
-}
+/* ==========================================
+   CART CONTROLS
+   ========================================== */
 
-function hideModal(id) {
-  $(id).classList.remove("open");
-}
-
-$("#cartOpen").onclick = () => {
+$("#cartOpen").addEventListener("click", () => {
   renderCart();
   showModal("#cartModal");
-};
+});
 
-$("#closeCart").onclick = () => hideModal("#cartModal");
-$("#closeLicense").onclick = () => hideModal("#licenseModal");
+$("#closeCart").addEventListener("click", () => {
+  hideModal("#cartModal");
+});
+
+$("#closeLicense").addEventListener("click", () => {
+  hideModal("#licenseModal");
+});
 
 $("#cartItems").addEventListener("click", event => {
   const button = event.target.closest("[data-remove]");
+
   if (!button) return;
-  cart.splice(Number(button.dataset.remove),1);
+
+  cart.splice(Number(button.dataset.remove), 1);
+
   renderCart();
 });
 
-$("#request").onclick = () => {
-  const input = $("#deliveryEmail");
+/* ==========================================
+   EMAIL ORDER REQUEST
+   ========================================== */
 
-  if (!input.value.trim() || !input.reportValidity()) {
-    if (!input.value.trim()) {
-      input.setCustomValidity("Enter your delivery email.");
-      input.reportValidity();
-      input.setCustomValidity("");
-    }
+$("#request").addEventListener("click", () => {
+  const email = $("#deliveryEmail");
+
+  if (!email.value.trim()) {
+    email.setCustomValidity(
+      "Enter your delivery email."
+    );
+
+    email.reportValidity();
+    email.setCustomValidity("");
     return;
   }
+
+  if (!email.reportValidity()) return;
 
   if (!cart.length) {
     alert("Add a beat to your bag first.");
@@ -1521,870 +2367,1290 @@ $("#request").onclick = () => {
   }
 
   const lines = cart.map(item => {
-    const beat = beats.find(b => sameId(b.id,item.id));
-    return beat.name + " · " +
-      (item.tier === "basic" ? "WAV" : "Stems") +
-      " · " + euro(beat[item.tier]);
-  }).join("\n");
-
-  location.href =
-    "mailto:" + SUPPORT_EMAIL +
-    "?subject=" + encodeURIComponent("FreddyBoy order enquiry") +
-    "&body=" + encodeURIComponent(
-      "Delivery email: " + input.value +
-      "\n\n" + lines +
-      "\n\nPlease confirm availability and payment options."
+    const beat = beats.find(b =>
+      sameId(b.id, item.id)
     );
-};
 
-for (const id of ["#cartModal","#licenseModal","#packModal"]) {
-  $(id).addEventListener("click", event => {
-    if (event.target === $(id)) {
-      if (id === "#packModal") $("#packAudio").pause();
-      hideModal(id);
-    }
-  });
-}
+    if (!beat) return "";
 
-/* PRODUCT CARD */
+    const edition = item.tier === "basic"
+      ? "WAV"
+      : "Stems";
+
+    return (
+      beat.name +
+      " · " +
+      edition +
+      " · " +
+      euro(beat[item.tier])
+    );
+  }).filter(Boolean).join("\n");
+
+  const subject = "FreddyBoy order enquiry";
+
+  const body =
+    "Delivery email: " + email.value +
+    "\n\n" +
+    lines +
+    "\n\nPlease confirm availability " +
+    "and payment options.";
+
+  window.location.href =
+    "mailto:" + SUPPORT_EMAIL +
+    "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+});
+
+/* ==========================================
+   BEAT CARD GENERATOR
+   ========================================== */
+
 function beatCard(beat) {
-  const unavailable = !eligible(beat,"basic");
 
   const artwork = beat.image
-    ? `<img src="${esc(beat.image)}"
-         alt="Artwork for ${esc(beat.name)}" loading="lazy">`
+    ? `
+      <img
+        src="${esc(beat.image)}"
+        alt="Artwork for ${esc(beat.name)}"
+        loading="lazy">
+    `
     : '<div class="coverFallback">fb.</div>';
+
+  const soldBadge = beat.sold
+    ? '<span class="soldBadge">SOLD</span>'
+    : "";
+
+  const price = beat.delivery_format === "preview_only"
+    ? "<small>SHOWCASE</small>PREVIEW"
+    : `<small>STARTING AT</small>${euro(beat.basic)}`;
+
+  const purchase = eligible(beat, "basic")
+    ? `
+      <button
+        class="btn"
+        type="button"
+        data-buy="${esc(beat.id)}">
+        LICENSE BEAT ↗
+      </button>
+    `
+    : `
+      <span class="showcaseLabel">
+        ${beat.sold ? "COLLECTED" : "STREAMING PREVIEW"}
+      </span>
+    `;
 
   return `
     <article class="card ${beat.sold ? "soldCard" : ""}">
+
       <div class="cover">
         ${artwork}
-        <span class="badge">${esc(beat.genre)}</span>
-        ${beat.sold ? '<span class="soldBadge">SOLD</span>' : ""}
-        <button class="play" type="button"
+
+        <span class="badge">
+          ${esc(beat.genre)}
+        </span>
+
+        ${soldBadge}
+
+        <button
+          class="play"
+          type="button"
           data-play="${esc(beat.id)}"
-          aria-label="Play ${esc(beat.name)}">▶</button>
+          aria-label="Play ${esc(beat.name)}">
+          ▶
+        </button>
       </div>
+
       <div class="info">
+
         <h4>${esc(beat.name)}</h4>
+
         <p>${esc(beat.description)}</p>
+
         <div class="tags">
           <span>${beat.bpm} BPM</span>
           <span>${esc(beat.key)}</span>
           <span>${esc(beat.mood)}</span>
         </div>
+
         <div class="foot">
           <div class="price">
-            ${beat.delivery_format === "preview_only"
-              ? "<small>SHOWCASE</small>PREVIEW"
-              : `<small>STARTING AT</small>${euro(beat.basic)}`}
+            ${price}
           </div>
-          ${unavailable
-            ? `<span class="showcaseLabel">${
-                beat.sold ? "COLLECTED" : "STREAMING PREVIEW"
-              }</span>`
-            : `<button class="btn" type="button"
-                data-buy="${esc(beat.id)}">LICENSE BEAT ↗</button>`}
+
+          ${purchase}
         </div>
+
       </div>
     </article>
   `;
 }
 
-/* FILTERED STORE */
+/* ==========================================
+   CATALOG FILTERING
+   ========================================== */
+
 function render() {
-  const q = $("#search").value.trim().toLowerCase();
+
+  const query = $("#search").value.trim().toLowerCase();
   const genre = $("#genre").value;
   const mood = $("#mood").value;
   const availability = $("#availability").value;
   const type = $("#productType").value;
 
-  const matchesBeat = beat => {
-    const text = [
-      beat.name,beat.genre,beat.mood,beat.key,
-      beat.bpm,beat.description,"beat"
+  const matches = beat => {
+    const searchable = [
+      beat.name,
+      beat.genre,
+      beat.mood,
+      beat.key,
+      beat.bpm,
+      beat.description,
+      "beat"
     ].join(" ").toLowerCase();
 
-    return text.includes(q) &&
+    return (
+      searchable.includes(query) &&
       (!genre || beat.genre === genre) &&
       (!mood || beat.mood === mood) &&
-      (!availability ||
-        (availability === "sold" ? beat.sold : !beat.sold));
+      (
+        !availability ||
+        (
+          availability === "sold"
+            ? beat.sold
+            : !beat.sold
+        )
+      )
+    );
   };
 
   const list = type && type !== "beats"
-    ? [] : beats.filter(matchesBeat);
+    ? []
+    : beats.filter(matches);
 
-  const featured = type && type !== "beats"
-    ? [] : beats.filter(b => b.featured)
-      .sort((a,b) =>
-        (a.featured_order || 999) - (b.featured_order || 999))
-      .filter(matchesBeat);
+  const featured = list
+    .filter(beat => beat.featured)
+    .sort((a, b) =>
+      (a.featured_order || 999) -
+      (b.featured_order || 999)
+    );
 
   $("#archive").innerHTML = list.length
     ? list.map(beatCard).join("")
-    : '<div class="empty">No beats match this selection.</div>';
+    : `
+      <div class="empty">
+        No beats match this selection.
+      </div>
+    `;
 
   $("#featured").innerHTML = featured.length
     ? featured.map(beatCard).join("")
-    : '<div class="empty">Handpicked sounds. Coming soon.</div>';
+    : `
+      <div class="empty">
+        Handpicked sounds. Coming soon.
+      </div>
+    `;
 
   $("#archiveCount").textContent =
-    list.length + " beat" + (list.length === 1 ? "" : "s") +
+    list.length +
+    " beat" +
+    (list.length === 1 ? "" : "s") +
     " in this view";
 
-  let packsShown = 0;
+  let packCount = 0;
 
   document.querySelectorAll(".packfamily").forEach(section => {
     let visible = 0;
 
     section.querySelectorAll(".packcard").forEach(element => {
-      const ok =
-        (!q || element.dataset.name.includes(q)) &&
+      const matchesPack =
+        (!query || element.dataset.name.includes(query)) &&
         (!genre || element.dataset.genre === genre) &&
         (!mood || element.dataset.mood === mood) &&
-        (!availability ||
-          (availability === "sold"
-            ? element.dataset.sold === "true"
-            : element.dataset.sold !== "true")) &&
+        (
+          !availability ||
+          (
+            availability === "sold"
+              ? element.dataset.sold === "true"
+              : element.dataset.sold !== "true"
+          )
+        ) &&
         (!type || type === section.id);
 
-      element.hidden = !ok;
-      if (ok) visible++;
+      element.hidden = !matchesPack;
+
+      if (matchesPack) visible++;
     });
 
-    section.hidden = visible === 0 &&
-      !!(q || genre || mood || availability || type);
+    section.hidden =
+      visible === 0 &&
+      !!(query || genre || mood || availability || type);
 
-    packsShown += visible;
+    packCount += visible;
   });
 
-  const filtering = !!(q || genre || mood || availability || type);
+  const filtering = !!(
+    query || genre || mood || availability || type
+  );
 
   $("#clearFilters").hidden = !filtering;
+
   $("#searchSummary").textContent = filtering
-    ? `${list.length} beats and ${packsShown} collections match your search`
+    ? `${list.length} beats and ${packCount} collections match your search`
     : "Browse beats, sample loops, drums and beat tapes";
 
   const quick = $("#quickResults");
 
   if (filtering) {
-    const beatItems = list.slice(0,5).map(b => `
-      <a href="#archive" class="quickrow"
-        data-jumpbeat="${esc(b.id)}">
-        <strong>${esc(b.name)}</strong>
-        <small>BEAT · ${b.bpm} BPM · ${esc(b.genre)}</small>
+    const results = list.slice(0, 5).map(beat => `
+      <a
+        class="quickrow"
+        href="#archive"
+        data-jumpbeat="${esc(beat.id)}">
+
+        <strong>${esc(beat.name)}</strong>
+
+        <small>
+          ${beat.bpm} BPM · ${esc(beat.genre)}
+        </small>
       </a>
     `);
 
-    const packItems = [
-      ...document.querySelectorAll(".packcard:not([hidden])")
-    ].slice(0,5).map(el => `
-      <a href="#${el.closest(".packfamily").id}" class="quickrow">
-        <strong>${esc(el.dataset.title)}</strong>
-        <small>COLLECTION · PREVIEW</small>
-      </a>
-    `);
+    quick.innerHTML = results.join("") ||
+      '<p class="note">No matching beats. Try another search.</p>';
 
-    quick.innerHTML = `
-      <div class="quicktitle">
-        MATCHING PRODUCTS
-        <span>${list.length + packsShown} FOUND</span>
-      </div>
-      ${beatItems.concat(packItems).join("") ||
-        '<p class="note">No matches. Try another search.</p>'}
-    `;
     quick.hidden = false;
   } else {
     quick.hidden = true;
     quick.innerHTML = "";
   }
 
-  for (const id of ["archive","featured"]) {
-    const rail = $("#" + id);
-    const count = rail.querySelectorAll(".card").length;
-    rail.classList.toggle("singleItem",count === 1);
-    rail.classList.toggle("doubleItem",count === 2);
-  }
-
   $("#archive").scrollLeft = 0;
+
   updateArrows();
 }
 
-for (const id of [
-  "search","genre","mood","availability","productType"
-]) {
-  $("#" + id).addEventListener(
-    id === "search" ? "input" : "change",render
-  );
-}
+/* ==========================================
+   FILTER EVENTS
+   ========================================== */
 
-$("#clearFilters").onclick = () => {
-  for (const id of [
-    "search","genre","mood","availability","productType"
-  ]) $("#" + id).value = "";
+filterIds.forEach(id => {
+  $("#" + id).addEventListener(
+    id === "search" ? "input" : "change",
+    render
+  );
+});
+
+$("#clearFilters").addEventListener("click", () => {
+  filterIds.forEach(id => {
+    $("#" + id).value = "";
+  });
 
   render();
-  $("#filterPanel").hidden = false;
-  $("#filterToggle").setAttribute("aria-expanded","true");
-  $("#filterSymbol").textContent = "−";
-  $("#search").focus();
-};
 
-/* ARCHIVE ARROWS */
+  $("#filterPanel").hidden = false;
+
+  $("#filterToggle").setAttribute(
+    "aria-expanded",
+    "true"
+  );
+
+  $("#filterSymbol").textContent = "−";
+
+  $("#search").focus();
+});
+
+/* ==========================================
+   HORIZONTAL ARCHIVE NAVIGATION
+   ========================================== */
+
 function updateArrows() {
   const rail = $("#archive");
-  const max = Math.max(0,rail.scrollWidth - rail.clientWidth);
+
+  const maximum = Math.max(
+    0,
+    rail.scrollWidth - rail.clientWidth
+  );
+
   $("#prev").disabled = rail.scrollLeft <= 2;
-  $("#next").disabled = rail.scrollLeft >= max - 2 || max <= 0;
+
+  $("#next").disabled =
+    rail.scrollLeft >= maximum - 2 ||
+    maximum <= 0;
 }
 
 function step(direction) {
   const rail = $("#archive");
-  const items = [...rail.querySelectorAll(".card")];
-  if (!items.length) return;
+  const firstCard = rail.querySelector(".card");
 
-  const first = items[0].offsetLeft;
-  const left = rail.scrollLeft;
-  let index = 0;
-  let distance = Infinity;
+  if (!firstCard) return;
 
-  items.forEach((item,i) => {
-    const d = Math.abs(item.offsetLeft - first - left);
-    if (d < distance) {
-      distance = d;
-      index = i;
-    }
-  });
-
-  const target = items[Math.max(
-    0,Math.min(items.length - 1,index + direction)
-  )];
-
-  rail.scrollTo({
-    left:Math.max(0,target.offsetLeft - first),
-    behavior:"smooth"
+  rail.scrollBy({
+    left: direction * (firstCard.offsetWidth + 12),
+    behavior: "smooth"
   });
 }
 
-$("#prev").onclick = () => step(-1);
-$("#next").onclick = () => step(1);
-$("#archive").addEventListener("scroll",updateArrows,{passive:true});
-window.addEventListener("resize",updateArrows);
+$("#prev").addEventListener("click", () => step(-1));
+$("#next").addEventListener("click", () => step(1));
 
-/* AUDIO PLAYER */
+$("#archive").addEventListener(
+  "scroll",
+  updateArrows,
+  { passive: true }
+);
+
+window.addEventListener("resize", updateArrows);
+
+/* ==========================================
+   PART 5 CONTINUES HERE
+   ========================================== */
+  /* ==========================================
+   PART 5 OF 5
+   FREDDYBOY STORE
+   ========================================== */
+
+
+/* ==========================================
+   AUDIO PLAYER
+   ========================================== */
+
 const audio = $("#audio");
-const toggleAudio = $("#toggleAudio");
-const seekAudio = $("#seekAudio");
-const audioTime = $("#audioTime");
 
-const PLAY_ICON =
-  '<svg viewBox="0 0 24 24" aria-hidden="true">' +
-  '<path d="M7 4v16l13-8z"/></svg>';
+let previewQueue = [];
 
-const PAUSE_ICON =
-  '<svg viewBox="0 0 24 24" aria-hidden="true">' +
-  '<rect x="5" y="4" width="5" height="16" rx="1"/>' +
-  '<rect x="14" y="4" width="5" height="16" rx="1"/></svg>';
+const playIcon = `
+<svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M8 5v14l11-7z"/>
+</svg>`;
 
-function stamp(value) {
-  if (!Number.isFinite(value)) return "0:00";
-  return Math.floor(value / 60) + ":" +
-    String(Math.floor(value % 60)).padStart(2,"0");
-}
+const pauseIcon = `
+<svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M6 4h4v16H6zm8 0h4v16h-4z"/>
+</svg>`;
 
-function syncAudio() {
-  toggleAudio.innerHTML = audio.paused ? PLAY_ICON : PAUSE_ICON;
-  toggleAudio.setAttribute(
-    "aria-label",audio.paused ? "Play preview" : "Pause preview"
+function updatePlayButton() {
+  const button = $("#toggleAudio");
+
+  button.innerHTML = audio.paused
+    ? playIcon
+    : pauseIcon;
+
+  button.setAttribute(
+    "aria-label",
+    audio.paused ? "Play preview" : "Pause preview"
   );
-
-  seekAudio.value =
-    Number.isFinite(audio.duration) && audio.duration > 0
-      ? Math.round(audio.currentTime / audio.duration * 1000)
-      : 0;
-
-  audioTime.textContent =
-    stamp(audio.currentTime) + " / " + stamp(audio.duration);
 }
 
-function playerStatus(message) {
-  $("#playerNotice").textContent = message;
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
+
+  const minutes = Math.floor(seconds / 60);
+  const remainder = Math.floor(seconds % 60);
+
+  return minutes + ":" +
+    String(remainder).padStart(2, "0");
+}
+
+function updateAudioProgress() {
+  const duration = audio.duration || 0;
+  const current = audio.currentTime || 0;
+
+  $("#audioTime").textContent =
+    formatTime(current) +
+    " / " +
+    formatTime(duration);
+
+  $("#seekAudio").value =
+    duration > 0
+      ? Math.round(current / duration * 1000)
+      : 0;
 }
 
 function startPreview(id) {
-  const beat = beats.find(b => sameId(b.id,id));
+  const beat = beats.find(item =>
+    sameId(item.id, id)
+  );
+
   if (!beat) return;
 
-  activePreviewId = beat.id;
-  $("#playing").textContent = beat.name;
-  $("#player").classList.add("on");
+  const preview = beat.preview_url;
 
-  audio.pause();
+  if (!preview) {
+    $("#player").classList.add("on");
+    $("#playing").textContent = beat.name;
 
-  if (!beat.preview) {
+    $("#playerNotice").textContent =
+      "Audio preview is not available for this beat.";
+
+    audio.pause();
     audio.removeAttribute("src");
     audio.load();
-    playerStatus(
-      "Preview not uploaded yet. Add an MP3 in FreddyBoy Studio."
-    );
-    syncAudio();
+
+    updatePlayButton();
     return;
   }
 
-  audio.src = beat.preview;
-  playerStatus("");
-  syncAudio();
+  previewQueue = beats.filter(item =>
+    Boolean(item.preview_url)
+  );
+
+  const isSameBeat = sameId(activePreviewId, id);
+
+  if (isSameBeat && audio.src) {
+    if (audio.paused) {
+      audio.play().catch(() => {
+        $("#playerNotice").textContent =
+          "Tap play to start listening.";
+      });
+    } else {
+      audio.pause();
+    }
+
+    return;
+  }
+
+  activePreviewId = id;
+
+  audio.pause();
+  audio.src = preview;
+  audio.load();
+
+  $("#playing").textContent = beat.name;
+  $("#playerNotice").textContent = "";
+  $("#player").classList.add("on");
 
   audio.play().catch(() => {
-    playerStatus("Tap play to start this preview.");
+    $("#playerNotice").textContent =
+      "Tap play to start listening.";
   });
-}
 
-toggleAudio.onclick = () => {
-  if (!audio.getAttribute("src")) return;
-
-  if (audio.paused) {
-    audio.play().catch(() => playerStatus("Tap play to start."));
-  } else {
-    audio.pause();
-  }
-};
-
-seekAudio.oninput = () => {
-  if (Number.isFinite(audio.duration) && audio.duration > 0) {
-    audio.currentTime =
-      Number(seekAudio.value) / 1000 * audio.duration;
-  }
-};
-
-for (const event of [
-  "play","pause","timeupdate","loadedmetadata","durationchange"
-]) {
-  audio.addEventListener(event,syncAudio);
+  updatePlayButton();
 }
 
 function changePreview(direction) {
-  if (!beats.length) return;
+  if (!previewQueue.length) return;
 
-  let index = beats.findIndex(b => sameId(b.id,activePreviewId));
-  if (index < 0) index = 0;
-  else index = (index + direction + beats.length) % beats.length;
-
-  startPreview(beats[index].id);
-}
-
-$("#previousTrack").onclick = () => changePreview(-1);
-$("#nextTrack").onclick = () => changePreview(1);
-
-audio.addEventListener("ended",() => changePreview(1));
-audio.addEventListener("error",() => {
-  playerStatus("This audio preview could not be loaded.");
-});
-
-$("#closePlayer").onclick = () => {
-  audio.pause();
-  $("#player").classList.remove("on");
-};
-
-/* LICENSE MODAL */
-function openLicense(id) {
-  const beat = beats.find(b => sameId(b.id,id));
-  if (!eligible(beat,"basic")) return;
-
-  $("#licenseTitle").textContent = beat.name;
-
-  const editions = [
-    ["basic","WAV MASTER","Stereo WAV file"]
-  ];
-
-  if (eligible(beat,"stems")) {
-    editions.push([
-      "stems","FULL STEMS","Stereo WAV and separated tracks"
-    ]);
-  }
-
-  $("#licenseChoices").innerHTML = editions.map(
-    ([tier,title,description]) => `
-      <div class="lineitem">
-        <div>
-          <strong>${title} · ${euro(beat[tier])}</strong>
-          <small>${description}</small>
-        </div>
-        <button class="btn" type="button"
-          data-add="${esc(beat.id)}"
-          data-tier="${tier}">+ BAG</button>
-      </div>
-    `
-  ).join("");
-
-  showModal("#licenseModal");
-}
-
-$("#licenseChoices").addEventListener("click",event => {
-  const button = event.target.closest("[data-add]");
-  if (!button) return;
-
-  const id = button.dataset.add;
-  const tier = button.dataset.tier;
-  const beat = beats.find(b => sameId(b.id,id));
-
-  if (!eligible(beat,tier)) {
-    alert("This edition is unavailable.");
-    return;
-  }
-
-  if (cart.some(item => sameId(item.id,id))) {
-    alert("This beat is already in your bag.");
-    return;
-  }
-
-  cart.push({id:String(id),tier});
-  renderCart();
-  hideModal("#licenseModal");
-  showModal("#cartModal");
-});
-
-/* ALL BEAT CARDS, INCLUDING TAPE TRACKS */
-document.addEventListener("click",event => {
-  const play = event.target.closest("[data-play]");
-  if (play) {
-    startPreview(play.dataset.play);
-    return;
-  }
-
-  const buy = event.target.closest("[data-buy]");
-  if (buy) openLicense(buy.dataset.buy);
-});
-
-/* QUICK SEARCH */
-$("#quickResults").addEventListener("click",event => {
-  const row = event.target.closest("[data-jumpbeat]");
-  if (!row) return;
-
-  const id = row.dataset.jumpbeat;
-
-  setTimeout(() => {
-    const button = [...document.querySelectorAll(
-      "#archive [data-play]"
-    )].find(el => sameId(el.dataset.play,id));
-
-    if (button) {
-      button.closest(".card").scrollIntoView({
-        behavior:"smooth",
-        block:"center",
-        inline:"center"
-      });
-    }
-  },80);
-});
-
-/* PACK AND TAPE CARDS */
-function packCard(product) {
-  const element = document.createElement("article");
-  element.className = "packcard";
-  element.tabIndex = 0;
-  element.setAttribute("role","button");
-  element.setAttribute(
-    "aria-label","Open " + product.title
+  const currentIndex = previewQueue.findIndex(item =>
+    sameId(item.id, activePreviewId)
   );
 
-  element.dataset.id = String(product.id);
-  element.dataset.title = product.title;
-  element.dataset.name = product.title.toLowerCase();
-  element.dataset.genre = product.genre;
-  element.dataset.mood = product.mood;
-  element.dataset.sold = String(product.status === "sold");
+  const nextIndex = currentIndex < 0
+    ? 0
+    : (
+      currentIndex +
+      direction +
+      previewQueue.length
+    ) % previewQueue.length;
 
-  const art = document.createElement("div");
-  art.className = "packart";
+  startPreview(previewQueue[nextIndex].id);
+}
 
-  if (product.image) {
-    art.style.backgroundImage =
-      'linear-gradient(#24091044,#24091044),url("' +
-      product.image.replace(/["\\]/g,"") + '")';
-    art.style.backgroundSize = "cover";
-    art.style.backgroundPosition = "center";
+$("#toggleAudio").addEventListener("click", () => {
+  if (!audio.src) return;
+
+  if (audio.paused) {
+    audio.play().catch(() => {
+      $("#playerNotice").textContent =
+        "Unable to play this preview.";
+    });
+  } else {
+    audio.pause();
+  }
+});
+
+$("#previousTrack").addEventListener("click", () => {
+  changePreview(-1);
+});
+
+$("#nextTrack").addEventListener("click", () => {
+  changePreview(1);
+});
+
+$("#closePlayer").addEventListener("click", () => {
+  audio.pause();
+
+  $("#player").classList.remove("on");
+  $("#playerNotice").textContent = "";
+});
+
+$("#seekAudio").addEventListener("input", event => {
+  if (!Number.isFinite(audio.duration)) return;
+
+  audio.currentTime =
+    Number(event.target.value) / 1000 * audio.duration;
+});
+
+audio.addEventListener("play", updatePlayButton);
+audio.addEventListener("pause", updatePlayButton);
+audio.addEventListener("timeupdate", updateAudioProgress);
+audio.addEventListener("loadedmetadata", updateAudioProgress);
+
+audio.addEventListener("ended", () => {
+  updatePlayButton();
+});
+
+audio.addEventListener("error", () => {
+  $("#playerNotice").textContent =
+    "This audio preview could not be loaded.";
+
+  updatePlayButton();
+});
+
+
+/* ==========================================
+   SUPABASE REST API
+   ========================================== */
+
+async function supabaseGet(view) {
+  const response = await fetch(
+    SB_URL +
+    "/rest/v1/" +
+    encodeURIComponent(view) +
+    "?select=*",
+    {
+      headers: {
+        "apikey": SB_KEY,
+        "Authorization": "Bearer " + SB_KEY,
+        "Accept": "application/json"
+      }
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error(
+      view + " returned HTTP " + response.status
+    );
   }
 
-  art.innerHTML = `
-    <span>FREDDYBOY / COLLECTION</span>
-    <strong>${esc(product.title)}</strong>
-    <small>${
-      product.status === "sold" ? "COLLECTED" : "EXPLORE RELEASE"
-    }</small>
-  `;
+  const data = await response.json();
 
-  const info = document.createElement("div");
-  info.className = "packinfo";
-  info.innerHTML = `
-    <strong>${esc(product.title)}</strong>
-    <small>${esc(product.description || "Original FreddyBoy sounds")}</small>
-    <span>${esc(product.genre || "ORIGINAL SOUND")}
-      · ${euro(product.price)}</span>
-  `;
+  if (!Array.isArray(data)) {
+    throw new Error("Invalid catalog response");
+  }
 
-  element.append(art,info);
-  return element;
+  return data;
+}
+
+
+/* ==========================================
+   CATALOG FIELD HELPERS
+   ========================================== */
+
+function firstValue(record, names, fallback = "") {
+  for (const name of names) {
+    const value = record[name];
+
+    if (
+      value !== null &&
+      value !== undefined &&
+      value !== ""
+    ) {
+      return value;
+    }
+  }
+
+  return fallback;
+}
+
+function assetUrl(value) {
+  if (!value) return "";
+
+  const path = String(value).trim();
+
+  if (
+    path.startsWith("https://") ||
+    path.startsWith("http://") ||
+    path.startsWith("data:")
+  ) {
+    return path;
+  }
+
+  return publicAsset(path);
+}
+
+function normalizeBeat(record) {
+  const status = String(
+    firstValue(record, ["status"], "")
+  ).toLowerCase();
+
+  const sold =
+    record.sold === true ||
+    status === "sold" ||
+    String(record.availability || "").toLowerCase() === "sold";
+
+  const rawFormat = firstValue(
+    record,
+    ["delivery_format"],
+    ""
+  );
+
+  const hasWav = Boolean(
+    firstValue(
+      record,
+      ["has_wav", "wav_path", "master_path"],
+      false
+    )
+  );
+
+  const hasStems = Boolean(
+    firstValue(
+      record,
+      ["has_stems", "stems_path"],
+      false
+    )
+  );
+
+  const deliveryFormat = rawFormat ||
+    (hasStems
+      ? "wav_stems"
+      : hasWav
+        ? "wav"
+        : "preview_only");
+
+  return {
+    id: firstValue(record, ["id"]),
+    name: String(
+      firstValue(record, ["name", "title"], "Untitled Beat")
+    ),
+    description: String(
+      firstValue(record, ["description"], "")
+    ),
+    genre: String(
+      firstValue(record, ["genre"], "Hip-Hop")
+    ),
+    mood: String(
+      firstValue(record, ["mood"], "")
+    ),
+    key: String(
+      firstValue(record, ["musical_key", "key"], "")
+    ),
+    bpm: Number(
+      firstValue(record, ["bpm"], 0)
+    ) || 0,
+    image: assetUrl(
+      firstValue(
+        record,
+        ["image_url", "cover_url", "artwork_url", "cover_path"],
+        ""
+      )
+    ),
+    preview_url: assetUrl(
+      firstValue(
+        record,
+        ["preview_url", "audio_url", "preview_path"],
+        ""
+      )
+    ),
+    basic: Number(
+      firstValue(
+        record,
+        ["price_wav", "basic_price", "price_basic"],
+        50
+      )
+    ),
+    stems: Number(
+      firstValue(
+        record,
+        ["price_stems", "stems_price"],
+        70
+      )
+    ),
+    sold,
+    has_wav: hasWav,
+    has_stems: hasStems,
+    delivery_format: deliveryFormat,
+    featured: record.featured === true,
+    featured_order: Number(
+      firstValue(record, ["featured_order"], 999)
+    ),
+    tape_id: firstValue(
+      record,
+      ["tape_id", "beat_tape_id"],
+      null
+    )
+  };
+}
+
+function normalizePack(record) {
+  const rawType = String(
+    firstValue(
+      record,
+      ["category", "type", "product_type"],
+      ""
+    )
+  ).toLowerCase();
+
+  let category = rawType;
+
+  if (["sample", "sample_pack", "sample-pack", "loops"].includes(category)) {
+    category = "sample-packs";
+  }
+
+  if (["drum", "drum_pack", "drum-pack"].includes(category)) {
+    category = "drum-packs";
+  }
+
+  if (["tape", "beat_tape", "beat-tape"].includes(category)) {
+    category = "beat-tapes";
+  }
+
+  const status = String(
+    firstValue(record, ["status"], "")
+  ).toLowerCase();
+
+  return {
+    id: firstValue(record, ["id"]),
+    name: String(
+      firstValue(record, ["name", "title"], "Untitled Collection")
+    ),
+    category,
+    description: String(
+      firstValue(record, ["description"], "")
+    ),
+    contents: String(
+      firstValue(record, ["contents", "included_files"], "")
+    ),
+    genre: String(
+      firstValue(record, ["genre"], "")
+    ),
+    mood: String(
+      firstValue(record, ["mood"], "")
+    ),
+    image: assetUrl(
+      firstValue(
+        record,
+        ["image_url", "cover_url", "artwork_url", "cover_path"],
+        ""
+      )
+    ),
+    preview_url: assetUrl(
+      firstValue(
+        record,
+        ["preview_url", "audio_url", "preview_path"],
+        ""
+      )
+    ),
+    sold: record.sold === true || status === "sold",
+    track_ids: firstValue(
+      record,
+      ["track_ids", "beat_ids"],
+      []
+    )
+  };
+}
+
+
+/* ==========================================
+   LOAD BEATS FROM SUPABASE
+   ========================================== */
+
+async function loadPublishedBeats() {
+  const records = await supabaseGet("public_beat_catalog");
+
+  beats = records
+    .map(normalizeBeat)
+    .filter(beat => beat.id !== null && beat.id !== undefined);
+
+  render();
+  renderCart();
+
+  $("#liveCatalogNotice").textContent =
+    "FREDDYBOY STUDIO CONNECTED";
+
+  return beats;
+}
+
+
+/* ==========================================
+   PRODUCT COLLECTION CARDS
+   ========================================== */
+
+function packCard(pack) {
+  const artwork = pack.image
+    ? `
+      <img
+        src="${esc(pack.image)}"
+        alt="Artwork for ${esc(pack.name)}"
+        loading="lazy"
+        style="width:100%;height:100%;object-fit:cover">
+    `
+    : `
+      <strong>${esc(pack.name)}</strong>
+      <small>FREDDYBOY ORIGINAL SOUND</small>
+    `;
+
+  const label = {
+    "sample-packs": "SAMPLE LOOP PACK",
+    "drum-packs": "DRUM PACK",
+    "beat-tapes": "BEAT TAPE"
+  }[pack.category] || "SOUND COLLECTION";
+
+  return `
+    <article
+      class="packcard"
+      data-pack="${esc(pack.id)}"
+      data-name="${esc(pack.name.toLowerCase())}"
+      data-genre="${esc(pack.genre)}"
+      data-mood="${esc(pack.mood)}"
+      data-sold="${pack.sold}">
+
+      <div class="packart">
+        ${artwork}
+      </div>
+
+      <div class="packinfo">
+        <small>${label}</small>
+
+        <strong>${esc(pack.name)}</strong>
+
+        <small>${esc(pack.description)}</small>
+
+        <span>
+          ${pack.sold ? "ARCHIVED" : "EXPLORE COLLECTION ↗"}
+        </span>
+      </div>
+
+    </article>
+  `;
 }
 
 function renderPacks() {
-  const groups = {
-    sample:"sample-packs",
-    drum:"drum-packs",
-    tape:"beat-tapes"
-  };
+  const categories = [
+    "sample-packs",
+    "drum-packs",
+    "beat-tapes"
+  ];
 
-  Object.values(groups).forEach(id => {
-    const rail = document.querySelector("#" + id + " .packrail");
-    rail.innerHTML =
-      '<div class="empty">New releases will appear here soon.</div>';
-  });
+  categories.forEach(category => {
+    const section = document.getElementById(category);
 
-  packs.forEach(product => {
-    const sectionId = groups[product.type];
-    if (!sectionId) return;
+    if (!section) return;
 
-    const rail = document.querySelector(
-      "#" + sectionId + " .packrail"
+    const rail = section.querySelector(".packrail");
+
+    const collection = packs.filter(pack =>
+      pack.category === category
     );
 
-    if (rail.querySelector(".empty")) rail.innerHTML = "";
-    rail.append(packCard(product));
+    rail.innerHTML = collection.length
+      ? collection.map(packCard).join("")
+      : `
+        <div class="empty">
+          New releases will appear here soon.
+        </div>
+      `;
   });
-
-  render();
 }
 
-function openPack(product) {
-  $("#packType").textContent =
-    product.type === "sample"
-      ? "SAMPLE & LOOP COLLECTION"
-      : "DRUM COLLECTION";
 
-  $("#packTitle").textContent = product.title;
-  $("#packDescription").textContent = product.description;
+/* ==========================================
+   PACK DETAILS
+   ========================================== */
+
+function openPack(id) {
+  const pack = packs.find(item =>
+    sameId(item.id, id)
+  );
+
+  if (!pack) return;
+
+  $("#packTitle").textContent = pack.name;
+
+  $("#packDescription").textContent =
+    pack.description || "FreddyBoy original sound collection.";
+
   $("#packContents").textContent =
-    product.contents || "Contact FreddyBoy for the full contents.";
+    pack.contents || "Contact FreddyBoy for package details.";
+
+  $("#packType").textContent =
+    pack.category === "drum-packs"
+      ? "DRUM PACK"
+      : "SAMPLE LOOP PACK";
 
   const preview = $("#packAudio");
+
   preview.pause();
-  preview.removeAttribute("src");
 
-  if (product.preview) preview.src = product.preview;
-  preview.load();
+  if (pack.preview_url) {
+    preview.src = pack.preview_url;
+    preview.hidden = false;
 
-  $("#packAudioNotice").textContent = product.preview
-    ? "Tap play to hear the preview."
-    : "No audio preview is available for this release.";
+    $("#packAudioNotice").textContent =
+      "Listen to the collection preview.";
+  } else {
+    preview.removeAttribute("src");
+    preview.load();
+    preview.hidden = true;
+
+    $("#packAudioNotice").textContent =
+      "Audio preview coming soon.";
+  }
 
   showModal("#packModal");
 }
 
-function closePack() {
+function closePackDetails() {
   $("#packAudio").pause();
+
   hideModal("#packModal");
 }
 
-$("#closePack").onclick = closePack;
-$("#packX").onclick = closePack;
+$("#packX").addEventListener("click", closePackDetails);
 
-document.querySelectorAll(".packfamily").forEach(section => {
-  const activate = card => {
-    const product = packs.find(
-      p => sameId(p.id,card.dataset.id)
-    );
-    if (!product) return;
+$("#closePack").addEventListener(
+  "click",
+  closePackDetails
+);
 
-    if (product.type === "tape") {
-      location.hash = "tape/" + encodeURIComponent(product.id);
-    } else {
-      openPack(product);
-    }
-  };
 
-  section.addEventListener("click",event => {
-    const card = event.target.closest(".packcard");
-    if (card) activate(card);
-  });
+/* ==========================================
+   DEDICATED BEAT TAPE VIEW
+   ========================================== */
 
-  section.addEventListener("keydown",event => {
-    if ((event.key === "Enter" || event.key === " ") &&
-        event.target.matches(".packcard")) {
-      event.preventDefault();
-      activate(event.target);
-    }
-  });
-});
-
-/* DEDICATED TAPE PAGES */
-function tapeTracks(product) {
-  const explicitIds = Array.isArray(product.track_ids)
-    ? product.track_ids.map(String)
+function tapeTracks(pack) {
+  const ids = Array.isArray(pack.track_ids)
+    ? pack.track_ids
     : [];
 
-  return beats.filter(beat => {
-    if (beat.tape_id != null &&
-        sameId(beat.tape_id,product.id)) return true;
-
-    return explicitIds.includes(String(beat.id));
-  });
+  return beats.filter(beat =>
+    sameId(beat.tape_id, pack.id) ||
+    ids.some(id => sameId(id, beat.id))
+  );
 }
 
-function showTape(id) {
-  const tape = packs.find(
-    p => p.type === "tape" && sameId(p.id,id)
+function openTape(id) {
+  const tape = packs.find(item =>
+    sameId(item.id, id) &&
+    item.category === "beat-tapes"
   );
 
-  if (!tape) {
-    showHome();
-    return;
-  }
+  if (!tape) return;
 
-  activeTapeId = tape.id;
   $("#storeHome").hidden = true;
   $("#tapePage").hidden = false;
 
-  $("#tapeTitle").textContent = tape.title;
+  $("#tapeTitle").textContent = tape.name;
+
   $("#tapeDescription").textContent =
-    tape.description || "An original FreddyBoy beat tape.";
+    tape.description ||
+    "An original FreddyBoy beat tape.";
 
   const tracks = tapeTracks(tape);
 
   $("#tapeMeta").textContent =
-    tracks.length + " TRACK" + (tracks.length === 1 ? "" : "S") +
-    " / FREDDYBOY ORIGINAL SOUND";
+    tracks.length +
+    " TRACK" +
+    (tracks.length === 1 ? "" : "S");
 
-  const artwork = $("#tapeArtwork");
-  artwork.innerHTML = "";
-
-  if (tape.image) {
-    const image = document.createElement("img");
-    image.src = tape.image;
-    image.alt = "Artwork for " + tape.title;
-    artwork.append(image);
-  } else {
-    artwork.innerHTML =
-      '<span class="tapeMonogram">fb.</span>';
-  }
+  $("#tapeArtwork").innerHTML = tape.image
+    ? `
+      <img
+        src="${esc(tape.image)}"
+        alt="Artwork for ${esc(tape.name)}">
+    `
+    : "fb.";
 
   $("#tapeTrackGrid").innerHTML = tracks.length
     ? tracks.map(beatCard).join("")
-    : `<div class="empty">
-        No tracks have been assigned to this beat tape yet.
-        The tracklist will appear here once FreddyBoy
-        connects the beats in Studio.
-       </div>`;
+    : `
+      <div class="empty">
+        The tracklist will appear when beats are
+        assigned to this tape in FreddyBoy Studio.
+      </div>
+    `;
 
-  document.title = tape.title + " | FreddyBoy";
-  window.scrollTo({top:0,behavior:"instant"});
-}
-
-function showHome() {
-  activeTapeId = null;
-  $("#storeHome").hidden = false;
-  $("#tapePage").hidden = true;
-  document.title = "FreddyBoy | Original Sound Atelier";
-}
-
-function route() {
-  const hash = location.hash.slice(1);
-
-  if (hash.startsWith("tape/")) {
-    let id;
-    try {
-      id = decodeURIComponent(hash.slice(5));
-    } catch {
-      showHome();
-      return;
-    }
-
-    showTape(id);
-  } else {
-    showHome();
-  }
-}
-
-window.addEventListener("hashchange",route);
-
-$("#homeBrand").addEventListener("click",() => {
-  showHome();
-});
-
-$("#tapeBack").addEventListener("click",() => {
-  showHome();
-});
-
-/* SUPABASE PUBLIC CATALOG */
-function publicAsset(path) {
-  if (!path) return "";
-  return SB_URL +
-    "/storage/v1/object/public/beat-previews/" +
-    String(path).split("/").map(encodeURIComponent).join("/");
-}
-
-async function loadPublishedBeats() {
-  const notice = $("#liveCatalogNotice");
-
-  try {
-    const response = await fetch(
-      SB_URL +
-      "/rest/v1/public_beat_catalog?select=*&order=created_at.desc&limit=500",
-      {headers:{apikey:SB_KEY}}
-    );
-
-    if (!response.ok) {
-      throw Error("Catalog API returned " + response.status);
-    }
-
-    const rows = await response.json();
-
-    if (!Array.isArray(rows)) {
-      throw Error("Unexpected catalog response");
-    }
-
-    beats = rows.map(b => ({
-      id:b.id,
-      name:String(b.title || "Untitled"),
-      genre:b.genre || "Trap",
-      mood:b.mood || "Dark",
-      key:b.musical_key || "—",
-      bpm:Number(b.bpm) || 0,
-      description:b.description || "",
-      basic:Number(b.basic_price) || 50,
-      stems:Number(b.stems_price) || 70,
-      sold:b.status === "sold",
-      delivery_format:b.delivery_format || "preview_only",
-      has_wav:!!b.has_wav,
-      has_stems:!!b.has_stems,
-      featured:!!b.featured,
-      featured_order:Number(b.featured_order) || 0,
-      image:publicAsset(b.cover_path),
-      preview:publicAsset(b.preview_path),
-      tape_id:b.tape_id ?? null
-    }));
-
-    render();
-    renderCart();
-    route();
-
-    notice.textContent = rows.length
-      ? "LIVE CATALOG · " + rows.length + " published beats"
-      : "New releases are coming soon.";
-
-  } catch(error) {
-    notice.textContent = "Catalog currently unavailable.";
-    console.warn("Beat catalog:",error.message);
-  }
-}
-
-async function loadPublishedPacks() {
-  try {
-    const response = await fetch(
-      SB_URL +
-      "/rest/v1/public_studio_catalog?select=*&order=created_at.desc&limit=500",
-      {headers:{apikey:SB_KEY}}
-    );
-
-    if (!response.ok) {
-      throw Error("Collections API returned " + response.status);
-    }
-
-    const rows = await response.json();
-    if (!Array.isArray(rows)) return;
-
-    packs = rows.map(p => ({
-      id:p.id,
-      type:p.type,
-      title:String(p.title || "Untitled collection"),
-      description:p.description || "",
-      contents:p.contents || "",
-      genre:p.genre || "",
-      mood:p.mood || "",
-      status:p.status || "available",
-      price:Number(p.price) || 0,
-      image:publicAsset(p.cover_path),
-      preview:publicAsset(p.preview_path),
-      track_ids:Array.isArray(p.track_ids) ? p.track_ids : []
-    }));
-
-    renderPacks();
-    route();
-
-  } catch(error) {
-    console.warn("Collection catalog:",error.message);
-  }
-}
-
-/* KEYBOARD AND MODAL ACCESS */
-document.addEventListener("keydown",event => {
-  if (event.key !== "Escape") return;
-
-  for (const id of [
-    "#cartModal","#licenseModal","#packModal"
-  ]) {
-    if ($(id).classList.contains("open")) {
-      if (id === "#packModal") $("#packAudio").pause();
-      hideModal(id);
-    }
-  }
-});
-
-/* DESKTOP DRAG SCROLL */
-if (window.matchMedia("(pointer:fine)").matches) {
-  document.querySelectorAll(".rail").forEach(rail => {
-    let down = false;
-    let startX = 0;
-    let startLeft = 0;
-    let moved = false;
-
-    rail.addEventListener("pointerdown",event => {
-      if (event.button !== 0 ||
-          event.target.closest("button,a,input")) return;
-
-      down = true;
-      moved = false;
-      startX = event.clientX;
-      startLeft = rail.scrollLeft;
-    });
-
-    window.addEventListener("pointermove",event => {
-      if (!down) return;
-
-      const dx = event.clientX - startX;
-
-      if (Math.abs(dx) > 5) {
-        moved = true;
-        rail.classList.add("dragging");
-        rail.scrollLeft = startLeft - dx;
-      }
-    });
-
-    window.addEventListener("pointerup",() => {
-      if (down) {
-        down = false;
-        rail.classList.remove("dragging");
-      }
-    });
-
-    rail.addEventListener("click",event => {
-      if (moved) {
-        event.preventDefault();
-        event.stopPropagation();
-        moved = false;
-      }
-    },true);
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
   });
 }
 
-/* INITIALIZE */
-render();
-renderCart();
-route();
-syncAudio();
+function closeTape() {
+  $("#tapePage").hidden = true;
+  $("#storeHome").hidden = false;
 
-loadPublishedBeats();
-loadPublishedPacks();
+  requestAnimationFrame(() => {
+    document.getElementById("beat-tapes")
+      .scrollIntoView({ behavior: "smooth" });
+  });
+}
+
+$(".tapeBack").addEventListener("click", event => {
+  event.preventDefault();
+
+  closeTape();
+});
+
+
+/* ==========================================
+   LICENSE SELECTION
+   ========================================== */
+
+function openLicense(id) {
+  const beat = beats.find(item =>
+    sameId(item.id, id)
+  );
+
+  if (!beat || !eligible(beat, "basic")) {
+    alert("This beat is not available for licensing.");
+    return;
+  }
+
+  $("#licenseTitle").textContent = beat.name;
+
+  const choices = [];
+
+  if (eligible(beat, "basic")) {
+    choices.push(`
+      <div class="lineitem">
+        <div>
+          <strong>WAV MASTER</strong>
+          <small>Exclusive stereo WAV edition</small>
+        </div>
+
+        <button
+          class="btn"
+          type="button"
+          data-add="${esc(beat.id)}"
+          data-tier="basic">
+
+          ${euro(beat.basic)}
+
+        </button>
+      </div>
+    `);
+  }
+
+  if (eligible(beat, "stems")) {
+    choices.push(`
+      <div class="lineitem">
+        <div>
+          <strong>WAV + STEMS</strong>
+          <small>
+            Stereo master and separated tracks
+          </small>
+        </div>
+
+        <button
+          class="btn"
+          type="button"
+          data-add="${esc(beat.id)}"
+          data-tier="stems">
+
+          ${euro(beat.stems)}
+
+        </button>
+      </div>
+    `);
+  }
+
+  $("#licenseChoices").innerHTML = choices.join("");
+
+  showModal("#licenseModal");
+}
+
+function addToCart(id, tier) {
+  const beat = beats.find(item =>
+    sameId(item.id, id)
+  );
+
+  if (!eligible(beat, tier)) {
+    alert("This license is not available.");
+    return;
+  }
+
+  const existing = cart.findIndex(item =>
+    sameId(item.id, id)
+  );
+
+  if (existing >= 0) {
+    cart.splice(existing, 1);
+  }
+
+  cart.push({
+    id: beat.id,
+    tier
+  });
+
+  saveCart();
+  renderCart();
+
+  hideModal("#licenseModal");
+  showModal("#cartModal");
+}
+
+
+/* ==========================================
+   PRODUCT INTERACTION EVENTS
+   ========================================== */
+
+document.addEventListener("click", event => {
+
+  const playButton = event.target.closest("[data-play]");
+
+  if (playButton) {
+    startPreview(playButton.dataset.play);
+    return;
+  }
+
+  const buyButton = event.target.closest("[data-buy]");
+
+  if (buyButton) {
+    openLicense(buyButton.dataset.buy);
+    return;
+  }
+
+  const addButton = event.target.closest("[data-add]");
+
+  if (addButton) {
+    addToCart(
+      addButton.dataset.add,
+      addButton.dataset.tier
+    );
+    return;
+  }
+
+  const packElement = event.target.closest("[data-pack]");
+
+  if (packElement) {
+    const pack = packs.find(item =>
+      sameId(item.id, packElement.dataset.pack)
+    );
+
+    if (!pack) return;
+
+    if (pack.category === "beat-tapes") {
+      openTape(pack.id);
+    } else {
+      openPack(pack.id);
+    }
+
+    return;
+  }
+
+  const jump = event.target.closest("[data-jumpbeat]");
+
+  if (jump) {
+    const card = [...document.querySelectorAll("#archive .card")]
+      .find(element => {
+        const button = element.querySelector("[data-play]");
+
+        return button &&
+          sameId(button.dataset.play, jump.dataset.jumpbeat);
+      });
+
+    if (card) {
+      card.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center"
+      });
+    }
+  }
+});
+
+
+/* ==========================================
+   MODAL BACKDROP AND ESCAPE
+   ========================================== */
+
+document.querySelectorAll(".modal").forEach(modal => {
+  modal.addEventListener("click", event => {
+    if (event.target !== modal) return;
+
+    if (modal.id === "packModal") {
+      closePackDetails();
+    } else {
+      modal.classList.remove("open");
+    }
+  });
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape") return;
+
+  closePackDetails();
+
+  hideModal("#cartModal");
+  hideModal("#licenseModal");
+});
+
+
+/* ==========================================
+   LOAD PRODUCT CATALOG
+   ========================================== */
+
+async function loadPublishedPacks() {
+  const records = await supabaseGet("public_studio_catalog");
+
+  packs = records
+    .map(normalizePack)
+    .filter(pack =>
+      pack.id !== null &&
+      pack.id !== undefined &&
+      [
+        "sample-packs",
+        "drum-packs",
+        "beat-tapes"
+      ].includes(pack.category)
+    );
+
+  renderPacks();
+  render();
+
+  return packs;
+}
+
+
+/* ==========================================
+   INITIALIZATION
+   ========================================== */
+
+async function initializeStore() {
+
+  updatePlayButton();
+  renderCart();
+
+  const results = await Promise.allSettled([
+    loadPublishedBeats(),
+    loadPublishedPacks()
+  ]);
+
+  if (results[0].status === "rejected") {
+    console.error(
+      "Beat catalog loading failed:",
+      results[0].reason
+    );
+
+    $("#liveCatalogNotice").textContent =
+      "BEAT CATALOG TEMPORARILY UNAVAILABLE";
+
+    $("#archive").innerHTML = `
+      <div class="empty">
+        The beat catalog could not be loaded.
+        Please refresh the page or try again later.
+      </div>
+    `;
+
+    $("#featured").innerHTML = `
+      <div class="empty">
+        Featured beats are temporarily unavailable.
+      </div>
+    `;
+  }
+
+  if (results[1].status === "rejected") {
+    console.error(
+      "Collection catalog loading failed:",
+      results[1].reason
+    );
+  }
+
+  updateArrows();
+}
+
+initializeStore();
+
 </script>
 
 </body>
