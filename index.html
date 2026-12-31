@@ -192,13 +192,36 @@ function setup(){document.querySelectorAll('.rail,.packrail,#freeGrid').forEach(
 })();
 </script>
 <script>
-// Smooth direct-manipulation rails; capture prevents legacy jump handlers.
-(()=>{let active=null,blocked=false;
-document.addEventListener('dragstart',e=>{if(e.target.closest('.rail,.packrail,#freeGrid'))e.preventDefault()},true);
-document.addEventListener('pointerdown',e=>{const rail=e.target.closest('.rail,.packrail,#freeGrid');if(!rail||e.pointerType==='touch'||e.button!==0||e.target.closest('button,a,input,select,textarea'))return;active={rail,x:e.clientX,left:rail.scrollLeft,moved:false};try{rail.setPointerCapture(e.pointerId)}catch(_){};rail.style.scrollBehavior='auto';rail.classList.add('fb-grabbing');e.stopImmediatePropagation()},true);
-document.addEventListener('pointermove',e=>{if(!active)return;const dx=e.clientX-active.x;if(Math.abs(dx)>5){active.moved=true;active.rail.scrollLeft=active.left-dx;e.preventDefault();e.stopImmediatePropagation()}},true);
-function finish(e){if(!active)return;blocked=active.moved;try{active.rail.releasePointerCapture(e.pointerId)}catch(_){};active.rail.classList.remove('fb-grabbing');active.rail.style.scrollBehavior='';active=null;if(blocked)setTimeout(()=>blocked=false,80)}
-document.addEventListener('pointerup',finish,true);document.addEventListener('pointercancel',finish,true);
-document.addEventListener('click',e=>{if(blocked){e.preventDefault();e.stopImmediatePropagation();blocked=false}},true);
+// Mouse-only direct scrolling. Leave clicks and touch swipes to native handlers.
+(()=>{
+ let drag=null, suppressUntil=0;
+ document.addEventListener('dragstart',e=>{
+   if(e.target instanceof Element && e.target.closest('.rail,.packrail,#freeGrid')) e.preventDefault();
+ },true);
+ document.addEventListener('pointerdown',e=>{
+   if(e.pointerType!=='mouse'||e.button!==0||!(e.target instanceof Element))return;
+   const rail=e.target.closest('.rail,.packrail,#freeGrid');
+   if(!rail||e.target.closest('button,a,input,select,textarea'))return;
+   drag={rail,startX:e.clientX,startLeft:rail.scrollLeft,moved:false};
+   rail.style.scrollBehavior='auto';
+ },true);
+ window.addEventListener('pointermove',e=>{
+   if(!drag)return;
+   const dx=e.clientX-drag.startX;
+   if(Math.abs(dx)>4)drag.moved=true;
+   if(drag.moved){drag.rail.scrollLeft=drag.startLeft-dx;drag.rail.classList.add('fb-grabbing');e.preventDefault();}
+ },true);
+ function endDrag(){if(!drag)return;
+   if(drag.moved)suppressUntil=performance.now()+120;
+   drag.rail.classList.remove('fb-grabbing');drag.rail.style.scrollBehavior='';drag=null;
+ }
+ window.addEventListener('pointerup',endDrag,true);
+ window.addEventListener('pointercancel',endDrag,true);
+ window.addEventListener('blur',endDrag);
+ document.addEventListener('click',e=>{
+   if(performance.now()<suppressUntil && e.target instanceof Element && e.target.closest('.rail,.packrail,#freeGrid')){
+     e.preventDefault();e.stopImmediatePropagation();suppressUntil=0;
+   }
+ },true);
 })();
 </script></body></html>
