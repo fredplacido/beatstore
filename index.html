@@ -201,7 +201,7 @@ function setup(){document.querySelectorAll('.rail,.packrail,#freeGrid').forEach(
  document.addEventListener('pointerdown',e=>{
    if(e.pointerType!=='mouse'||e.button!==0||!(e.target instanceof Element))return;
    const rail=e.target.closest('.rail,.packrail,#freeGrid');
-   if(!rail||e.target.closest('button,a,input,select,textarea'))return;
+   if(!rail||(e.target.closest('button,a,input,select,textarea')&&!e.target.closest('.fbCoverOpen')))return;
    drag={rail,startX:e.clientX,startLeft:rail.scrollLeft,moved:false};
    rail.style.scrollBehavior='auto';
  },true);
