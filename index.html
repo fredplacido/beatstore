@@ -449,6 +449,19 @@ function setup(){document.querySelectorAll('.rail,.packrail,#freeGrid').forEach(
     const parsed=JSON.parse(sessionStorage.getItem(KEY)||'null');
     if(parsed&&UUID.test(parsed.order_id)&&TOKEN.test(parsed.checkout_session_token))pending=parsed;
   } catch {}
+  const returnState=location.hash.slice(1);
+  if(!pending && !['payment-return','payment-cancelled'].includes(returnState))return;
+  panel.hidden=false;
+  if(returnState==='payment-cancelled'){
+    message.textContent='PayPal checkout was cancelled. No new payment will be attempted. If you believe payment completed, contact support before trying again.';
+    button.disabled=true;
+    return;
+  }
+  if(returnState==='payment-return' && !pending){
+    message.textContent='Returned from PayPal, but the checkout session is missing. Do not pay again until the order is checked.';
+    button.disabled=true;
+    return;
+  }
   if(!pending)return;
   panel.hidden=false;
   button.disabled=!ENABLE;
